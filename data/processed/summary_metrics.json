@@ -1,0 +1,4539 @@
+{
+  "dataset_window": "2006-07 to 2025-26 (20 completed seasons, baseline 2005-06)",
+  "overall": {
+    "count": 281,
+    "y1_survived_count": 176,
+    "y1_relegated_count": 105,
+    "y1_survival_rate": 0.6263,
+    "y1_relegation_rate": 0.3737,
+    "y2_survival_rate": 0.4816,
+    "y3_survival_rate": 0.3708,
+    "avg_y1_position": 14.93,
+    "median_y1_position": 16,
+    "avg_y1_position_pct": 0.2525,
+    "avg_y1_ppg": 1.03,
+    "avg_y1_points_above_relegation": 3.88,
+    "y1_europe_count": 14,
+    "y1_europe_rate": 0.0498,
+    "ever_europe_count": 61,
+    "ever_europe_rate": 0.2171,
+    "immediate_bounce_back_count": 78,
+    "immediate_bounce_back_rate": 0.2776,
+    "repeat_promotion_rate": 0.4093,
+    "avg_spell_length_seasons": 3.78,
+    "y1_finish_bands": {
+      "top_half": 36,
+      "relegated": 105,
+      "lower_mid": 126,
+      "europe": 14
+    },
+    "outcome_categories": {
+      "survived_then_relegated": 58,
+      "immediately_relegated": 105,
+      "established_mid_table": 41,
+      "overperformed": 61,
+      "in_progress": 16
+    },
+    "outcome_5yr_window": {
+      "survived_then_relegated": 81,
+      "immediately_relegated": 105,
+      "established_mid_table": 22,
+      "overperformed": 54,
+      "right_censored": 19
+    }
+  },
+  "by_league": {
+    "premier_league": {
+      "count": 60,
+      "y1_survived_count": 32,
+      "y1_relegated_count": 28,
+      "y1_survival_rate": 0.5333,
+      "y1_relegation_rate": 0.4667,
+      "y2_survival_rate": 0.3966,
+      "y3_survival_rate": 0.3448,
+      "avg_y1_position": 15.68,
+      "median_y1_position": 17.0,
+      "avg_y1_position_pct": 0.2272,
+      "avg_y1_ppg": 0.957,
+      "avg_y1_points_above_relegation": 2.57,
+      "y1_europe_count": 3,
+      "y1_europe_rate": 0.05,
+      "ever_europe_count": 17,
+      "ever_europe_rate": 0.2833,
+      "immediate_bounce_back_count": 19,
+      "immediate_bounce_back_rate": 0.3167,
+      "repeat_promotion_rate": 0.4667,
+      "avg_spell_length_seasons": 3.45,
+      "y1_finish_bands": {
+        "top_half": 7,
+        "relegated": 28,
+        "lower_mid": 22,
+        "europe": 3
+      },
+      "outcome_categories": {
+        "survived_then_relegated": 8,
+        "immediately_relegated": 28,
+        "established_mid_table": 6,
+        "overperformed": 17,
+        "in_progress": 1
+      },
+      "outcome_5yr_window": {
+        "survived_then_relegated": 10,
+        "immediately_relegated": 28,
+        "established_mid_table": 6,
+        "overperformed": 14,
+        "right_censored": 2
+      },
+      "league_name": "Premier League",
+      "country": "England",
+      "unique_promoted_clubs": 32,
+      "recycled_slots_count": 46,
+      "slot_recycling_rate": 0.7667,
+      "chronic_yoyo_clubs_count": 7,
+      "chronic_yoyo_clubs": [
+        "Burnley",
+        "Norwich City",
+        "Fulham",
+        "Sheffield United",
+        "Watford",
+        "West Bromwich Albion",
+        "Hull City"
+      ]
+    },
+    "la_liga": {
+      "count": 60,
+      "y1_survived_count": 42,
+      "y1_relegated_count": 18,
+      "y1_survival_rate": 0.7,
+      "y1_relegation_rate": 0.3,
+      "y2_survival_rate": 0.5345,
+      "y3_survival_rate": 0.4035,
+      "avg_y1_position": 15.08,
+      "median_y1_position": 16.0,
+      "avg_y1_position_pct": 0.2588,
+      "avg_y1_ppg": 1.062,
+      "avg_y1_points_above_relegation": 3.1,
+      "y1_europe_count": 2,
+      "y1_europe_rate": 0.0333,
+      "ever_europe_count": 12,
+      "ever_europe_rate": 0.2,
+      "immediate_bounce_back_count": 15,
+      "immediate_bounce_back_rate": 0.25,
+      "repeat_promotion_rate": 0.4333,
+      "avg_spell_length_seasons": 3.62,
+      "y1_finish_bands": {
+        "top_half": 10,
+        "relegated": 18,
+        "lower_mid": 30,
+        "europe": 2
+      },
+      "outcome_categories": {
+        "survived_then_relegated": 14,
+        "immediately_relegated": 18,
+        "established_mid_table": 12,
+        "overperformed": 12,
+        "in_progress": 4
+      },
+      "outcome_5yr_window": {
+        "survived_then_relegated": 23,
+        "immediately_relegated": 18,
+        "overperformed": 12,
+        "established_mid_table": 3,
+        "right_censored": 4
+      },
+      "league_name": "La Liga",
+      "country": "Spain",
+      "unique_promoted_clubs": 34,
+      "recycled_slots_count": 43,
+      "slot_recycling_rate": 0.7167,
+      "chronic_yoyo_clubs_count": 6,
+      "chronic_yoyo_clubs": [
+        "Valladolid",
+        "Levante",
+        "Granada",
+        "Rayo Vallecano",
+        "Almería",
+        "Elche"
+      ]
+    },
+    "bundesliga": {
+      "count": 46,
+      "y1_survived_count": 31,
+      "y1_relegated_count": 15,
+      "y1_survival_rate": 0.6739,
+      "y1_relegation_rate": 0.3261,
+      "y2_survival_rate": 0.4545,
+      "y3_survival_rate": 0.4091,
+      "avg_y1_position": 13.17,
+      "median_y1_position": 14.0,
+      "avg_y1_position_pct": 0.2839,
+      "avg_y1_ppg": 1.074,
+      "avg_y1_points_above_relegation": 6.3,
+      "y1_europe_count": 4,
+      "y1_europe_rate": 0.087,
+      "ever_europe_count": 14,
+      "ever_europe_rate": 0.3043,
+      "immediate_bounce_back_count": 14,
+      "immediate_bounce_back_rate": 0.3043,
+      "repeat_promotion_rate": 0.2826,
+      "avg_spell_length_seasons": 4.39,
+      "y1_finish_bands": {
+        "top_half": 6,
+        "relegated": 15,
+        "lower_mid": 21,
+        "europe": 4
+      },
+      "outcome_categories": {
+        "established_mid_table": 5,
+        "immediately_relegated": 15,
+        "survived_then_relegated": 10,
+        "overperformed": 14,
+        "in_progress": 2
+      },
+      "outcome_5yr_window": {
+        "survived_then_relegated": 14,
+        "immediately_relegated": 15,
+        "overperformed": 13,
+        "established_mid_table": 1,
+        "right_censored": 3
+      },
+      "league_name": "Bundesliga",
+      "country": "Germany",
+      "unique_promoted_clubs": 33,
+      "recycled_slots_count": 24,
+      "slot_recycling_rate": 0.5217,
+      "chronic_yoyo_clubs_count": 1,
+      "chronic_yoyo_clubs": [
+        "1. FC Köln"
+      ]
+    },
+    "serie_a": {
+      "count": 60,
+      "y1_survived_count": 36,
+      "y1_relegated_count": 24,
+      "y1_survival_rate": 0.6,
+      "y1_relegation_rate": 0.4,
+      "y2_survival_rate": 0.5085,
+      "y3_survival_rate": 0.3333,
+      "avg_y1_position": 15.45,
+      "median_y1_position": 16.5,
+      "avg_y1_position_pct": 0.2395,
+      "avg_y1_ppg": 0.99,
+      "avg_y1_points_above_relegation": 3.32,
+      "y1_europe_count": 1,
+      "y1_europe_rate": 0.0167,
+      "ever_europe_count": 9,
+      "ever_europe_rate": 0.15,
+      "immediate_bounce_back_count": 17,
+      "immediate_bounce_back_rate": 0.2833,
+      "repeat_promotion_rate": 0.4167,
+      "avg_spell_length_seasons": 4.05,
+      "y1_finish_bands": {
+        "top_half": 8,
+        "lower_mid": 27,
+        "europe": 1,
+        "relegated": 24
+      },
+      "outcome_categories": {
+        "established_mid_table": 9,
+        "survived_then_relegated": 14,
+        "overperformed": 9,
+        "immediately_relegated": 24,
+        "in_progress": 4
+      },
+      "outcome_5yr_window": {
+        "survived_then_relegated": 16,
+        "established_mid_table": 8,
+        "overperformed": 7,
+        "immediately_relegated": 24,
+        "right_censored": 5
+      },
+      "league_name": "Serie A",
+      "country": "Italy",
+      "unique_promoted_clubs": 35,
+      "recycled_slots_count": 44,
+      "slot_recycling_rate": 0.7333,
+      "chronic_yoyo_clubs_count": 5,
+      "chronic_yoyo_clubs": [
+        "Lecce",
+        "Frosinone",
+        "Empoli",
+        "Hellas Verona",
+        "Parma"
+      ]
+    },
+    "ligue_1": {
+      "count": 55,
+      "y1_survived_count": 35,
+      "y1_relegated_count": 20,
+      "y1_survival_rate": 0.6364,
+      "y1_relegation_rate": 0.3636,
+      "y2_survival_rate": 0.5094,
+      "y3_survival_rate": 0.3725,
+      "avg_y1_position": 14.82,
+      "median_y1_position": 15,
+      "avg_y1_position_pct": 0.261,
+      "avg_y1_ppg": 1.08,
+      "avg_y1_points_above_relegation": 4.75,
+      "y1_europe_count": 4,
+      "y1_europe_rate": 0.0727,
+      "ever_europe_count": 9,
+      "ever_europe_rate": 0.1636,
+      "immediate_bounce_back_count": 13,
+      "immediate_bounce_back_rate": 0.2364,
+      "repeat_promotion_rate": 0.4182,
+      "avg_spell_length_seasons": 3.53,
+      "y1_finish_bands": {
+        "lower_mid": 26,
+        "relegated": 20,
+        "europe": 4,
+        "top_half": 5
+      },
+      "outcome_categories": {
+        "established_mid_table": 9,
+        "immediately_relegated": 20,
+        "survived_then_relegated": 12,
+        "overperformed": 9,
+        "in_progress": 5
+      },
+      "outcome_5yr_window": {
+        "established_mid_table": 4,
+        "immediately_relegated": 20,
+        "survived_then_relegated": 18,
+        "overperformed": 8,
+        "right_censored": 5
+      },
+      "league_name": "Ligue 1",
+      "country": "France",
+      "unique_promoted_clubs": 32,
+      "recycled_slots_count": 37,
+      "slot_recycling_rate": 0.6727,
+      "chronic_yoyo_clubs_count": 5,
+      "chronic_yoyo_clubs": [
+        "Metz",
+        "Troyes",
+        "Lens",
+        "Caen",
+        "Lorient"
+      ]
+    }
+  },
+  "by_era": {
+    "2006-2010": {
+      "count": 74,
+      "y1_survived_count": 47,
+      "y1_relegated_count": 27,
+      "y1_survival_rate": 0.6351,
+      "y1_relegation_rate": 0.3649,
+      "y2_survival_rate": 0.4595,
+      "y3_survival_rate": 0.3784,
+      "avg_y1_position": 14.59,
+      "median_y1_position": 15.0,
+      "avg_y1_position_pct": 0.2704,
+      "avg_y1_ppg": 1.082,
+      "avg_y1_points_above_relegation": 3.92,
+      "y1_europe_count": 2,
+      "y1_europe_rate": 0.027,
+      "ever_europe_count": 14,
+      "ever_europe_rate": 0.1892,
+      "immediate_bounce_back_count": 19,
+      "immediate_bounce_back_rate": 0.2568,
+      "repeat_promotion_rate": 0.0676,
+      "avg_spell_length_seasons": 4.65,
+      "y1_finish_bands": {
+        "top_half": 14,
+        "relegated": 27,
+        "lower_mid": 31,
+        "europe": 2
+      },
+      "outcome_categories": {
+        "survived_then_relegated": 18,
+        "immediately_relegated": 27,
+        "established_mid_table": 15,
+        "overperformed": 14
+      },
+      "outcome_5yr_window": {
+        "survived_then_relegated": 25,
+        "immediately_relegated": 27,
+        "established_mid_table": 9,
+        "overperformed": 13
+      }
+    },
+    "2011-2015": {
+      "count": 71,
+      "y1_survived_count": 47,
+      "y1_relegated_count": 24,
+      "y1_survival_rate": 0.662,
+      "y1_relegation_rate": 0.338,
+      "y2_survival_rate": 0.5352,
+      "y3_survival_rate": 0.4366,
+      "avg_y1_position": 15.07,
+      "median_y1_position": 16,
+      "avg_y1_position_pct": 0.2469,
+      "avg_y1_ppg": 1.043,
+      "avg_y1_points_above_relegation": 3.65,
+      "y1_europe_count": 5,
+      "y1_europe_rate": 0.0704,
+      "ever_europe_count": 22,
+      "ever_europe_rate": 0.3099,
+      "immediate_bounce_back_count": 15,
+      "immediate_bounce_back_rate": 0.2113,
+      "repeat_promotion_rate": 0.3239,
+      "avg_spell_length_seasons": 4.93,
+      "y1_finish_bands": {
+        "lower_mid": 37,
+        "relegated": 24,
+        "top_half": 5,
+        "europe": 5
+      },
+      "outcome_categories": {
+        "survived_then_relegated": 14,
+        "overperformed": 22,
+        "immediately_relegated": 24,
+        "established_mid_table": 11
+      },
+      "outcome_5yr_window": {
+        "survived_then_relegated": 22,
+        "overperformed": 18,
+        "immediately_relegated": 24,
+        "established_mid_table": 7
+      }
+    },
+    "2016-2020": {
+      "count": 68,
+      "y1_survived_count": 43,
+      "y1_relegated_count": 25,
+      "y1_survival_rate": 0.6324,
+      "y1_relegation_rate": 0.3676,
+      "y2_survival_rate": 0.5,
+      "y3_survival_rate": 0.3529,
+      "avg_y1_position": 14.53,
+      "median_y1_position": 16.0,
+      "avg_y1_position_pct": 0.2776,
+      "avg_y1_ppg": 1.047,
+      "avg_y1_points_above_relegation": 5.85,
+      "y1_europe_count": 4,
+      "y1_europe_rate": 0.0588,
+      "ever_europe_count": 17,
+      "ever_europe_rate": 0.25,
+      "immediate_bounce_back_count": 19,
+      "immediate_bounce_back_rate": 0.2794,
+      "repeat_promotion_rate": 0.6029,
+      "avg_spell_length_seasons": 3.47,
+      "y1_finish_bands": {
+        "lower_mid": 26,
+        "relegated": 25,
+        "top_half": 13,
+        "europe": 4
+      },
+      "outcome_categories": {
+        "overperformed": 17,
+        "immediately_relegated": 25,
+        "survived_then_relegated": 18,
+        "established_mid_table": 8
+      },
+      "outcome_5yr_window": {
+        "overperformed": 15,
+        "immediately_relegated": 25,
+        "established_mid_table": 5,
+        "survived_then_relegated": 23
+      }
+    },
+    "2021-2025": {
+      "count": 68,
+      "y1_survived_count": 39,
+      "y1_relegated_count": 29,
+      "y1_survival_rate": 0.5735,
+      "y1_relegation_rate": 0.4265,
+      "y2_survival_rate": 0.4237,
+      "y3_survival_rate": 0.2963,
+      "avg_y1_position": 15.53,
+      "median_y1_position": 16.0,
+      "avg_y1_position_pct": 0.2135,
+      "avg_y1_ppg": 0.94,
+      "avg_y1_points_above_relegation": 2.1,
+      "y1_europe_count": 3,
+      "y1_europe_rate": 0.0441,
+      "ever_europe_count": 8,
+      "ever_europe_rate": 0.1176,
+      "immediate_bounce_back_count": 25,
+      "immediate_bounce_back_rate": 0.3676,
+      "repeat_promotion_rate": 0.6765,
+      "avg_spell_length_seasons": 1.96,
+      "y1_finish_bands": {
+        "relegated": 29,
+        "lower_mid": 32,
+        "top_half": 4,
+        "europe": 3
+      },
+      "outcome_categories": {
+        "immediately_relegated": 29,
+        "established_mid_table": 7,
+        "overperformed": 8,
+        "in_progress": 16,
+        "survived_then_relegated": 8
+      },
+      "outcome_5yr_window": {
+        "immediately_relegated": 29,
+        "established_mid_table": 1,
+        "right_censored": 19,
+        "overperformed": 8,
+        "survived_then_relegated": 11
+      }
+    }
+  },
+  "by_league_and_era": {
+    "premier_league": {
+      "2006-2010": {
+        "count": 15,
+        "y1_survived_count": 8,
+        "y1_relegated_count": 7,
+        "y1_survival_rate": 0.5333,
+        "y1_relegation_rate": 0.4667,
+        "y2_survival_rate": 0.3333,
+        "y3_survival_rate": 0.2667,
+        "avg_y1_position": 15.53,
+        "median_y1_position": 17,
+        "avg_y1_position_pct": 0.2351,
+        "avg_y1_ppg": 0.996,
+        "avg_y1_points_above_relegation": 2.47,
+        "y1_europe_count": 0,
+        "y1_europe_rate": 0.0,
+        "ever_europe_count": 3,
+        "ever_europe_rate": 0.2,
+        "immediate_bounce_back_count": 5,
+        "immediate_bounce_back_rate": 0.3333,
+        "repeat_promotion_rate": 0.1333,
+        "avg_spell_length_seasons": 3.33,
+        "y1_finish_bands": {
+          "top_half": 2,
+          "relegated": 7,
+          "lower_mid": 6
+        },
+        "outcome_categories": {
+          "survived_then_relegated": 3,
+          "immediately_relegated": 7,
+          "established_mid_table": 2,
+          "overperformed": 3
+        },
+        "outcome_5yr_window": {
+          "survived_then_relegated": 3,
+          "immediately_relegated": 7,
+          "established_mid_table": 2,
+          "overperformed": 3
+        }
+      },
+      "2011-2015": {
+        "count": 15,
+        "y1_survived_count": 10,
+        "y1_relegated_count": 5,
+        "y1_survival_rate": 0.6667,
+        "y1_relegation_rate": 0.3333,
+        "y2_survival_rate": 0.5333,
+        "y3_survival_rate": 0.4667,
+        "avg_y1_position": 15.4,
+        "median_y1_position": 16,
+        "avg_y1_position_pct": 0.2421,
+        "avg_y1_ppg": 1.023,
+        "avg_y1_points_above_relegation": 3.47,
+        "y1_europe_count": 1,
+        "y1_europe_rate": 0.0667,
+        "ever_europe_count": 6,
+        "ever_europe_rate": 0.4,
+        "immediate_bounce_back_count": 3,
+        "immediate_bounce_back_rate": 0.2,
+        "repeat_promotion_rate": 0.4,
+        "avg_spell_length_seasons": 5.07,
+        "y1_finish_bands": {
+          "lower_mid": 8,
+          "relegated": 5,
+          "top_half": 1,
+          "europe": 1
+        },
+        "outcome_categories": {
+          "survived_then_relegated": 2,
+          "overperformed": 6,
+          "immediately_relegated": 5,
+          "established_mid_table": 2
+        },
+        "outcome_5yr_window": {
+          "survived_then_relegated": 4,
+          "overperformed": 5,
+          "immediately_relegated": 5,
+          "established_mid_table": 1
+        }
+      },
+      "2016-2020": {
+        "count": 15,
+        "y1_survived_count": 8,
+        "y1_relegated_count": 7,
+        "y1_survival_rate": 0.5333,
+        "y1_relegation_rate": 0.4667,
+        "y2_survival_rate": 0.4,
+        "y3_survival_rate": 0.3333,
+        "avg_y1_position": 15.33,
+        "median_y1_position": 17,
+        "avg_y1_position_pct": 0.2456,
+        "avg_y1_ppg": 0.988,
+        "avg_y1_points_above_relegation": 4.93,
+        "y1_europe_count": 1,
+        "y1_europe_rate": 0.0667,
+        "ever_europe_count": 5,
+        "ever_europe_rate": 0.3333,
+        "immediate_bounce_back_count": 4,
+        "immediate_bounce_back_rate": 0.2667,
+        "repeat_promotion_rate": 0.6,
+        "avg_spell_length_seasons": 3.53,
+        "y1_finish_bands": {
+          "lower_mid": 4,
+          "relegated": 7,
+          "top_half": 3,
+          "europe": 1
+        },
+        "outcome_categories": {
+          "overperformed": 5,
+          "immediately_relegated": 7,
+          "survived_then_relegated": 3
+        },
+        "outcome_5yr_window": {
+          "overperformed": 3,
+          "immediately_relegated": 7,
+          "established_mid_table": 2,
+          "survived_then_relegated": 3
+        }
+      },
+      "2021-2025": {
+        "count": 15,
+        "y1_survived_count": 6,
+        "y1_relegated_count": 9,
+        "y1_survival_rate": 0.4,
+        "y1_relegation_rate": 0.6,
+        "y2_survival_rate": 0.3077,
+        "y3_survival_rate": 0.3077,
+        "avg_y1_position": 16.47,
+        "median_y1_position": 18,
+        "avg_y1_position_pct": 0.186,
+        "avg_y1_ppg": 0.821,
+        "avg_y1_points_above_relegation": -0.6,
+        "y1_europe_count": 1,
+        "y1_europe_rate": 0.0667,
+        "ever_europe_count": 3,
+        "ever_europe_rate": 0.2,
+        "immediate_bounce_back_count": 7,
+        "immediate_bounce_back_rate": 0.4667,
+        "repeat_promotion_rate": 0.7333,
+        "avg_spell_length_seasons": 1.87,
+        "y1_finish_bands": {
+          "relegated": 9,
+          "lower_mid": 4,
+          "top_half": 1,
+          "europe": 1
+        },
+        "outcome_categories": {
+          "immediately_relegated": 9,
+          "established_mid_table": 2,
+          "overperformed": 3,
+          "in_progress": 1
+        },
+        "outcome_5yr_window": {
+          "immediately_relegated": 9,
+          "established_mid_table": 1,
+          "right_censored": 2,
+          "overperformed": 3
+        }
+      }
+    },
+    "la_liga": {
+      "2006-2010": {
+        "count": 15,
+        "y1_survived_count": 9,
+        "y1_relegated_count": 6,
+        "y1_survival_rate": 0.6,
+        "y1_relegation_rate": 0.4,
+        "y2_survival_rate": 0.5333,
+        "y3_survival_rate": 0.4,
+        "avg_y1_position": 15.13,
+        "median_y1_position": 15,
+        "avg_y1_position_pct": 0.2561,
+        "avg_y1_ppg": 1.088,
+        "avg_y1_points_above_relegation": 0.93,
+        "y1_europe_count": 0,
+        "y1_europe_rate": 0.0,
+        "ever_europe_count": 3,
+        "ever_europe_rate": 0.2,
+        "immediate_bounce_back_count": 1,
+        "immediate_bounce_back_rate": 0.0667,
+        "repeat_promotion_rate": 0.0667,
+        "avg_spell_length_seasons": 3.87,
+        "y1_finish_bands": {
+          "top_half": 3,
+          "relegated": 6,
+          "lower_mid": 6
+        },
+        "outcome_categories": {
+          "survived_then_relegated": 3,
+          "immediately_relegated": 6,
+          "established_mid_table": 3,
+          "overperformed": 3
+        },
+        "outcome_5yr_window": {
+          "survived_then_relegated": 6,
+          "immediately_relegated": 6,
+          "overperformed": 3
+        }
+      },
+      "2011-2015": {
+        "count": 15,
+        "y1_survived_count": 13,
+        "y1_relegated_count": 2,
+        "y1_survival_rate": 0.8667,
+        "y1_relegation_rate": 0.1333,
+        "y2_survival_rate": 0.6,
+        "y3_survival_rate": 0.4667,
+        "avg_y1_position": 15.07,
+        "median_y1_position": 16,
+        "avg_y1_position_pct": 0.2596,
+        "avg_y1_ppg": 1.06,
+        "avg_y1_points_above_relegation": 3.67,
+        "y1_europe_count": 1,
+        "y1_europe_rate": 0.0667,
+        "ever_europe_count": 4,
+        "ever_europe_rate": 0.2667,
+        "immediate_bounce_back_count": 4,
+        "immediate_bounce_back_rate": 0.2667,
+        "repeat_promotion_rate": 0.3333,
+        "avg_spell_length_seasons": 5.07,
+        "y1_finish_bands": {
+          "lower_mid": 11,
+          "relegated": 2,
+          "europe": 1,
+          "top_half": 1
+        },
+        "outcome_categories": {
+          "overperformed": 4,
+          "established_mid_table": 4,
+          "immediately_relegated": 2,
+          "survived_then_relegated": 5
+        },
+        "outcome_5yr_window": {
+          "overperformed": 4,
+          "survived_then_relegated": 7,
+          "established_mid_table": 2,
+          "immediately_relegated": 2
+        }
+      },
+      "2016-2020": {
+        "count": 15,
+        "y1_survived_count": 10,
+        "y1_relegated_count": 5,
+        "y1_survival_rate": 0.6667,
+        "y1_relegation_rate": 0.3333,
+        "y2_survival_rate": 0.6,
+        "y3_survival_rate": 0.4,
+        "avg_y1_position": 14.4,
+        "median_y1_position": 16,
+        "avg_y1_position_pct": 0.2947,
+        "avg_y1_ppg": 1.096,
+        "avg_y1_points_above_relegation": 8.27,
+        "y1_europe_count": 1,
+        "y1_europe_rate": 0.0667,
+        "ever_europe_count": 3,
+        "ever_europe_rate": 0.2,
+        "immediate_bounce_back_count": 3,
+        "immediate_bounce_back_rate": 0.2,
+        "repeat_promotion_rate": 0.4667,
+        "avg_spell_length_seasons": 3.4,
+        "y1_finish_bands": {
+          "top_half": 4,
+          "lower_mid": 5,
+          "relegated": 5,
+          "europe": 1
+        },
+        "outcome_categories": {
+          "established_mid_table": 4,
+          "immediately_relegated": 5,
+          "survived_then_relegated": 3,
+          "overperformed": 3
+        },
+        "outcome_5yr_window": {
+          "established_mid_table": 1,
+          "survived_then_relegated": 6,
+          "immediately_relegated": 5,
+          "overperformed": 3
+        }
+      },
+      "2021-2025": {
+        "count": 15,
+        "y1_survived_count": 10,
+        "y1_relegated_count": 5,
+        "y1_survival_rate": 0.6667,
+        "y1_relegation_rate": 0.3333,
+        "y2_survival_rate": 0.3846,
+        "y3_survival_rate": 0.3333,
+        "avg_y1_position": 15.73,
+        "median_y1_position": 16,
+        "avg_y1_position_pct": 0.2246,
+        "avg_y1_ppg": 1.004,
+        "avg_y1_points_above_relegation": -0.47,
+        "y1_europe_count": 0,
+        "y1_europe_rate": 0.0,
+        "ever_europe_count": 2,
+        "ever_europe_rate": 0.1333,
+        "immediate_bounce_back_count": 7,
+        "immediate_bounce_back_rate": 0.4667,
+        "repeat_promotion_rate": 0.8667,
+        "avg_spell_length_seasons": 2.13,
+        "y1_finish_bands": {
+          "lower_mid": 8,
+          "relegated": 5,
+          "top_half": 2
+        },
+        "outcome_categories": {
+          "survived_then_relegated": 3,
+          "established_mid_table": 1,
+          "overperformed": 2,
+          "immediately_relegated": 5,
+          "in_progress": 4
+        },
+        "outcome_5yr_window": {
+          "survived_then_relegated": 4,
+          "overperformed": 2,
+          "immediately_relegated": 5,
+          "right_censored": 4
+        }
+      }
+    },
+    "bundesliga": {
+      "2006-2010": {
+        "count": 14,
+        "y1_survived_count": 10,
+        "y1_relegated_count": 4,
+        "y1_survival_rate": 0.7143,
+        "y1_relegation_rate": 0.2857,
+        "y2_survival_rate": 0.5714,
+        "y3_survival_rate": 0.5,
+        "avg_y1_position": 13,
+        "median_y1_position": 13.5,
+        "avg_y1_position_pct": 0.2941,
+        "avg_y1_ppg": 1.124,
+        "avg_y1_points_above_relegation": 7,
+        "y1_europe_count": 0,
+        "y1_europe_rate": 0.0,
+        "ever_europe_count": 4,
+        "ever_europe_rate": 0.2857,
+        "immediate_bounce_back_count": 3,
+        "immediate_bounce_back_rate": 0.2143,
+        "repeat_promotion_rate": 0.0,
+        "avg_spell_length_seasons": 5.93,
+        "y1_finish_bands": {
+          "top_half": 4,
+          "relegated": 4,
+          "lower_mid": 6
+        },
+        "outcome_categories": {
+          "established_mid_table": 3,
+          "immediately_relegated": 4,
+          "survived_then_relegated": 3,
+          "overperformed": 4
+        },
+        "outcome_5yr_window": {
+          "survived_then_relegated": 6,
+          "immediately_relegated": 4,
+          "overperformed": 3,
+          "established_mid_table": 1
+        }
+      },
+      "2011-2015": {
+        "count": 11,
+        "y1_survived_count": 6,
+        "y1_relegated_count": 5,
+        "y1_survival_rate": 0.5455,
+        "y1_relegation_rate": 0.4545,
+        "y2_survival_rate": 0.3636,
+        "y3_survival_rate": 0.3636,
+        "avg_y1_position": 14.09,
+        "median_y1_position": 14,
+        "avg_y1_position_pct": 0.2299,
+        "avg_y1_ppg": 1.032,
+        "avg_y1_points_above_relegation": 4.36,
+        "y1_europe_count": 1,
+        "y1_europe_rate": 0.0909,
+        "ever_europe_count": 4,
+        "ever_europe_rate": 0.3636,
+        "immediate_bounce_back_count": 3,
+        "immediate_bounce_back_rate": 0.2727,
+        "repeat_promotion_rate": 0.1818,
+        "avg_spell_length_seasons": 4.73,
+        "y1_finish_bands": {
+          "relegated": 5,
+          "lower_mid": 5,
+          "europe": 1
+        },
+        "outcome_categories": {
+          "immediately_relegated": 5,
+          "overperformed": 4,
+          "survived_then_relegated": 2
+        },
+        "outcome_5yr_window": {
+          "immediately_relegated": 5,
+          "overperformed": 4,
+          "survived_then_relegated": 2
+        }
+      },
+      "2016-2020": {
+        "count": 11,
+        "y1_survived_count": 9,
+        "y1_relegated_count": 2,
+        "y1_survival_rate": 0.8182,
+        "y1_relegation_rate": 0.1818,
+        "y2_survival_rate": 0.4545,
+        "y3_survival_rate": 0.4545,
+        "avg_y1_position": 11.27,
+        "median_y1_position": 11,
+        "avg_y1_position_pct": 0.3957,
+        "avg_y1_ppg": 1.19,
+        "avg_y1_points_above_relegation": 10.09,
+        "y1_europe_count": 2,
+        "y1_europe_rate": 0.1818,
+        "ever_europe_count": 5,
+        "ever_europe_rate": 0.4545,
+        "immediate_bounce_back_count": 5,
+        "immediate_bounce_back_rate": 0.4545,
+        "repeat_promotion_rate": 0.5455,
+        "avg_spell_length_seasons": 4.36,
+        "y1_finish_bands": {
+          "europe": 2,
+          "top_half": 2,
+          "lower_mid": 5,
+          "relegated": 2
+        },
+        "outcome_categories": {
+          "overperformed": 5,
+          "survived_then_relegated": 4,
+          "immediately_relegated": 2
+        },
+        "outcome_5yr_window": {
+          "overperformed": 5,
+          "survived_then_relegated": 4,
+          "immediately_relegated": 2
+        }
+      },
+      "2021-2025": {
+        "count": 10,
+        "y1_survived_count": 6,
+        "y1_relegated_count": 4,
+        "y1_survival_rate": 0.6,
+        "y1_relegation_rate": 0.4,
+        "y2_survival_rate": 0.375,
+        "y3_survival_rate": 0.25,
+        "avg_y1_position": 14.5,
+        "median_y1_position": 14.0,
+        "avg_y1_position_pct": 0.2059,
+        "avg_y1_ppg": 0.92,
+        "avg_y1_points_above_relegation": 3.3,
+        "y1_europe_count": 1,
+        "y1_europe_rate": 0.1,
+        "ever_europe_count": 1,
+        "ever_europe_rate": 0.1,
+        "immediate_bounce_back_count": 3,
+        "immediate_bounce_back_rate": 0.3,
+        "repeat_promotion_rate": 0.5,
+        "avg_spell_length_seasons": 1.9,
+        "y1_finish_bands": {
+          "lower_mid": 5,
+          "relegated": 4,
+          "europe": 1
+        },
+        "outcome_categories": {
+          "established_mid_table": 2,
+          "immediately_relegated": 4,
+          "overperformed": 1,
+          "survived_then_relegated": 1,
+          "in_progress": 2
+        },
+        "outcome_5yr_window": {
+          "survived_then_relegated": 2,
+          "immediately_relegated": 4,
+          "right_censored": 3,
+          "overperformed": 1
+        }
+      }
+    },
+    "serie_a": {
+      "2006-2010": {
+        "count": 15,
+        "y1_survived_count": 12,
+        "y1_relegated_count": 3,
+        "y1_survival_rate": 0.8,
+        "y1_relegation_rate": 0.2,
+        "y2_survival_rate": 0.6,
+        "y3_survival_rate": 0.5333,
+        "avg_y1_position": 13.33,
+        "median_y1_position": 15,
+        "avg_y1_position_pct": 0.3509,
+        "avg_y1_ppg": 1.146,
+        "avg_y1_points_above_relegation": 7.53,
+        "y1_europe_count": 1,
+        "y1_europe_rate": 0.0667,
+        "ever_europe_count": 3,
+        "ever_europe_rate": 0.2,
+        "immediate_bounce_back_count": 5,
+        "immediate_bounce_back_rate": 0.3333,
+        "repeat_promotion_rate": 0.0667,
+        "avg_spell_length_seasons": 6.67,
+        "y1_finish_bands": {
+          "top_half": 5,
+          "lower_mid": 6,
+          "europe": 1,
+          "relegated": 3
+        },
+        "outcome_categories": {
+          "established_mid_table": 5,
+          "survived_then_relegated": 4,
+          "overperformed": 3,
+          "immediately_relegated": 3
+        },
+        "outcome_5yr_window": {
+          "survived_then_relegated": 5,
+          "established_mid_table": 4,
+          "overperformed": 3,
+          "immediately_relegated": 3
+        }
+      },
+      "2011-2015": {
+        "count": 15,
+        "y1_survived_count": 9,
+        "y1_relegated_count": 6,
+        "y1_survival_rate": 0.6,
+        "y1_relegation_rate": 0.4,
+        "y2_survival_rate": 0.5333,
+        "y3_survival_rate": 0.3333,
+        "avg_y1_position": 15.87,
+        "median_y1_position": 16,
+        "avg_y1_position_pct": 0.2175,
+        "avg_y1_ppg": 0.989,
+        "avg_y1_points_above_relegation": 3.2,
+        "y1_europe_count": 0,
+        "y1_europe_rate": 0.0,
+        "ever_europe_count": 5,
+        "ever_europe_rate": 0.3333,
+        "immediate_bounce_back_count": 5,
+        "immediate_bounce_back_rate": 0.3333,
+        "repeat_promotion_rate": 0.3333,
+        "avg_spell_length_seasons": 5.27,
+        "y1_finish_bands": {
+          "lower_mid": 8,
+          "relegated": 6,
+          "top_half": 1
+        },
+        "outcome_categories": {
+          "overperformed": 5,
+          "survived_then_relegated": 4,
+          "immediately_relegated": 6
+        },
+        "outcome_5yr_window": {
+          "established_mid_table": 2,
+          "survived_then_relegated": 4,
+          "immediately_relegated": 6,
+          "overperformed": 3
+        }
+      },
+      "2016-2020": {
+        "count": 15,
+        "y1_survived_count": 6,
+        "y1_relegated_count": 9,
+        "y1_survival_rate": 0.4,
+        "y1_relegation_rate": 0.6,
+        "y2_survival_rate": 0.3333,
+        "y3_survival_rate": 0.1333,
+        "avg_y1_position": 16.87,
+        "median_y1_position": 18,
+        "avg_y1_position_pct": 0.1649,
+        "avg_y1_ppg": 0.861,
+        "avg_y1_points_above_relegation": -1.87,
+        "y1_europe_count": 0,
+        "y1_europe_rate": 0.0,
+        "ever_europe_count": 0,
+        "ever_europe_rate": 0.0,
+        "immediate_bounce_back_count": 4,
+        "immediate_bounce_back_rate": 0.2667,
+        "repeat_promotion_rate": 0.6667,
+        "avg_spell_length_seasons": 2.2,
+        "y1_finish_bands": {
+          "lower_mid": 5,
+          "relegated": 9,
+          "top_half": 1
+        },
+        "outcome_categories": {
+          "established_mid_table": 2,
+          "survived_then_relegated": 4,
+          "immediately_relegated": 9
+        },
+        "outcome_5yr_window": {
+          "established_mid_table": 2,
+          "survived_then_relegated": 4,
+          "immediately_relegated": 9
+        }
+      },
+      "2021-2025": {
+        "count": 15,
+        "y1_survived_count": 9,
+        "y1_relegated_count": 6,
+        "y1_survival_rate": 0.6,
+        "y1_relegation_rate": 0.4,
+        "y2_survival_rate": 0.5714,
+        "y3_survival_rate": 0.3333,
+        "avg_y1_position": 15.73,
+        "median_y1_position": 16,
+        "avg_y1_position_pct": 0.2246,
+        "avg_y1_ppg": 0.963,
+        "avg_y1_points_above_relegation": 4.4,
+        "y1_europe_count": 0,
+        "y1_europe_rate": 0.0,
+        "ever_europe_count": 1,
+        "ever_europe_rate": 0.0667,
+        "immediate_bounce_back_count": 3,
+        "immediate_bounce_back_rate": 0.2,
+        "repeat_promotion_rate": 0.6,
+        "avg_spell_length_seasons": 2.07,
+        "y1_finish_bands": {
+          "lower_mid": 8,
+          "relegated": 6,
+          "top_half": 1
+        },
+        "outcome_categories": {
+          "established_mid_table": 2,
+          "survived_then_relegated": 2,
+          "immediately_relegated": 6,
+          "in_progress": 4,
+          "overperformed": 1
+        },
+        "outcome_5yr_window": {
+          "survived_then_relegated": 3,
+          "immediately_relegated": 6,
+          "right_censored": 5,
+          "overperformed": 1
+        }
+      }
+    },
+    "ligue_1": {
+      "2006-2010": {
+        "count": 15,
+        "y1_survived_count": 8,
+        "y1_relegated_count": 7,
+        "y1_survival_rate": 0.5333,
+        "y1_relegation_rate": 0.4667,
+        "y2_survival_rate": 0.2667,
+        "y3_survival_rate": 0.2,
+        "avg_y1_position": 15.87,
+        "median_y1_position": 17,
+        "avg_y1_position_pct": 0.2175,
+        "avg_y1_ppg": 1.06,
+        "avg_y1_points_above_relegation": 1.87,
+        "y1_europe_count": 1,
+        "y1_europe_rate": 0.0667,
+        "ever_europe_count": 1,
+        "ever_europe_rate": 0.0667,
+        "immediate_bounce_back_count": 5,
+        "immediate_bounce_back_rate": 0.3333,
+        "repeat_promotion_rate": 0.0667,
+        "avg_spell_length_seasons": 3.53,
+        "y1_finish_bands": {
+          "lower_mid": 7,
+          "relegated": 7,
+          "europe": 1
+        },
+        "outcome_categories": {
+          "established_mid_table": 2,
+          "immediately_relegated": 7,
+          "survived_then_relegated": 5,
+          "overperformed": 1
+        },
+        "outcome_5yr_window": {
+          "established_mid_table": 2,
+          "immediately_relegated": 7,
+          "survived_then_relegated": 5,
+          "overperformed": 1
+        }
+      },
+      "2011-2015": {
+        "count": 15,
+        "y1_survived_count": 9,
+        "y1_relegated_count": 6,
+        "y1_survival_rate": 0.6,
+        "y1_relegation_rate": 0.4,
+        "y2_survival_rate": 0.6,
+        "y3_survival_rate": 0.5333,
+        "avg_y1_position": 14.67,
+        "median_y1_position": 16,
+        "avg_y1_position_pct": 0.2807,
+        "avg_y1_ppg": 1.109,
+        "avg_y1_points_above_relegation": 3.73,
+        "y1_europe_count": 2,
+        "y1_europe_rate": 0.1333,
+        "ever_europe_count": 3,
+        "ever_europe_rate": 0.2,
+        "immediate_bounce_back_count": 0,
+        "immediate_bounce_back_rate": 0.0,
+        "repeat_promotion_rate": 0.3333,
+        "avg_spell_length_seasons": 4.47,
+        "y1_finish_bands": {
+          "top_half": 2,
+          "lower_mid": 5,
+          "relegated": 6,
+          "europe": 2
+        },
+        "outcome_categories": {
+          "established_mid_table": 5,
+          "survived_then_relegated": 1,
+          "immediately_relegated": 6,
+          "overperformed": 3
+        },
+        "outcome_5yr_window": {
+          "survived_then_relegated": 5,
+          "immediately_relegated": 6,
+          "overperformed": 2,
+          "established_mid_table": 2
+        }
+      },
+      "2016-2020": {
+        "count": 12,
+        "y1_survived_count": 10,
+        "y1_relegated_count": 2,
+        "y1_survival_rate": 0.8333,
+        "y1_relegation_rate": 0.1667,
+        "y2_survival_rate": 0.75,
+        "y3_survival_rate": 0.5,
+        "avg_y1_position": 13.75,
+        "median_y1_position": 14.5,
+        "avg_y1_position_pct": 0.3289,
+        "avg_y1_ppg": 1.163,
+        "avg_y1_points_above_relegation": 9.75,
+        "y1_europe_count": 0,
+        "y1_europe_rate": 0.0,
+        "ever_europe_count": 4,
+        "ever_europe_rate": 0.3333,
+        "immediate_bounce_back_count": 3,
+        "immediate_bounce_back_rate": 0.25,
+        "repeat_promotion_rate": 0.75,
+        "avg_spell_length_seasons": 4.25,
+        "y1_finish_bands": {
+          "relegated": 2,
+          "lower_mid": 7,
+          "top_half": 3
+        },
+        "outcome_categories": {
+          "immediately_relegated": 2,
+          "established_mid_table": 2,
+          "survived_then_relegated": 4,
+          "overperformed": 4
+        },
+        "outcome_5yr_window": {
+          "immediately_relegated": 2,
+          "survived_then_relegated": 6,
+          "overperformed": 4
+        }
+      },
+      "2021-2025": {
+        "count": 13,
+        "y1_survived_count": 8,
+        "y1_relegated_count": 5,
+        "y1_survival_rate": 0.6154,
+        "y1_relegation_rate": 0.3846,
+        "y2_survival_rate": 0.4545,
+        "y3_survival_rate": 0.2222,
+        "avg_y1_position": 14.77,
+        "median_y1_position": 15,
+        "avg_y1_position_pct": 0.2258,
+        "avg_y1_ppg": 0.993,
+        "avg_y1_points_above_relegation": 4.62,
+        "y1_europe_count": 1,
+        "y1_europe_rate": 0.0769,
+        "ever_europe_count": 1,
+        "ever_europe_rate": 0.0769,
+        "immediate_bounce_back_count": 5,
+        "immediate_bounce_back_rate": 0.3846,
+        "repeat_promotion_rate": 0.6154,
+        "avg_spell_length_seasons": 1.77,
+        "y1_finish_bands": {
+          "lower_mid": 7,
+          "europe": 1,
+          "relegated": 5
+        },
+        "outcome_categories": {
+          "survived_then_relegated": 2,
+          "overperformed": 1,
+          "immediately_relegated": 5,
+          "in_progress": 5
+        },
+        "outcome_5yr_window": {
+          "survived_then_relegated": 2,
+          "overperformed": 1,
+          "immediately_relegated": 5,
+          "right_censored": 5
+        }
+      }
+    }
+  },
+  "outcome_5yr_window_by_era": {
+    "2006-2010": {
+      "count": 74,
+      "counts": {
+        "survived_then_relegated": 25,
+        "immediately_relegated": 27,
+        "established_mid_table": 9,
+        "overperformed": 13
+      },
+      "rates": {
+        "survived_then_relegated": 0.3378,
+        "immediately_relegated": 0.3649,
+        "established_mid_table": 0.1216,
+        "overperformed": 0.1757
+      }
+    },
+    "2011-2015": {
+      "count": 71,
+      "counts": {
+        "survived_then_relegated": 22,
+        "overperformed": 18,
+        "immediately_relegated": 24,
+        "established_mid_table": 7
+      },
+      "rates": {
+        "survived_then_relegated": 0.3099,
+        "overperformed": 0.2535,
+        "immediately_relegated": 0.338,
+        "established_mid_table": 0.0986
+      }
+    },
+    "2016-2020": {
+      "count": 68,
+      "counts": {
+        "overperformed": 15,
+        "immediately_relegated": 25,
+        "established_mid_table": 5,
+        "survived_then_relegated": 23
+      },
+      "rates": {
+        "overperformed": 0.2206,
+        "immediately_relegated": 0.3676,
+        "established_mid_table": 0.0735,
+        "survived_then_relegated": 0.3382
+      }
+    }
+  },
+  "survival_curves": {
+    "overall": {
+      "n_spells": 281,
+      "y1_relegated_count": 105,
+      "y1_relegation_rate": 0.3737,
+      "y2_eligible_count": 167,
+      "y2_relegated_count": 36,
+      "y2_conditional_relegation_rate": 0.2156,
+      "y3_eligible_count": 126,
+      "y3_relegated_count": 27,
+      "y3_conditional_relegation_rate": 0.2143,
+      "y5_eligible_count": 226,
+      "y5_survived_count": 63,
+      "y5_survival_rate": 0.2788
+    },
+    "by_league": {
+      "premier_league": {
+        "n_spells": 60,
+        "y1_relegated_count": 28,
+        "y1_relegation_rate": 0.4667,
+        "y2_eligible_count": 30,
+        "y2_relegated_count": 7,
+        "y2_conditional_relegation_rate": 0.2333,
+        "y3_eligible_count": 23,
+        "y3_relegated_count": 3,
+        "y3_conditional_relegation_rate": 0.1304,
+        "y5_eligible_count": 48,
+        "y5_survived_count": 15,
+        "y5_survival_rate": 0.3125
+      },
+      "la_liga": {
+        "n_spells": 60,
+        "y1_relegated_count": 18,
+        "y1_relegation_rate": 0.3,
+        "y2_eligible_count": 40,
+        "y2_relegated_count": 9,
+        "y2_conditional_relegation_rate": 0.225,
+        "y3_eligible_count": 30,
+        "y3_relegated_count": 7,
+        "y3_conditional_relegation_rate": 0.2333,
+        "y5_eligible_count": 48,
+        "y5_survived_count": 12,
+        "y5_survival_rate": 0.25
+      },
+      "bundesliga": {
+        "n_spells": 46,
+        "y1_relegated_count": 15,
+        "y1_relegation_rate": 0.3261,
+        "y2_eligible_count": 29,
+        "y2_relegated_count": 9,
+        "y2_conditional_relegation_rate": 0.3103,
+        "y3_eligible_count": 20,
+        "y3_relegated_count": 2,
+        "y3_conditional_relegation_rate": 0.1,
+        "y5_eligible_count": 38,
+        "y5_survived_count": 11,
+        "y5_survival_rate": 0.2895
+      },
+      "serie_a": {
+        "n_spells": 60,
+        "y1_relegated_count": 24,
+        "y1_relegation_rate": 0.4,
+        "y2_eligible_count": 35,
+        "y2_relegated_count": 5,
+        "y2_conditional_relegation_rate": 0.1429,
+        "y3_eligible_count": 28,
+        "y3_relegated_count": 9,
+        "y3_conditional_relegation_rate": 0.3214,
+        "y5_eligible_count": 48,
+        "y5_survived_count": 14,
+        "y5_survival_rate": 0.2917
+      },
+      "ligue_1": {
+        "n_spells": 55,
+        "y1_relegated_count": 20,
+        "y1_relegation_rate": 0.3636,
+        "y2_eligible_count": 33,
+        "y2_relegated_count": 6,
+        "y2_conditional_relegation_rate": 0.1818,
+        "y3_eligible_count": 25,
+        "y3_relegated_count": 6,
+        "y3_conditional_relegation_rate": 0.24,
+        "y5_eligible_count": 44,
+        "y5_survived_count": 11,
+        "y5_survival_rate": 0.25
+      }
+    }
+  },
+  "relegation_slot_share": {
+    "overall": {
+      "promoted_relegated": 105,
+      "total_relegated": 282,
+      "share": 0.3723
+    },
+    "by_era": {
+      "2006-2010": {
+        "promoted_relegated": 27,
+        "total_relegated": 73,
+        "share": 0.3699
+      },
+      "2011-2015": {
+        "promoted_relegated": 24,
+        "total_relegated": 71,
+        "share": 0.338
+      },
+      "2016-2020": {
+        "promoted_relegated": 25,
+        "total_relegated": 67,
+        "share": 0.3731
+      },
+      "2021-2025": {
+        "promoted_relegated": 29,
+        "total_relegated": 71,
+        "share": 0.4085
+      }
+    },
+    "by_league": {
+      "premier_league": {
+        "promoted_relegated": 28,
+        "total_relegated": 60,
+        "share": 0.4667
+      },
+      "la_liga": {
+        "promoted_relegated": 18,
+        "total_relegated": 60,
+        "share": 0.3
+      },
+      "bundesliga": {
+        "promoted_relegated": 15,
+        "total_relegated": 46,
+        "share": 0.3261
+      },
+      "serie_a": {
+        "promoted_relegated": 24,
+        "total_relegated": 60,
+        "share": 0.4
+      },
+      "ligue_1": {
+        "promoted_relegated": 20,
+        "total_relegated": 56,
+        "share": 0.3571
+      }
+    },
+    "by_league_and_era": {
+      "premier_league": {
+        "2006-2010": {
+          "promoted_relegated": 7,
+          "total_relegated": 15,
+          "share": 0.4667
+        },
+        "2011-2015": {
+          "promoted_relegated": 5,
+          "total_relegated": 15,
+          "share": 0.3333
+        },
+        "2016-2020": {
+          "promoted_relegated": 7,
+          "total_relegated": 15,
+          "share": 0.4667
+        },
+        "2021-2025": {
+          "promoted_relegated": 9,
+          "total_relegated": 15,
+          "share": 0.6
+        }
+      },
+      "la_liga": {
+        "2006-2010": {
+          "promoted_relegated": 6,
+          "total_relegated": 15,
+          "share": 0.4
+        },
+        "2011-2015": {
+          "promoted_relegated": 2,
+          "total_relegated": 15,
+          "share": 0.1333
+        },
+        "2016-2020": {
+          "promoted_relegated": 5,
+          "total_relegated": 15,
+          "share": 0.3333
+        },
+        "2021-2025": {
+          "promoted_relegated": 5,
+          "total_relegated": 15,
+          "share": 0.3333
+        }
+      },
+      "bundesliga": {
+        "2006-2010": {
+          "promoted_relegated": 4,
+          "total_relegated": 13,
+          "share": 0.3077
+        },
+        "2011-2015": {
+          "promoted_relegated": 5,
+          "total_relegated": 11,
+          "share": 0.4545
+        },
+        "2016-2020": {
+          "promoted_relegated": 2,
+          "total_relegated": 11,
+          "share": 0.1818
+        },
+        "2021-2025": {
+          "promoted_relegated": 4,
+          "total_relegated": 11,
+          "share": 0.3636
+        }
+      },
+      "serie_a": {
+        "2006-2010": {
+          "promoted_relegated": 3,
+          "total_relegated": 15,
+          "share": 0.2
+        },
+        "2011-2015": {
+          "promoted_relegated": 6,
+          "total_relegated": 15,
+          "share": 0.4
+        },
+        "2016-2020": {
+          "promoted_relegated": 9,
+          "total_relegated": 15,
+          "share": 0.6
+        },
+        "2021-2025": {
+          "promoted_relegated": 6,
+          "total_relegated": 15,
+          "share": 0.4
+        }
+      },
+      "ligue_1": {
+        "2006-2010": {
+          "promoted_relegated": 7,
+          "total_relegated": 15,
+          "share": 0.4667
+        },
+        "2011-2015": {
+          "promoted_relegated": 6,
+          "total_relegated": 15,
+          "share": 0.4
+        },
+        "2016-2020": {
+          "promoted_relegated": 2,
+          "total_relegated": 11,
+          "share": 0.1818
+        },
+        "2021-2025": {
+          "promoted_relegated": 5,
+          "total_relegated": 15,
+          "share": 0.3333
+        }
+      }
+    }
+  },
+  "slot_recycling_by_league": {
+    "premier_league": {
+      "league_name": "Premier League",
+      "total_promotion_slots": 60,
+      "unique_promoted_clubs": 32,
+      "recycled_slots_count": 46,
+      "slot_recycling_rate": 0.7667,
+      "chronic_yoyo_clubs_count": 7,
+      "chronic_yoyo_clubs": [
+        {
+          "club_name": "Burnley",
+          "promotions_count": 5
+        },
+        {
+          "club_name": "Norwich City",
+          "promotions_count": 4
+        },
+        {
+          "club_name": "Fulham",
+          "promotions_count": 3
+        },
+        {
+          "club_name": "Sheffield United",
+          "promotions_count": 3
+        },
+        {
+          "club_name": "Watford",
+          "promotions_count": 3
+        },
+        {
+          "club_name": "West Bromwich Albion",
+          "promotions_count": 3
+        },
+        {
+          "club_name": "Hull City",
+          "promotions_count": 3
+        }
+      ]
+    },
+    "la_liga": {
+      "league_name": "La Liga",
+      "total_promotion_slots": 60,
+      "unique_promoted_clubs": 34,
+      "recycled_slots_count": 43,
+      "slot_recycling_rate": 0.7167,
+      "chronic_yoyo_clubs_count": 6,
+      "chronic_yoyo_clubs": [
+        {
+          "club_name": "Valladolid",
+          "promotions_count": 5
+        },
+        {
+          "club_name": "Levante",
+          "promotions_count": 4
+        },
+        {
+          "club_name": "Granada",
+          "promotions_count": 3
+        },
+        {
+          "club_name": "Rayo Vallecano",
+          "promotions_count": 3
+        },
+        {
+          "club_name": "Almería",
+          "promotions_count": 3
+        },
+        {
+          "club_name": "Elche",
+          "promotions_count": 3
+        }
+      ]
+    },
+    "bundesliga": {
+      "league_name": "Bundesliga",
+      "total_promotion_slots": 46,
+      "unique_promoted_clubs": 33,
+      "recycled_slots_count": 24,
+      "slot_recycling_rate": 0.5217,
+      "chronic_yoyo_clubs_count": 1,
+      "chronic_yoyo_clubs": [
+        {
+          "club_name": "1. FC Köln",
+          "promotions_count": 4
+        }
+      ]
+    },
+    "serie_a": {
+      "league_name": "Serie A",
+      "total_promotion_slots": 60,
+      "unique_promoted_clubs": 35,
+      "recycled_slots_count": 44,
+      "slot_recycling_rate": 0.7333,
+      "chronic_yoyo_clubs_count": 5,
+      "chronic_yoyo_clubs": [
+        {
+          "club_name": "Lecce",
+          "promotions_count": 4
+        },
+        {
+          "club_name": "Frosinone",
+          "promotions_count": 3
+        },
+        {
+          "club_name": "Empoli",
+          "promotions_count": 3
+        },
+        {
+          "club_name": "Hellas Verona",
+          "promotions_count": 3
+        },
+        {
+          "club_name": "Parma",
+          "promotions_count": 3
+        }
+      ]
+    },
+    "ligue_1": {
+      "league_name": "Ligue 1",
+      "total_promotion_slots": 55,
+      "unique_promoted_clubs": 32,
+      "recycled_slots_count": 37,
+      "slot_recycling_rate": 0.6727,
+      "chronic_yoyo_clubs_count": 5,
+      "chronic_yoyo_clubs": [
+        {
+          "club_name": "Metz",
+          "promotions_count": 6
+        },
+        {
+          "club_name": "Troyes",
+          "promotions_count": 4
+        },
+        {
+          "club_name": "Lens",
+          "promotions_count": 3
+        },
+        {
+          "club_name": "Caen",
+          "promotions_count": 3
+        },
+        {
+          "club_name": "Lorient",
+          "promotions_count": 3
+        }
+      ]
+    }
+  },
+  "by_season": [
+    {
+      "count": 15,
+      "y1_survived_count": 10,
+      "y1_relegated_count": 5,
+      "y1_survival_rate": 0.6667,
+      "y1_relegation_rate": 0.3333,
+      "y2_survival_rate": 0.5333,
+      "y3_survival_rate": 0.3333,
+      "avg_y1_position": 14.27,
+      "median_y1_position": 15,
+      "avg_y1_position_pct": 0.2873,
+      "avg_y1_ppg": 1.118,
+      "avg_y1_points_above_relegation": 3.73,
+      "y1_europe_count": 0,
+      "y1_europe_rate": 0.0,
+      "ever_europe_count": 0,
+      "ever_europe_rate": 0.0,
+      "immediate_bounce_back_count": 0,
+      "immediate_bounce_back_rate": 0.0,
+      "repeat_promotion_rate": 0.0,
+      "avg_spell_length_seasons": 3.53,
+      "y1_finish_bands": {
+        "top_half": 4,
+        "relegated": 5,
+        "lower_mid": 6
+      },
+      "outcome_categories": {
+        "survived_then_relegated": 5,
+        "immediately_relegated": 5,
+        "established_mid_table": 5
+      },
+      "outcome_5yr_window": {
+        "survived_then_relegated": 7,
+        "immediately_relegated": 5,
+        "established_mid_table": 3
+      },
+      "season": "2006-07",
+      "start_year": 2006
+    },
+    {
+      "count": 15,
+      "y1_survived_count": 8,
+      "y1_relegated_count": 7,
+      "y1_survival_rate": 0.5333,
+      "y1_relegation_rate": 0.4667,
+      "y2_survival_rate": 0.4,
+      "y3_survival_rate": 0.3333,
+      "avg_y1_position": 14.2,
+      "median_y1_position": 15,
+      "avg_y1_position_pct": 0.2875,
+      "avg_y1_ppg": 1.063,
+      "avg_y1_points_above_relegation": 2.6,
+      "y1_europe_count": 1,
+      "y1_europe_rate": 0.0667,
+      "ever_europe_count": 3,
+      "ever_europe_rate": 0.2,
+      "immediate_bounce_back_count": 6,
+      "immediate_bounce_back_rate": 0.4,
+      "repeat_promotion_rate": 0.0,
+      "avg_spell_length_seasons": 5.4,
+      "y1_finish_bands": {
+        "lower_mid": 4,
+        "relegated": 7,
+        "top_half": 3,
+        "europe": 1
+      },
+      "outcome_categories": {
+        "established_mid_table": 2,
+        "immediately_relegated": 7,
+        "survived_then_relegated": 3,
+        "overperformed": 3
+      },
+      "outcome_5yr_window": {
+        "established_mid_table": 1,
+        "immediately_relegated": 7,
+        "survived_then_relegated": 4,
+        "overperformed": 3
+      },
+      "season": "2007-08",
+      "start_year": 2007
+    },
+    {
+      "count": 15,
+      "y1_survived_count": 10,
+      "y1_relegated_count": 5,
+      "y1_survival_rate": 0.6667,
+      "y1_relegation_rate": 0.3333,
+      "y2_survival_rate": 0.5333,
+      "y3_survival_rate": 0.5333,
+      "avg_y1_position": 15.27,
+      "median_y1_position": 16,
+      "avg_y1_position_pct": 0.2363,
+      "avg_y1_ppg": 1.047,
+      "avg_y1_points_above_relegation": 3.4,
+      "y1_europe_count": 0,
+      "y1_europe_rate": 0.0,
+      "ever_europe_count": 4,
+      "ever_europe_rate": 0.2667,
+      "immediate_bounce_back_count": 3,
+      "immediate_bounce_back_rate": 0.2,
+      "repeat_promotion_rate": 0.0,
+      "avg_spell_length_seasons": 6,
+      "y1_finish_bands": {
+        "relegated": 5,
+        "lower_mid": 8,
+        "top_half": 2
+      },
+      "outcome_categories": {
+        "immediately_relegated": 5,
+        "overperformed": 4,
+        "survived_then_relegated": 2,
+        "established_mid_table": 4
+      },
+      "outcome_5yr_window": {
+        "immediately_relegated": 5,
+        "overperformed": 3,
+        "survived_then_relegated": 4,
+        "established_mid_table": 3
+      },
+      "season": "2008-09",
+      "start_year": 2008
+    },
+    {
+      "count": 15,
+      "y1_survived_count": 10,
+      "y1_relegated_count": 5,
+      "y1_survival_rate": 0.6667,
+      "y1_relegation_rate": 0.3333,
+      "y2_survival_rate": 0.4667,
+      "y3_survival_rate": 0.4,
+      "avg_y1_position": 13.8,
+      "median_y1_position": 14,
+      "avg_y1_position_pct": 0.3115,
+      "avg_y1_ppg": 1.113,
+      "avg_y1_points_above_relegation": 9.2,
+      "y1_europe_count": 1,
+      "y1_europe_rate": 0.0667,
+      "ever_europe_count": 4,
+      "ever_europe_rate": 0.2667,
+      "immediate_bounce_back_count": 6,
+      "immediate_bounce_back_rate": 0.4,
+      "repeat_promotion_rate": 0.0667,
+      "avg_spell_length_seasons": 4.53,
+      "y1_finish_bands": {
+        "lower_mid": 5,
+        "top_half": 4,
+        "relegated": 5,
+        "europe": 1
+      },
+      "outcome_categories": {
+        "survived_then_relegated": 3,
+        "overperformed": 4,
+        "immediately_relegated": 5,
+        "established_mid_table": 3
+      },
+      "outcome_5yr_window": {
+        "survived_then_relegated": 5,
+        "overperformed": 4,
+        "immediately_relegated": 5,
+        "established_mid_table": 1
+      },
+      "season": "2009-10",
+      "start_year": 2009
+    },
+    {
+      "count": 14,
+      "y1_survived_count": 9,
+      "y1_relegated_count": 5,
+      "y1_survival_rate": 0.6429,
+      "y1_relegation_rate": 0.3571,
+      "y2_survival_rate": 0.3571,
+      "y3_survival_rate": 0.2857,
+      "avg_y1_position": 15.5,
+      "median_y1_position": 15.5,
+      "avg_y1_position_pct": 0.2267,
+      "avg_y1_ppg": 1.069,
+      "avg_y1_points_above_relegation": 0.43,
+      "y1_europe_count": 0,
+      "y1_europe_rate": 0.0,
+      "ever_europe_count": 3,
+      "ever_europe_rate": 0.2143,
+      "immediate_bounce_back_count": 4,
+      "immediate_bounce_back_rate": 0.2857,
+      "repeat_promotion_rate": 0.2857,
+      "avg_spell_length_seasons": 3.71,
+      "y1_finish_bands": {
+        "lower_mid": 8,
+        "relegated": 5,
+        "top_half": 1
+      },
+      "outcome_categories": {
+        "overperformed": 3,
+        "established_mid_table": 1,
+        "immediately_relegated": 5,
+        "survived_then_relegated": 5
+      },
+      "outcome_5yr_window": {
+        "overperformed": 3,
+        "established_mid_table": 1,
+        "immediately_relegated": 5,
+        "survived_then_relegated": 5
+      },
+      "season": "2010-11",
+      "start_year": 2010
+    },
+    {
+      "count": 14,
+      "y1_survived_count": 11,
+      "y1_relegated_count": 3,
+      "y1_survival_rate": 0.7857,
+      "y1_relegation_rate": 0.2143,
+      "y2_survival_rate": 0.6429,
+      "y3_survival_rate": 0.4286,
+      "avg_y1_position": 14.57,
+      "median_y1_position": 14.5,
+      "avg_y1_position_pct": 0.2733,
+      "avg_y1_ppg": 1.107,
+      "avg_y1_points_above_relegation": 4.71,
+      "y1_europe_count": 0,
+      "y1_europe_rate": 0.0,
+      "ever_europe_count": 4,
+      "ever_europe_rate": 0.2857,
+      "immediate_bounce_back_count": 3,
+      "immediate_bounce_back_rate": 0.2143,
+      "repeat_promotion_rate": 0.0714,
+      "avg_spell_length_seasons": 4.86,
+      "y1_finish_bands": {
+        "lower_mid": 10,
+        "relegated": 3,
+        "top_half": 1
+      },
+      "outcome_categories": {
+        "survived_then_relegated": 4,
+        "overperformed": 4,
+        "established_mid_table": 3,
+        "immediately_relegated": 3
+      },
+      "outcome_5yr_window": {
+        "survived_then_relegated": 6,
+        "overperformed": 3,
+        "established_mid_table": 2,
+        "immediately_relegated": 3
+      },
+      "season": "2011-12",
+      "start_year": 2011
+    },
+    {
+      "count": 15,
+      "y1_survived_count": 9,
+      "y1_relegated_count": 6,
+      "y1_survival_rate": 0.6,
+      "y1_relegation_rate": 0.4,
+      "y2_survival_rate": 0.5333,
+      "y3_survival_rate": 0.5333,
+      "avg_y1_position": 15.27,
+      "median_y1_position": 16,
+      "avg_y1_position_pct": 0.2334,
+      "avg_y1_ppg": 1.007,
+      "avg_y1_points_above_relegation": 3.07,
+      "y1_europe_count": 1,
+      "y1_europe_rate": 0.0667,
+      "ever_europe_count": 6,
+      "ever_europe_rate": 0.4,
+      "immediate_bounce_back_count": 4,
+      "immediate_bounce_back_rate": 0.2667,
+      "repeat_promotion_rate": 0.2,
+      "avg_spell_length_seasons": 6.33,
+      "y1_finish_bands": {
+        "relegated": 6,
+        "lower_mid": 7,
+        "top_half": 1,
+        "europe": 1
+      },
+      "outcome_categories": {
+        "immediately_relegated": 6,
+        "overperformed": 6,
+        "survived_then_relegated": 1,
+        "established_mid_table": 2
+      },
+      "outcome_5yr_window": {
+        "immediately_relegated": 6,
+        "overperformed": 6,
+        "survived_then_relegated": 3
+      },
+      "season": "2012-13",
+      "start_year": 2012
+    },
+    {
+      "count": 14,
+      "y1_survived_count": 11,
+      "y1_relegated_count": 3,
+      "y1_survival_rate": 0.7857,
+      "y1_relegation_rate": 0.2143,
+      "y2_survival_rate": 0.5714,
+      "y3_survival_rate": 0.5,
+      "avg_y1_position": 13.79,
+      "median_y1_position": 16.0,
+      "avg_y1_position_pct": 0.3151,
+      "avg_y1_ppg": 1.139,
+      "avg_y1_points_above_relegation": 8.14,
+      "y1_europe_count": 4,
+      "y1_europe_rate": 0.2857,
+      "ever_europe_count": 8,
+      "ever_europe_rate": 0.5714,
+      "immediate_bounce_back_count": 2,
+      "immediate_bounce_back_rate": 0.1429,
+      "repeat_promotion_rate": 0.3571,
+      "avg_spell_length_seasons": 6.5,
+      "y1_finish_bands": {
+        "relegated": 3,
+        "europe": 4,
+        "lower_mid": 6,
+        "top_half": 1
+      },
+      "outcome_categories": {
+        "immediately_relegated": 3,
+        "overperformed": 8,
+        "survived_then_relegated": 3
+      },
+      "outcome_5yr_window": {
+        "immediately_relegated": 3,
+        "overperformed": 6,
+        "established_mid_table": 2,
+        "survived_then_relegated": 3
+      },
+      "season": "2013-14",
+      "start_year": 2013
+    },
+    {
+      "count": 14,
+      "y1_survived_count": 7,
+      "y1_relegated_count": 7,
+      "y1_survival_rate": 0.5,
+      "y1_relegation_rate": 0.5,
+      "y2_survival_rate": 0.5,
+      "y3_survival_rate": 0.3571,
+      "avg_y1_position": 16.71,
+      "median_y1_position": 18.0,
+      "avg_y1_position_pct": 0.1605,
+      "avg_y1_ppg": 0.927,
+      "avg_y1_points_above_relegation": 0.86,
+      "y1_europe_count": 0,
+      "y1_europe_rate": 0.0,
+      "ever_europe_count": 2,
+      "ever_europe_rate": 0.1429,
+      "immediate_bounce_back_count": 3,
+      "immediate_bounce_back_rate": 0.2143,
+      "repeat_promotion_rate": 0.5714,
+      "avg_spell_length_seasons": 3,
+      "y1_finish_bands": {
+        "lower_mid": 7,
+        "relegated": 7
+      },
+      "outcome_categories": {
+        "overperformed": 2,
+        "immediately_relegated": 7,
+        "established_mid_table": 3,
+        "survived_then_relegated": 2
+      },
+      "outcome_5yr_window": {
+        "overperformed": 2,
+        "immediately_relegated": 7,
+        "established_mid_table": 1,
+        "survived_then_relegated": 4
+      },
+      "season": "2014-15",
+      "start_year": 2014
+    },
+    {
+      "count": 14,
+      "y1_survived_count": 9,
+      "y1_relegated_count": 5,
+      "y1_survival_rate": 0.6429,
+      "y1_relegation_rate": 0.3571,
+      "y2_survival_rate": 0.4286,
+      "y3_survival_rate": 0.3571,
+      "avg_y1_position": 15,
+      "median_y1_position": 15.0,
+      "avg_y1_position_pct": 0.253,
+      "avg_y1_ppg": 1.038,
+      "avg_y1_points_above_relegation": 1.5,
+      "y1_europe_count": 0,
+      "y1_europe_rate": 0.0,
+      "ever_europe_count": 2,
+      "ever_europe_rate": 0.1429,
+      "immediate_bounce_back_count": 3,
+      "immediate_bounce_back_rate": 0.2143,
+      "repeat_promotion_rate": 0.4286,
+      "avg_spell_length_seasons": 3.86,
+      "y1_finish_bands": {
+        "lower_mid": 7,
+        "relegated": 5,
+        "top_half": 2
+      },
+      "outcome_categories": {
+        "established_mid_table": 3,
+        "immediately_relegated": 5,
+        "overperformed": 2,
+        "survived_then_relegated": 4
+      },
+      "outcome_5yr_window": {
+        "survived_then_relegated": 6,
+        "immediately_relegated": 5,
+        "overperformed": 1,
+        "established_mid_table": 2
+      },
+      "season": "2015-16",
+      "start_year": 2015
+    },
+    {
+      "count": 14,
+      "y1_survived_count": 9,
+      "y1_relegated_count": 5,
+      "y1_survival_rate": 0.6429,
+      "y1_relegation_rate": 0.3571,
+      "y2_survival_rate": 0.5,
+      "y3_survival_rate": 0.5,
+      "avg_y1_position": 14.57,
+      "median_y1_position": 16.5,
+      "avg_y1_position_pct": 0.2826,
+      "avg_y1_ppg": 1.046,
+      "avg_y1_points_above_relegation": 5.71,
+      "y1_europe_count": 2,
+      "y1_europe_rate": 0.1429,
+      "ever_europe_count": 3,
+      "ever_europe_rate": 0.2143,
+      "immediate_bounce_back_count": 5,
+      "immediate_bounce_back_rate": 0.3571,
+      "repeat_promotion_rate": 0.4286,
+      "avg_spell_length_seasons": 4,
+      "y1_finish_bands": {
+        "lower_mid": 6,
+        "relegated": 5,
+        "top_half": 1,
+        "europe": 2
+      },
+      "outcome_categories": {
+        "overperformed": 3,
+        "immediately_relegated": 5,
+        "established_mid_table": 4,
+        "survived_then_relegated": 2
+      },
+      "outcome_5yr_window": {
+        "overperformed": 3,
+        "immediately_relegated": 5,
+        "established_mid_table": 2,
+        "survived_then_relegated": 4
+      },
+      "season": "2016-17",
+      "start_year": 2016
+    },
+    {
+      "count": 14,
+      "y1_survived_count": 11,
+      "y1_relegated_count": 3,
+      "y1_survival_rate": 0.7857,
+      "y1_relegation_rate": 0.2143,
+      "y2_survival_rate": 0.5,
+      "y3_survival_rate": 0.3571,
+      "avg_y1_position": 14.07,
+      "median_y1_position": 15.0,
+      "avg_y1_position_pct": 0.3041,
+      "avg_y1_ppg": 1.078,
+      "avg_y1_points_above_relegation": 7.93,
+      "y1_europe_count": 0,
+      "y1_europe_rate": 0.0,
+      "ever_europe_count": 4,
+      "ever_europe_rate": 0.2857,
+      "immediate_bounce_back_count": 7,
+      "immediate_bounce_back_rate": 0.5,
+      "repeat_promotion_rate": 0.3571,
+      "avg_spell_length_seasons": 4.14,
+      "y1_finish_bands": {
+        "top_half": 4,
+        "lower_mid": 7,
+        "relegated": 3
+      },
+      "outcome_categories": {
+        "overperformed": 4,
+        "survived_then_relegated": 6,
+        "established_mid_table": 1,
+        "immediately_relegated": 3
+      },
+      "outcome_5yr_window": {
+        "established_mid_table": 2,
+        "survived_then_relegated": 7,
+        "overperformed": 2,
+        "immediately_relegated": 3
+      },
+      "season": "2017-18",
+      "start_year": 2017
+    },
+    {
+      "count": 13,
+      "y1_survived_count": 6,
+      "y1_relegated_count": 7,
+      "y1_survival_rate": 0.4615,
+      "y1_relegation_rate": 0.5385,
+      "y2_survival_rate": 0.3846,
+      "y3_survival_rate": 0.1538,
+      "avg_y1_position": 15,
+      "median_y1_position": 18,
+      "avg_y1_position_pct": 0.2508,
+      "avg_y1_ppg": 1.023,
+      "avg_y1_points_above_relegation": 3.77,
+      "y1_europe_count": 1,
+      "y1_europe_rate": 0.0769,
+      "ever_europe_count": 2,
+      "ever_europe_rate": 0.1538,
+      "immediate_bounce_back_count": 1,
+      "immediate_bounce_back_rate": 0.0769,
+      "repeat_promotion_rate": 0.7692,
+      "avg_spell_length_seasons": 2.54,
+      "y1_finish_bands": {
+        "europe": 1,
+        "relegated": 7,
+        "lower_mid": 3,
+        "top_half": 2
+      },
+      "outcome_categories": {
+        "overperformed": 2,
+        "immediately_relegated": 7,
+        "survived_then_relegated": 4
+      },
+      "outcome_5yr_window": {
+        "overperformed": 2,
+        "immediately_relegated": 7,
+        "survived_then_relegated": 4
+      },
+      "season": "2018-19",
+      "start_year": 2018
+    },
+    {
+      "count": 14,
+      "y1_survived_count": 9,
+      "y1_relegated_count": 5,
+      "y1_survival_rate": 0.6429,
+      "y1_relegation_rate": 0.3571,
+      "y2_survival_rate": 0.5714,
+      "y3_survival_rate": 0.4286,
+      "avg_y1_position": 14.29,
+      "median_y1_position": 14.5,
+      "avg_y1_position_pct": 0.2831,
+      "avg_y1_ppg": 1.054,
+      "avg_y1_points_above_relegation": 5.29,
+      "y1_europe_count": 1,
+      "y1_europe_rate": 0.0714,
+      "ever_europe_count": 6,
+      "ever_europe_rate": 0.4286,
+      "immediate_bounce_back_count": 3,
+      "immediate_bounce_back_rate": 0.2143,
+      "repeat_promotion_rate": 0.7857,
+      "avg_spell_length_seasons": 3.79,
+      "y1_finish_bands": {
+        "relegated": 5,
+        "top_half": 3,
+        "lower_mid": 5,
+        "europe": 1
+      },
+      "outcome_categories": {
+        "immediately_relegated": 5,
+        "survived_then_relegated": 2,
+        "overperformed": 6,
+        "established_mid_table": 1
+      },
+      "outcome_5yr_window": {
+        "immediately_relegated": 5,
+        "survived_then_relegated": 2,
+        "overperformed": 6,
+        "established_mid_table": 1
+      },
+      "season": "2019-20",
+      "start_year": 2019
+    },
+    {
+      "count": 13,
+      "y1_survived_count": 8,
+      "y1_relegated_count": 5,
+      "y1_survival_rate": 0.6154,
+      "y1_relegation_rate": 0.3846,
+      "y2_survival_rate": 0.5385,
+      "y3_survival_rate": 0.3077,
+      "avg_y1_position": 14.77,
+      "median_y1_position": 16,
+      "avg_y1_position_pct": 0.2648,
+      "avg_y1_ppg": 1.033,
+      "avg_y1_points_above_relegation": 6.46,
+      "y1_europe_count": 0,
+      "y1_europe_rate": 0.0,
+      "ever_europe_count": 2,
+      "ever_europe_rate": 0.1538,
+      "immediate_bounce_back_count": 3,
+      "immediate_bounce_back_rate": 0.2308,
+      "repeat_promotion_rate": 0.6923,
+      "avg_spell_length_seasons": 2.77,
+      "y1_finish_bands": {
+        "top_half": 3,
+        "relegated": 5,
+        "lower_mid": 5
+      },
+      "outcome_categories": {
+        "survived_then_relegated": 4,
+        "immediately_relegated": 5,
+        "established_mid_table": 2,
+        "overperformed": 2
+      },
+      "outcome_5yr_window": {
+        "survived_then_relegated": 6,
+        "immediately_relegated": 5,
+        "overperformed": 2
+      },
+      "season": "2020-21",
+      "start_year": 2020
+    },
+    {
+      "count": 13,
+      "y1_survived_count": 9,
+      "y1_relegated_count": 4,
+      "y1_survival_rate": 0.6923,
+      "y1_relegation_rate": 0.3077,
+      "y2_survival_rate": 0.5385,
+      "y3_survival_rate": 0.3846,
+      "avg_y1_position": 16,
+      "median_y1_position": 16,
+      "avg_y1_position_pct": 0.1967,
+      "avg_y1_ppg": 0.919,
+      "avg_y1_points_above_relegation": 1.38,
+      "y1_europe_count": 0,
+      "y1_europe_rate": 0.0,
+      "ever_europe_count": 1,
+      "ever_europe_rate": 0.0769,
+      "immediate_bounce_back_count": 4,
+      "immediate_bounce_back_rate": 0.3077,
+      "repeat_promotion_rate": 0.6154,
+      "avg_spell_length_seasons": 2.85,
+      "y1_finish_bands": {
+        "relegated": 4,
+        "lower_mid": 9
+      },
+      "outcome_categories": {
+        "immediately_relegated": 4,
+        "established_mid_table": 4,
+        "survived_then_relegated": 4,
+        "overperformed": 1
+      },
+      "outcome_5yr_window": {
+        "immediately_relegated": 4,
+        "established_mid_table": 1,
+        "survived_then_relegated": 7,
+        "overperformed": 1
+      },
+      "season": "2021-22",
+      "start_year": 2021
+    },
+    {
+      "count": 14,
+      "y1_survived_count": 9,
+      "y1_relegated_count": 5,
+      "y1_survival_rate": 0.6429,
+      "y1_relegation_rate": 0.3571,
+      "y2_survival_rate": 0.5714,
+      "y3_survival_rate": 0.5,
+      "avg_y1_position": 15,
+      "median_y1_position": 16.0,
+      "avg_y1_position_pct": 0.2508,
+      "avg_y1_ppg": 1.049,
+      "avg_y1_points_above_relegation": 4.86,
+      "y1_europe_count": 1,
+      "y1_europe_rate": 0.0714,
+      "ever_europe_count": 4,
+      "ever_europe_rate": 0.2857,
+      "immediate_bounce_back_count": 4,
+      "immediate_bounce_back_rate": 0.2857,
+      "repeat_promotion_rate": 0.5,
+      "avg_spell_length_seasons": 2.71,
+      "y1_finish_bands": {
+        "top_half": 2,
+        "lower_mid": 6,
+        "relegated": 5,
+        "europe": 1
+      },
+      "outcome_categories": {
+        "established_mid_table": 3,
+        "overperformed": 4,
+        "survived_then_relegated": 2,
+        "immediately_relegated": 5
+      },
+      "outcome_5yr_window": {
+        "right_censored": 3,
+        "overperformed": 4,
+        "survived_then_relegated": 2,
+        "immediately_relegated": 5
+      },
+      "season": "2022-23",
+      "start_year": 2022
+    },
+    {
+      "count": 13,
+      "y1_survived_count": 6,
+      "y1_relegated_count": 7,
+      "y1_survival_rate": 0.4615,
+      "y1_relegation_rate": 0.5385,
+      "y2_survival_rate": 0.3846,
+      "y3_survival_rate": 0.3077,
+      "avg_y1_position": 15.77,
+      "median_y1_position": 16,
+      "avg_y1_position_pct": 0.1974,
+      "avg_y1_ppg": 0.865,
+      "avg_y1_points_above_relegation": 1.46,
+      "y1_europe_count": 1,
+      "y1_europe_rate": 0.0769,
+      "ever_europe_count": 1,
+      "ever_europe_rate": 0.0769,
+      "immediate_bounce_back_count": 6,
+      "immediate_bounce_back_rate": 0.4615,
+      "repeat_promotion_rate": 0.8462,
+      "avg_spell_length_seasons": 1.85,
+      "y1_finish_bands": {
+        "relegated": 7,
+        "lower_mid": 4,
+        "top_half": 1,
+        "europe": 1
+      },
+      "outcome_categories": {
+        "immediately_relegated": 7,
+        "survived_then_relegated": 1,
+        "in_progress": 4,
+        "overperformed": 1
+      },
+      "outcome_5yr_window": {
+        "immediately_relegated": 7,
+        "survived_then_relegated": 1,
+        "right_censored": 4,
+        "overperformed": 1
+      },
+      "season": "2023-24",
+      "start_year": 2023
+    },
+    {
+      "count": 14,
+      "y1_survived_count": 6,
+      "y1_relegated_count": 8,
+      "y1_survival_rate": 0.4286,
+      "y1_relegation_rate": 0.5714,
+      "y2_survival_rate": 0.3571,
+      "y3_survival_rate": 0.0,
+      "avg_y1_position": 16.21,
+      "median_y1_position": 17.0,
+      "avg_y1_position_pct": 0.1692,
+      "avg_y1_ppg": 0.856,
+      "avg_y1_points_above_relegation": -0.07,
+      "y1_europe_count": 0,
+      "y1_europe_rate": 0.0,
+      "ever_europe_count": 1,
+      "ever_europe_rate": 0.0714,
+      "immediate_bounce_back_count": 6,
+      "immediate_bounce_back_rate": 0.4286,
+      "repeat_promotion_rate": 0.7143,
+      "avg_spell_length_seasons": 1.43,
+      "y1_finish_bands": {
+        "relegated": 8,
+        "lower_mid": 5,
+        "top_half": 1
+      },
+      "outcome_categories": {
+        "immediately_relegated": 8,
+        "in_progress": 4,
+        "survived_then_relegated": 1,
+        "overperformed": 1
+      },
+      "outcome_5yr_window": {
+        "immediately_relegated": 8,
+        "right_censored": 4,
+        "survived_then_relegated": 1,
+        "overperformed": 1
+      },
+      "season": "2024-25",
+      "start_year": 2024
+    },
+    {
+      "count": 14,
+      "y1_survived_count": 9,
+      "y1_relegated_count": 5,
+      "y1_survival_rate": 0.6429,
+      "y1_relegation_rate": 0.3571,
+      "y2_survival_rate": 0.0,
+      "y3_survival_rate": 0.0,
+      "avg_y1_position": 14.71,
+      "median_y1_position": 14.5,
+      "avg_y1_position_pct": 0.2512,
+      "avg_y1_ppg": 1.005,
+      "avg_y1_points_above_relegation": 2.79,
+      "y1_europe_count": 1,
+      "y1_europe_rate": 0.0714,
+      "ever_europe_count": 1,
+      "ever_europe_rate": 0.0714,
+      "immediate_bounce_back_count": 5,
+      "immediate_bounce_back_rate": 0.3571,
+      "repeat_promotion_rate": 0.7143,
+      "avg_spell_length_seasons": 1,
+      "y1_finish_bands": {
+        "lower_mid": 8,
+        "relegated": 5,
+        "europe": 1
+      },
+      "outcome_categories": {
+        "in_progress": 8,
+        "immediately_relegated": 5,
+        "overperformed": 1
+      },
+      "outcome_5yr_window": {
+        "right_censored": 8,
+        "immediately_relegated": 5,
+        "overperformed": 1
+      },
+      "season": "2025-26",
+      "start_year": 2025
+    }
+  ],
+  "by_promotion_method": {
+    "champion": {
+      "count": 100,
+      "y1_survived_count": 72,
+      "y1_relegated_count": 28,
+      "y1_survival_rate": 0.72,
+      "y1_relegation_rate": 0.28,
+      "y2_survival_rate": 0.5263,
+      "y3_survival_rate": 0.4194,
+      "avg_y1_position": 14.23,
+      "median_y1_position": 15.0,
+      "avg_y1_position_pct": 0.2879,
+      "avg_y1_ppg": 1.084,
+      "avg_y1_points_above_relegation": 5.97,
+      "y1_europe_count": 6,
+      "y1_europe_rate": 0.06,
+      "ever_europe_count": 23,
+      "ever_europe_rate": 0.23,
+      "immediate_bounce_back_count": 36,
+      "immediate_bounce_back_rate": 0.36,
+      "repeat_promotion_rate": 0.48,
+      "avg_spell_length_seasons": 3.99,
+      "y1_finish_bands": {
+        "top_half": 15,
+        "lower_mid": 51,
+        "relegated": 28,
+        "europe": 6
+      },
+      "outcome_categories": {
+        "survived_then_relegated": 24,
+        "established_mid_table": 17,
+        "immediately_relegated": 28,
+        "overperformed": 23,
+        "in_progress": 8
+      },
+      "outcome_5yr_window": {
+        "survived_then_relegated": 33,
+        "established_mid_table": 8,
+        "immediately_relegated": 28,
+        "overperformed": 21,
+        "right_censored": 10
+      }
+    },
+    "automatic": {
+      "count": 120,
+      "y1_survived_count": 75,
+      "y1_relegated_count": 45,
+      "y1_survival_rate": 0.625,
+      "y1_relegation_rate": 0.375,
+      "y2_survival_rate": 0.4872,
+      "y3_survival_rate": 0.3739,
+      "avg_y1_position": 14.81,
+      "median_y1_position": 16.0,
+      "avg_y1_position_pct": 0.256,
+      "avg_y1_ppg": 1.041,
+      "avg_y1_points_above_relegation": 3.89,
+      "y1_europe_count": 7,
+      "y1_europe_rate": 0.0583,
+      "ever_europe_count": 26,
+      "ever_europe_rate": 0.2167,
+      "immediate_bounce_back_count": 25,
+      "immediate_bounce_back_rate": 0.2083,
+      "repeat_promotion_rate": 0.35,
+      "avg_spell_length_seasons": 4.02,
+      "y1_finish_bands": {
+        "relegated": 45,
+        "lower_mid": 52,
+        "top_half": 16,
+        "europe": 7
+      },
+      "outcome_categories": {
+        "immediately_relegated": 45,
+        "overperformed": 26,
+        "established_mid_table": 20,
+        "survived_then_relegated": 24,
+        "in_progress": 5
+      },
+      "outcome_5yr_window": {
+        "immediately_relegated": 45,
+        "overperformed": 23,
+        "established_mid_table": 9,
+        "survived_then_relegated": 37,
+        "right_censored": 6
+      }
+    },
+    "playoff_winner": {
+      "count": 61,
+      "y1_survived_count": 29,
+      "y1_relegated_count": 32,
+      "y1_survival_rate": 0.4754,
+      "y1_relegation_rate": 0.5246,
+      "y2_survival_rate": 0.4,
+      "y3_survival_rate": 0.2881,
+      "avg_y1_position": 16.3,
+      "median_y1_position": 17,
+      "avg_y1_position_pct": 0.1875,
+      "avg_y1_ppg": 0.917,
+      "avg_y1_points_above_relegation": 0.43,
+      "y1_europe_count": 1,
+      "y1_europe_rate": 0.0164,
+      "ever_europe_count": 12,
+      "ever_europe_rate": 0.1967,
+      "immediate_bounce_back_count": 17,
+      "immediate_bounce_back_rate": 0.2787,
+      "repeat_promotion_rate": 0.4098,
+      "avg_spell_length_seasons": 2.98,
+      "y1_finish_bands": {
+        "relegated": 32,
+        "lower_mid": 23,
+        "top_half": 5,
+        "europe": 1
+      },
+      "outcome_categories": {
+        "immediately_relegated": 32,
+        "survived_then_relegated": 10,
+        "overperformed": 12,
+        "established_mid_table": 4,
+        "in_progress": 3
+      },
+      "outcome_5yr_window": {
+        "immediately_relegated": 32,
+        "survived_then_relegated": 11,
+        "overperformed": 10,
+        "established_mid_table": 5,
+        "right_censored": 3
+      }
+    }
+  },
+  "by_league_and_promotion_method": {
+    "premier_league": {
+      "champion": {
+        "count": 20,
+        "y1_survived_count": 13,
+        "y1_relegated_count": 7,
+        "y1_survival_rate": 0.65,
+        "y1_relegation_rate": 0.35,
+        "y2_survival_rate": 0.5263,
+        "y3_survival_rate": 0.4211,
+        "avg_y1_position": 14.95,
+        "median_y1_position": 15.5,
+        "avg_y1_position_pct": 0.2658,
+        "avg_y1_ppg": 1.025,
+        "avg_y1_points_above_relegation": 5.15,
+        "y1_europe_count": 1,
+        "y1_europe_rate": 0.05,
+        "ever_europe_count": 5,
+        "ever_europe_rate": 0.25,
+        "immediate_bounce_back_count": 8,
+        "immediate_bounce_back_rate": 0.4,
+        "repeat_promotion_rate": 0.5,
+        "avg_spell_length_seasons": 3.75,
+        "y1_finish_bands": {
+          "top_half": 4,
+          "lower_mid": 8,
+          "relegated": 7,
+          "europe": 1
+        },
+        "outcome_categories": {
+          "survived_then_relegated": 4,
+          "established_mid_table": 3,
+          "immediately_relegated": 7,
+          "overperformed": 5,
+          "in_progress": 1
+        },
+        "outcome_5yr_window": {
+          "survived_then_relegated": 5,
+          "established_mid_table": 2,
+          "immediately_relegated": 7,
+          "overperformed": 4,
+          "right_censored": 2
+        }
+      },
+      "automatic": {
+        "count": 20,
+        "y1_survived_count": 10,
+        "y1_relegated_count": 10,
+        "y1_survival_rate": 0.5,
+        "y1_relegation_rate": 0.5,
+        "y2_survival_rate": 0.35,
+        "y3_survival_rate": 0.3,
+        "avg_y1_position": 15.75,
+        "median_y1_position": 17.0,
+        "avg_y1_position_pct": 0.2237,
+        "avg_y1_ppg": 0.95,
+        "avg_y1_points_above_relegation": 2.3,
+        "y1_europe_count": 1,
+        "y1_europe_rate": 0.05,
+        "ever_europe_count": 6,
+        "ever_europe_rate": 0.3,
+        "immediate_bounce_back_count": 5,
+        "immediate_bounce_back_rate": 0.25,
+        "repeat_promotion_rate": 0.6,
+        "avg_spell_length_seasons": 3.3,
+        "y1_finish_bands": {
+          "relegated": 10,
+          "lower_mid": 7,
+          "top_half": 2,
+          "europe": 1
+        },
+        "outcome_categories": {
+          "immediately_relegated": 10,
+          "overperformed": 6,
+          "established_mid_table": 2,
+          "survived_then_relegated": 2
+        },
+        "outcome_5yr_window": {
+          "immediately_relegated": 10,
+          "overperformed": 5,
+          "established_mid_table": 2,
+          "survived_then_relegated": 3
+        }
+      },
+      "playoff_winner": {
+        "count": 20,
+        "y1_survived_count": 9,
+        "y1_relegated_count": 11,
+        "y1_survival_rate": 0.45,
+        "y1_relegation_rate": 0.55,
+        "y2_survival_rate": 0.3158,
+        "y3_survival_rate": 0.3158,
+        "avg_y1_position": 16.35,
+        "median_y1_position": 18.0,
+        "avg_y1_position_pct": 0.1921,
+        "avg_y1_ppg": 0.896,
+        "avg_y1_points_above_relegation": 0.25,
+        "y1_europe_count": 1,
+        "y1_europe_rate": 0.05,
+        "ever_europe_count": 6,
+        "ever_europe_rate": 0.3,
+        "immediate_bounce_back_count": 6,
+        "immediate_bounce_back_rate": 0.3,
+        "repeat_promotion_rate": 0.3,
+        "avg_spell_length_seasons": 3.3,
+        "y1_finish_bands": {
+          "relegated": 11,
+          "lower_mid": 7,
+          "top_half": 1,
+          "europe": 1
+        },
+        "outcome_categories": {
+          "immediately_relegated": 11,
+          "survived_then_relegated": 2,
+          "overperformed": 6,
+          "established_mid_table": 1
+        },
+        "outcome_5yr_window": {
+          "immediately_relegated": 11,
+          "survived_then_relegated": 2,
+          "overperformed": 5,
+          "established_mid_table": 2
+        }
+      }
+    },
+    "la_liga": {
+      "champion": {
+        "count": 20,
+        "y1_survived_count": 13,
+        "y1_relegated_count": 7,
+        "y1_survival_rate": 0.65,
+        "y1_relegation_rate": 0.35,
+        "y2_survival_rate": 0.4737,
+        "y3_survival_rate": 0.3158,
+        "avg_y1_position": 15.5,
+        "median_y1_position": 16.0,
+        "avg_y1_position_pct": 0.2368,
+        "avg_y1_ppg": 1.079,
+        "avg_y1_points_above_relegation": 3.75,
+        "y1_europe_count": 0,
+        "y1_europe_rate": 0.0,
+        "ever_europe_count": 4,
+        "ever_europe_rate": 0.2,
+        "immediate_bounce_back_count": 6,
+        "immediate_bounce_back_rate": 0.3,
+        "repeat_promotion_rate": 0.45,
+        "avg_spell_length_seasons": 3.75,
+        "y1_finish_bands": {
+          "top_half": 4,
+          "lower_mid": 9,
+          "relegated": 7
+        },
+        "outcome_categories": {
+          "survived_then_relegated": 5,
+          "immediately_relegated": 7,
+          "overperformed": 4,
+          "established_mid_table": 3,
+          "in_progress": 1
+        },
+        "outcome_5yr_window": {
+          "survived_then_relegated": 6,
+          "immediately_relegated": 7,
+          "overperformed": 4,
+          "established_mid_table": 2,
+          "right_censored": 1
+        }
+      },
+      "automatic": {
+        "count": 25,
+        "y1_survived_count": 18,
+        "y1_relegated_count": 7,
+        "y1_survival_rate": 0.72,
+        "y1_relegation_rate": 0.28,
+        "y2_survival_rate": 0.5417,
+        "y3_survival_rate": 0.5,
+        "avg_y1_position": 14.84,
+        "median_y1_position": 16,
+        "avg_y1_position_pct": 0.2716,
+        "avg_y1_ppg": 1.071,
+        "avg_y1_points_above_relegation": 2.8,
+        "y1_europe_count": 2,
+        "y1_europe_rate": 0.08,
+        "ever_europe_count": 5,
+        "ever_europe_rate": 0.2,
+        "immediate_bounce_back_count": 6,
+        "immediate_bounce_back_rate": 0.24,
+        "repeat_promotion_rate": 0.36,
+        "avg_spell_length_seasons": 3.84,
+        "y1_finish_bands": {
+          "relegated": 7,
+          "lower_mid": 13,
+          "top_half": 3,
+          "europe": 2
+        },
+        "outcome_categories": {
+          "immediately_relegated": 7,
+          "survived_then_relegated": 4,
+          "established_mid_table": 8,
+          "overperformed": 5,
+          "in_progress": 1
+        },
+        "outcome_5yr_window": {
+          "immediately_relegated": 7,
+          "survived_then_relegated": 12,
+          "overperformed": 5,
+          "right_censored": 1
+        }
+      },
+      "playoff_winner": {
+        "count": 15,
+        "y1_survived_count": 11,
+        "y1_relegated_count": 4,
+        "y1_survival_rate": 0.7333,
+        "y1_relegation_rate": 0.2667,
+        "y2_survival_rate": 0.6,
+        "y3_survival_rate": 0.3571,
+        "avg_y1_position": 14.93,
+        "median_y1_position": 16,
+        "avg_y1_position_pct": 0.2667,
+        "avg_y1_ppg": 1.024,
+        "avg_y1_points_above_relegation": 2.73,
+        "y1_europe_count": 0,
+        "y1_europe_rate": 0.0,
+        "ever_europe_count": 3,
+        "ever_europe_rate": 0.2,
+        "immediate_bounce_back_count": 3,
+        "immediate_bounce_back_rate": 0.2,
+        "repeat_promotion_rate": 0.5333,
+        "avg_spell_length_seasons": 3.07,
+        "y1_finish_bands": {
+          "lower_mid": 8,
+          "relegated": 4,
+          "top_half": 3
+        },
+        "outcome_categories": {
+          "established_mid_table": 1,
+          "survived_then_relegated": 5,
+          "immediately_relegated": 4,
+          "overperformed": 3,
+          "in_progress": 2
+        },
+        "outcome_5yr_window": {
+          "established_mid_table": 1,
+          "survived_then_relegated": 5,
+          "immediately_relegated": 4,
+          "overperformed": 3,
+          "right_censored": 2
+        }
+      }
+    },
+    "bundesliga": {
+      "champion": {
+        "count": 20,
+        "y1_survived_count": 17,
+        "y1_relegated_count": 3,
+        "y1_survival_rate": 0.85,
+        "y1_relegation_rate": 0.15,
+        "y2_survival_rate": 0.4737,
+        "y3_survival_rate": 0.4211,
+        "avg_y1_position": 12.1,
+        "median_y1_position": 12.5,
+        "avg_y1_position_pct": 0.3471,
+        "avg_y1_ppg": 1.126,
+        "avg_y1_points_above_relegation": 8.15,
+        "y1_europe_count": 2,
+        "y1_europe_rate": 0.1,
+        "ever_europe_count": 7,
+        "ever_europe_rate": 0.35,
+        "immediate_bounce_back_count": 8,
+        "immediate_bounce_back_rate": 0.4,
+        "repeat_promotion_rate": 0.4,
+        "avg_spell_length_seasons": 4.1,
+        "y1_finish_bands": {
+          "top_half": 3,
+          "lower_mid": 12,
+          "relegated": 3,
+          "europe": 2
+        },
+        "outcome_categories": {
+          "established_mid_table": 2,
+          "survived_then_relegated": 7,
+          "overperformed": 7,
+          "immediately_relegated": 3,
+          "in_progress": 1
+        },
+        "outcome_5yr_window": {
+          "survived_then_relegated": 9,
+          "overperformed": 7,
+          "immediately_relegated": 3,
+          "right_censored": 1
+        }
+      },
+      "automatic": {
+        "count": 23,
+        "y1_survived_count": 12,
+        "y1_relegated_count": 11,
+        "y1_survival_rate": 0.5217,
+        "y1_relegation_rate": 0.4783,
+        "y2_survival_rate": 0.4091,
+        "y3_survival_rate": 0.3636,
+        "avg_y1_position": 13.91,
+        "median_y1_position": 14,
+        "avg_y1_position_pct": 0.2404,
+        "avg_y1_ppg": 1.037,
+        "avg_y1_points_above_relegation": 4.91,
+        "y1_europe_count": 2,
+        "y1_europe_rate": 0.087,
+        "ever_europe_count": 6,
+        "ever_europe_rate": 0.2609,
+        "immediate_bounce_back_count": 5,
+        "immediate_bounce_back_rate": 0.2174,
+        "repeat_promotion_rate": 0.2174,
+        "avg_spell_length_seasons": 4.65,
+        "y1_finish_bands": {
+          "relegated": 11,
+          "lower_mid": 7,
+          "top_half": 3,
+          "europe": 2
+        },
+        "outcome_categories": {
+          "immediately_relegated": 11,
+          "survived_then_relegated": 3,
+          "overperformed": 6,
+          "established_mid_table": 2,
+          "in_progress": 1
+        },
+        "outcome_5yr_window": {
+          "immediately_relegated": 11,
+          "survived_then_relegated": 4,
+          "established_mid_table": 1,
+          "overperformed": 5,
+          "right_censored": 2
+        }
+      },
+      "playoff_winner": {
+        "count": 3,
+        "y1_survived_count": 2,
+        "y1_relegated_count": 1,
+        "y1_survival_rate": 0.6667,
+        "y1_relegation_rate": 0.3333,
+        "y2_survival_rate": 0.6667,
+        "y3_survival_rate": 0.6667,
+        "avg_y1_position": 14.67,
+        "median_y1_position": 16,
+        "avg_y1_position_pct": 0.1961,
+        "avg_y1_ppg": 1.0,
+        "avg_y1_points_above_relegation": 4.67,
+        "y1_europe_count": 0,
+        "y1_europe_rate": 0.0,
+        "ever_europe_count": 1,
+        "ever_europe_rate": 0.3333,
+        "immediate_bounce_back_count": 1,
+        "immediate_bounce_back_rate": 0.3333,
+        "repeat_promotion_rate": 0.0,
+        "avg_spell_length_seasons": 4.33,
+        "y1_finish_bands": {
+          "lower_mid": 2,
+          "relegated": 1
+        },
+        "outcome_categories": {
+          "established_mid_table": 1,
+          "immediately_relegated": 1,
+          "overperformed": 1
+        },
+        "outcome_5yr_window": {
+          "survived_then_relegated": 1,
+          "immediately_relegated": 1,
+          "overperformed": 1
+        }
+      }
+    },
+    "serie_a": {
+      "champion": {
+        "count": 20,
+        "y1_survived_count": 14,
+        "y1_relegated_count": 6,
+        "y1_survival_rate": 0.7,
+        "y1_relegation_rate": 0.3,
+        "y2_survival_rate": 0.5789,
+        "y3_survival_rate": 0.4444,
+        "avg_y1_position": 14.5,
+        "median_y1_position": 16.0,
+        "avg_y1_position_pct": 0.2895,
+        "avg_y1_ppg": 1.076,
+        "avg_y1_points_above_relegation": 6.6,
+        "y1_europe_count": 1,
+        "y1_europe_rate": 0.05,
+        "ever_europe_count": 3,
+        "ever_europe_rate": 0.15,
+        "immediate_bounce_back_count": 8,
+        "immediate_bounce_back_rate": 0.4,
+        "repeat_promotion_rate": 0.5,
+        "avg_spell_length_seasons": 4.65,
+        "y1_finish_bands": {
+          "top_half": 2,
+          "europe": 1,
+          "lower_mid": 11,
+          "relegated": 6
+        },
+        "outcome_categories": {
+          "established_mid_table": 5,
+          "overperformed": 3,
+          "survived_then_relegated": 4,
+          "immediately_relegated": 6,
+          "in_progress": 2
+        },
+        "outcome_5yr_window": {
+          "survived_then_relegated": 6,
+          "overperformed": 2,
+          "established_mid_table": 3,
+          "immediately_relegated": 6,
+          "right_censored": 3
+        }
+      },
+      "automatic": {
+        "count": 21,
+        "y1_survived_count": 15,
+        "y1_relegated_count": 6,
+        "y1_survival_rate": 0.7143,
+        "y1_relegation_rate": 0.2857,
+        "y2_survival_rate": 0.5714,
+        "y3_survival_rate": 0.35,
+        "avg_y1_position": 14.71,
+        "median_y1_position": 15,
+        "avg_y1_position_pct": 0.2782,
+        "avg_y1_ppg": 1.019,
+        "avg_y1_points_above_relegation": 4.33,
+        "y1_europe_count": 0,
+        "y1_europe_rate": 0.0,
+        "ever_europe_count": 4,
+        "ever_europe_rate": 0.1905,
+        "immediate_bounce_back_count": 4,
+        "immediate_bounce_back_rate": 0.1905,
+        "repeat_promotion_rate": 0.2857,
+        "avg_spell_length_seasons": 4.62,
+        "y1_finish_bands": {
+          "lower_mid": 10,
+          "top_half": 5,
+          "relegated": 6
+        },
+        "outcome_categories": {
+          "established_mid_table": 3,
+          "overperformed": 4,
+          "survived_then_relegated": 7,
+          "immediately_relegated": 6,
+          "in_progress": 1
+        },
+        "outcome_5yr_window": {
+          "established_mid_table": 3,
+          "overperformed": 4,
+          "survived_then_relegated": 7,
+          "immediately_relegated": 6,
+          "right_censored": 1
+        }
+      },
+      "playoff_winner": {
+        "count": 19,
+        "y1_survived_count": 7,
+        "y1_relegated_count": 12,
+        "y1_survival_rate": 0.3684,
+        "y1_relegation_rate": 0.6316,
+        "y2_survival_rate": 0.3684,
+        "y3_survival_rate": 0.2105,
+        "avg_y1_position": 17.26,
+        "median_y1_position": 19,
+        "avg_y1_position_pct": 0.144,
+        "avg_y1_ppg": 0.867,
+        "avg_y1_points_above_relegation": -1.26,
+        "y1_europe_count": 0,
+        "y1_europe_rate": 0.0,
+        "ever_europe_count": 2,
+        "ever_europe_rate": 0.1053,
+        "immediate_bounce_back_count": 5,
+        "immediate_bounce_back_rate": 0.2632,
+        "repeat_promotion_rate": 0.4737,
+        "avg_spell_length_seasons": 2.79,
+        "y1_finish_bands": {
+          "lower_mid": 6,
+          "relegated": 12,
+          "top_half": 1
+        },
+        "outcome_categories": {
+          "survived_then_relegated": 3,
+          "immediately_relegated": 12,
+          "overperformed": 2,
+          "established_mid_table": 1,
+          "in_progress": 1
+        },
+        "outcome_5yr_window": {
+          "survived_then_relegated": 3,
+          "immediately_relegated": 12,
+          "overperformed": 1,
+          "established_mid_table": 2,
+          "right_censored": 1
+        }
+      }
+    },
+    "ligue_1": {
+      "champion": {
+        "count": 20,
+        "y1_survived_count": 15,
+        "y1_relegated_count": 5,
+        "y1_survival_rate": 0.75,
+        "y1_relegation_rate": 0.25,
+        "y2_survival_rate": 0.5789,
+        "y3_survival_rate": 0.5,
+        "avg_y1_position": 14.1,
+        "median_y1_position": 15.0,
+        "avg_y1_position_pct": 0.3003,
+        "avg_y1_ppg": 1.115,
+        "avg_y1_points_above_relegation": 6.2,
+        "y1_europe_count": 2,
+        "y1_europe_rate": 0.1,
+        "ever_europe_count": 4,
+        "ever_europe_rate": 0.2,
+        "immediate_bounce_back_count": 6,
+        "immediate_bounce_back_rate": 0.3,
+        "repeat_promotion_rate": 0.55,
+        "avg_spell_length_seasons": 3.7,
+        "y1_finish_bands": {
+          "lower_mid": 11,
+          "relegated": 5,
+          "top_half": 2,
+          "europe": 2
+        },
+        "outcome_categories": {
+          "established_mid_table": 4,
+          "immediately_relegated": 5,
+          "survived_then_relegated": 4,
+          "overperformed": 4,
+          "in_progress": 3
+        },
+        "outcome_5yr_window": {
+          "established_mid_table": 1,
+          "immediately_relegated": 5,
+          "survived_then_relegated": 7,
+          "overperformed": 4,
+          "right_censored": 3
+        }
+      },
+      "automatic": {
+        "count": 31,
+        "y1_survived_count": 20,
+        "y1_relegated_count": 11,
+        "y1_survival_rate": 0.6452,
+        "y1_relegation_rate": 0.3548,
+        "y2_survival_rate": 0.5333,
+        "y3_survival_rate": 0.3448,
+        "avg_y1_position": 14.9,
+        "median_y1_position": 16,
+        "avg_y1_position_pct": 0.2606,
+        "avg_y1_ppg": 1.094,
+        "avg_y1_points_above_relegation": 4.74,
+        "y1_europe_count": 2,
+        "y1_europe_rate": 0.0645,
+        "ever_europe_count": 5,
+        "ever_europe_rate": 0.1613,
+        "immediate_bounce_back_count": 5,
+        "immediate_bounce_back_rate": 0.1613,
+        "repeat_promotion_rate": 0.3226,
+        "avg_spell_length_seasons": 3.74,
+        "y1_finish_bands": {
+          "relegated": 11,
+          "lower_mid": 15,
+          "europe": 2,
+          "top_half": 3
+        },
+        "outcome_categories": {
+          "immediately_relegated": 11,
+          "established_mid_table": 5,
+          "survived_then_relegated": 8,
+          "overperformed": 5,
+          "in_progress": 2
+        },
+        "outcome_5yr_window": {
+          "immediately_relegated": 11,
+          "established_mid_table": 3,
+          "survived_then_relegated": 11,
+          "overperformed": 4,
+          "right_censored": 2
+        }
+      },
+      "playoff_winner": {
+        "count": 4,
+        "y1_survived_count": 0,
+        "y1_relegated_count": 4,
+        "y1_survival_rate": 0.0,
+        "y1_relegation_rate": 1.0,
+        "y2_survival_rate": 0.0,
+        "y3_survival_rate": 0.0,
+        "avg_y1_position": 17.75,
+        "median_y1_position": 17.5,
+        "avg_y1_position_pct": 0.0673,
+        "avg_y1_ppg": 0.793,
+        "avg_y1_points_above_relegation": -2.5,
+        "y1_europe_count": 0,
+        "y1_europe_rate": 0.0,
+        "ever_europe_count": 0,
+        "ever_europe_rate": 0.0,
+        "immediate_bounce_back_count": 2,
+        "immediate_bounce_back_rate": 0.5,
+        "repeat_promotion_rate": 0.5,
+        "avg_spell_length_seasons": 1,
+        "y1_finish_bands": {
+          "relegated": 4
+        },
+        "outcome_categories": {
+          "immediately_relegated": 4
+        },
+        "outcome_5yr_window": {
+          "immediately_relegated": 4
+        }
+      }
+    }
+  },
+  "by_tier2_position": {
+    "1st": {
+      "count": 100,
+      "y1_survived_count": 72,
+      "y1_relegated_count": 28,
+      "y1_survival_rate": 0.72,
+      "y1_relegation_rate": 0.28,
+      "y2_survival_rate": 0.5263,
+      "y3_survival_rate": 0.4194,
+      "avg_y1_position": 14.23,
+      "median_y1_position": 15.0,
+      "avg_y1_position_pct": 0.2879,
+      "avg_y1_ppg": 1.084,
+      "avg_y1_points_above_relegation": 5.97,
+      "y1_europe_count": 6,
+      "y1_europe_rate": 0.06,
+      "ever_europe_count": 23,
+      "ever_europe_rate": 0.23,
+      "immediate_bounce_back_count": 36,
+      "immediate_bounce_back_rate": 0.36,
+      "repeat_promotion_rate": 0.48,
+      "avg_spell_length_seasons": 3.99,
+      "y1_finish_bands": {
+        "top_half": 15,
+        "lower_mid": 51,
+        "relegated": 28,
+        "europe": 6
+      },
+      "outcome_categories": {
+        "survived_then_relegated": 24,
+        "established_mid_table": 17,
+        "immediately_relegated": 28,
+        "overperformed": 23,
+        "in_progress": 8
+      },
+      "outcome_5yr_window": {
+        "survived_then_relegated": 33,
+        "established_mid_table": 8,
+        "immediately_relegated": 28,
+        "overperformed": 21,
+        "right_censored": 10
+      }
+    },
+    "2nd": {
+      "count": 100,
+      "y1_survived_count": 63,
+      "y1_relegated_count": 37,
+      "y1_survival_rate": 0.63,
+      "y1_relegation_rate": 0.37,
+      "y2_survival_rate": 0.4948,
+      "y3_survival_rate": 0.3684,
+      "avg_y1_position": 14.71,
+      "median_y1_position": 16.0,
+      "avg_y1_position_pct": 0.2602,
+      "avg_y1_ppg": 1.038,
+      "avg_y1_points_above_relegation": 4.3,
+      "y1_europe_count": 7,
+      "y1_europe_rate": 0.07,
+      "ever_europe_count": 23,
+      "ever_europe_rate": 0.23,
+      "immediate_bounce_back_count": 22,
+      "immediate_bounce_back_rate": 0.22,
+      "repeat_promotion_rate": 0.38,
+      "avg_spell_length_seasons": 3.99,
+      "y1_finish_bands": {
+        "relegated": 37,
+        "lower_mid": 42,
+        "top_half": 14,
+        "europe": 7
+      },
+      "outcome_categories": {
+        "immediately_relegated": 37,
+        "overperformed": 23,
+        "established_mid_table": 15,
+        "survived_then_relegated": 20,
+        "in_progress": 5
+      },
+      "outcome_5yr_window": {
+        "immediately_relegated": 37,
+        "overperformed": 21,
+        "established_mid_table": 6,
+        "survived_then_relegated": 30,
+        "right_censored": 6
+      }
+    },
+    "3rd": {
+      "count": 49,
+      "y1_survived_count": 23,
+      "y1_relegated_count": 26,
+      "y1_survival_rate": 0.4694,
+      "y1_relegation_rate": 0.5306,
+      "y2_survival_rate": 0.3469,
+      "y3_survival_rate": 0.2857,
+      "avg_y1_position": 16.2,
+      "median_y1_position": 17,
+      "avg_y1_position_pct": 0.1854,
+      "avg_y1_ppg": 0.958,
+      "avg_y1_points_above_relegation": 0.33,
+      "y1_europe_count": 0,
+      "y1_europe_rate": 0.0,
+      "ever_europe_count": 7,
+      "ever_europe_rate": 0.1429,
+      "immediate_bounce_back_count": 10,
+      "immediate_bounce_back_rate": 0.2041,
+      "repeat_promotion_rate": 0.2449,
+      "avg_spell_length_seasons": 3.27,
+      "y1_finish_bands": {
+        "relegated": 26,
+        "lower_mid": 19,
+        "top_half": 4
+      },
+      "outcome_categories": {
+        "immediately_relegated": 26,
+        "survived_then_relegated": 9,
+        "overperformed": 7,
+        "established_mid_table": 7
+      },
+      "outcome_5yr_window": {
+        "immediately_relegated": 26,
+        "survived_then_relegated": 13,
+        "overperformed": 6,
+        "established_mid_table": 4
+      }
+    },
+    "4th_or_lower": {
+      "count": 32,
+      "y1_survived_count": 18,
+      "y1_relegated_count": 14,
+      "y1_survival_rate": 0.5625,
+      "y1_relegation_rate": 0.4375,
+      "y2_survival_rate": 0.5161,
+      "y3_survival_rate": 0.3667,
+      "avg_y1_position": 15.81,
+      "median_y1_position": 17.0,
+      "avg_y1_position_pct": 0.2204,
+      "avg_y1_ppg": 0.941,
+      "avg_y1_points_above_relegation": 1.47,
+      "y1_europe_count": 1,
+      "y1_europe_rate": 0.0312,
+      "ever_europe_count": 8,
+      "ever_europe_rate": 0.25,
+      "immediate_bounce_back_count": 10,
+      "immediate_bounce_back_rate": 0.3125,
+      "repeat_promotion_rate": 0.5312,
+      "avg_spell_length_seasons": 3.28,
+      "y1_finish_bands": {
+        "relegated": 14,
+        "lower_mid": 14,
+        "europe": 1,
+        "top_half": 3
+      },
+      "outcome_categories": {
+        "immediately_relegated": 14,
+        "overperformed": 8,
+        "survived_then_relegated": 5,
+        "established_mid_table": 2,
+        "in_progress": 3
+      },
+      "outcome_5yr_window": {
+        "immediately_relegated": 14,
+        "established_mid_table": 4,
+        "survived_then_relegated": 5,
+        "overperformed": 6,
+        "right_censored": 3
+      }
+    }
+  },
+  "by_tier2_ppg_quartile": [
+    {
+      "count": 70,
+      "y1_survived_count": 43,
+      "y1_relegated_count": 27,
+      "y1_survival_rate": 0.6143,
+      "y1_relegation_rate": 0.3857,
+      "y2_survival_rate": 0.5,
+      "y3_survival_rate": 0.3731,
+      "avg_y1_position": 15.36,
+      "median_y1_position": 16.0,
+      "avg_y1_position_pct": 0.2366,
+      "avg_y1_ppg": 1.008,
+      "avg_y1_points_above_relegation": 2.66,
+      "y1_europe_count": 3,
+      "y1_europe_rate": 0.0429,
+      "ever_europe_count": 15,
+      "ever_europe_rate": 0.2143,
+      "immediate_bounce_back_count": 14,
+      "immediate_bounce_back_rate": 0.2,
+      "repeat_promotion_rate": 0.3857,
+      "avg_spell_length_seasons": 3.57,
+      "y1_finish_bands": {
+        "top_half": 8,
+        "relegated": 27,
+        "lower_mid": 32,
+        "europe": 3
+      },
+      "outcome_categories": {
+        "established_mid_table": 10,
+        "immediately_relegated": 27,
+        "survived_then_relegated": 14,
+        "overperformed": 15,
+        "in_progress": 4
+      },
+      "outcome_5yr_window": {
+        "established_mid_table": 7,
+        "immediately_relegated": 27,
+        "survived_then_relegated": 19,
+        "right_censored": 4,
+        "overperformed": 13
+      },
+      "quartile": "Q1_bottom_25pct",
+      "tier2_ppg_min": 1.444,
+      "tier2_ppg_max": 1.737
+    },
+    {
+      "count": 70,
+      "y1_survived_count": 41,
+      "y1_relegated_count": 29,
+      "y1_survival_rate": 0.5857,
+      "y1_relegation_rate": 0.4143,
+      "y2_survival_rate": 0.4265,
+      "y3_survival_rate": 0.2985,
+      "avg_y1_position": 15.46,
+      "median_y1_position": 16.0,
+      "avg_y1_position_pct": 0.2229,
+      "avg_y1_ppg": 1.004,
+      "avg_y1_points_above_relegation": 2.49,
+      "y1_europe_count": 2,
+      "y1_europe_rate": 0.0286,
+      "ever_europe_count": 12,
+      "ever_europe_rate": 0.1714,
+      "immediate_bounce_back_count": 20,
+      "immediate_bounce_back_rate": 0.2857,
+      "repeat_promotion_rate": 0.3571,
+      "avg_spell_length_seasons": 3.51,
+      "y1_finish_bands": {
+        "lower_mid": 31,
+        "relegated": 29,
+        "top_half": 8,
+        "europe": 2
+      },
+      "outcome_categories": {
+        "overperformed": 12,
+        "immediately_relegated": 29,
+        "survived_then_relegated": 17,
+        "established_mid_table": 9,
+        "in_progress": 3
+      },
+      "outcome_5yr_window": {
+        "overperformed": 10,
+        "immediately_relegated": 29,
+        "survived_then_relegated": 22,
+        "established_mid_table": 5,
+        "right_censored": 4
+      },
+      "quartile": "Q2_25_to_50pct",
+      "tier2_ppg_min": 1.739,
+      "tier2_ppg_max": 1.861
+    },
+    {
+      "count": 70,
+      "y1_survived_count": 46,
+      "y1_relegated_count": 24,
+      "y1_survival_rate": 0.6571,
+      "y1_relegation_rate": 0.3429,
+      "y2_survival_rate": 0.4783,
+      "y3_survival_rate": 0.3881,
+      "avg_y1_position": 14.7,
+      "median_y1_position": 16.0,
+      "avg_y1_position_pct": 0.2635,
+      "avg_y1_ppg": 1.056,
+      "avg_y1_points_above_relegation": 4.63,
+      "y1_europe_count": 1,
+      "y1_europe_rate": 0.0143,
+      "ever_europe_count": 11,
+      "ever_europe_rate": 0.1571,
+      "immediate_bounce_back_count": 17,
+      "immediate_bounce_back_rate": 0.2429,
+      "repeat_promotion_rate": 0.3857,
+      "avg_spell_length_seasons": 3.71,
+      "y1_finish_bands": {
+        "relegated": 24,
+        "lower_mid": 32,
+        "top_half": 13,
+        "europe": 1
+      },
+      "outcome_categories": {
+        "immediately_relegated": 24,
+        "survived_then_relegated": 16,
+        "established_mid_table": 16,
+        "overperformed": 11,
+        "in_progress": 3
+      },
+      "outcome_5yr_window": {
+        "immediately_relegated": 24,
+        "survived_then_relegated": 27,
+        "right_censored": 5,
+        "overperformed": 10,
+        "established_mid_table": 4
+      },
+      "quartile": "Q3_50_to_75pct",
+      "tier2_ppg_min": 1.868,
+      "tier2_ppg_max": 1.971
+    },
+    {
+      "count": 71,
+      "y1_survived_count": 46,
+      "y1_relegated_count": 25,
+      "y1_survival_rate": 0.6479,
+      "y1_relegation_rate": 0.3521,
+      "y2_survival_rate": 0.5224,
+      "y3_survival_rate": 0.4242,
+      "avg_y1_position": 14.2,
+      "median_y1_position": 15,
+      "avg_y1_position_pct": 0.2864,
+      "avg_y1_ppg": 1.05,
+      "avg_y1_points_above_relegation": 5.72,
+      "y1_europe_count": 8,
+      "y1_europe_rate": 0.1127,
+      "ever_europe_count": 23,
+      "ever_europe_rate": 0.3239,
+      "immediate_bounce_back_count": 27,
+      "immediate_bounce_back_rate": 0.3803,
+      "repeat_promotion_rate": 0.507,
+      "avg_spell_length_seasons": 4.32,
+      "y1_finish_bands": {
+        "europe": 8,
+        "lower_mid": 31,
+        "relegated": 25,
+        "top_half": 7
+      },
+      "outcome_categories": {
+        "overperformed": 23,
+        "survived_then_relegated": 11,
+        "established_mid_table": 6,
+        "immediately_relegated": 25,
+        "in_progress": 6
+      },
+      "outcome_5yr_window": {
+        "overperformed": 21,
+        "survived_then_relegated": 13,
+        "immediately_relegated": 25,
+        "right_censored": 6,
+        "established_mid_table": 6
+      },
+      "quartile": "Q4_top_25pct",
+      "tier2_ppg_min": 1.971,
+      "tier2_ppg_max": 2.316
+    }
+  ],
+  "all_relegated_sweeps": [
+    {
+      "league_id": "premier_league",
+      "league_name": "Premier League",
+      "season": "2023-24",
+      "clubs": [
+        "Burnley",
+        "Sheffield United",
+        "Luton Town"
+      ]
+    },
+    {
+      "league_id": "premier_league",
+      "league_name": "Premier League",
+      "season": "2024-25",
+      "clubs": [
+        "Leicester City",
+        "Ipswich Town",
+        "Southampton"
+      ]
+    }
+  ],
+  "y1_europe_achievers": [
+    {
+      "league_name": "Bundesliga",
+      "season": "2016-17",
+      "club_name": "RB Leipzig",
+      "y1_position": 2,
+      "y1_points": 67,
+      "competition": "UCL",
+      "promotion_method": "automatic"
+    },
+    {
+      "league_name": "Ligue 1",
+      "season": "2013-14",
+      "club_name": "Monaco",
+      "y1_position": 2,
+      "y1_points": 80,
+      "competition": "UCL",
+      "promotion_method": "champion"
+    },
+    {
+      "league_name": "Serie A",
+      "season": "2007-08",
+      "club_name": "Juventus",
+      "y1_position": 3,
+      "y1_points": 72,
+      "competition": "UCL",
+      "promotion_method": "champion"
+    },
+    {
+      "league_name": "Ligue 1",
+      "season": "2009-10",
+      "club_name": "Montpellier",
+      "y1_position": 5,
+      "y1_points": 69,
+      "competition": "UEL",
+      "promotion_method": "automatic"
+    },
+    {
+      "league_name": "La Liga",
+      "season": "2013-14",
+      "club_name": "Villarreal",
+      "y1_position": 6,
+      "y1_points": 59,
+      "competition": "UEL",
+      "promotion_method": "automatic"
+    },
+    {
+      "league_name": "Bundesliga",
+      "season": "2012-13",
+      "club_name": "Eintracht Frankfurt",
+      "y1_position": 6,
+      "y1_points": 51,
+      "competition": "UEL",
+      "promotion_method": "automatic"
+    },
+    {
+      "league_name": "Premier League",
+      "season": "2025-26",
+      "club_name": "Sunderland",
+      "y1_position": 7,
+      "y1_points": 54,
+      "competition": "UEL",
+      "promotion_method": "playoff_winner"
+    },
+    {
+      "league_name": "La Liga",
+      "season": "2019-20",
+      "club_name": "Granada",
+      "y1_position": 7,
+      "y1_points": 56,
+      "competition": "UEL",
+      "promotion_method": "automatic"
+    },
+    {
+      "league_name": "Premier League",
+      "season": "2018-19",
+      "club_name": "Wolverhampton Wanderers",
+      "y1_position": 7,
+      "y1_points": 57,
+      "competition": "UEL",
+      "promotion_method": "champion"
+    },
+    {
+      "league_name": "Bundesliga",
+      "season": "2016-17",
+      "club_name": "SC Freiburg",
+      "y1_position": 7,
+      "y1_points": 48,
+      "competition": "UEL",
+      "promotion_method": "champion"
+    },
+    {
+      "league_name": "Bundesliga",
+      "season": "2023-24",
+      "club_name": "1. FC Heidenheim",
+      "y1_position": 8,
+      "y1_points": 42,
+      "competition": "UECL",
+      "promotion_method": "champion"
+    },
+    {
+      "league_name": "Ligue 1",
+      "season": "2022-23",
+      "club_name": "Toulouse",
+      "y1_position": 13,
+      "y1_points": 48,
+      "competition": "UEL",
+      "promotion_method": "champion"
+    },
+    {
+      "league_name": "Premier League",
+      "season": "2013-14",
+      "club_name": "Hull City",
+      "y1_position": 16,
+      "y1_points": 37,
+      "competition": "UEL",
+      "promotion_method": "automatic"
+    },
+    {
+      "league_name": "Ligue 1",
+      "season": "2013-14",
+      "club_name": "Guingamp",
+      "y1_position": 16,
+      "y1_points": 42,
+      "competition": "UEL",
+      "promotion_method": "automatic"
+    }
+  ],
+  "top_overperformers": [
+    {
+      "spell_id": "serie_a__2007-08__juventus_fc",
+      "league_id": "serie_a",
+      "league_name": "Serie A",
+      "club_name": "Juventus",
+      "promotion_season": "2007-08",
+      "promotion_method": "champion",
+      "y1_position": 3,
+      "best_position_in_spell": 1,
+      "best_position_season": "2011-12",
+      "best_europe_competition": "UCL",
+      "spell_length_seasons": 19,
+      "spell_status": "active"
+    },
+    {
+      "spell_id": "serie_a__2007-08__ssc_napoli",
+      "league_id": "serie_a",
+      "league_name": "Serie A",
+      "club_name": "Napoli",
+      "promotion_season": "2007-08",
+      "promotion_method": "automatic",
+      "y1_position": 8,
+      "best_position_in_spell": 1,
+      "best_position_season": "2022-23",
+      "best_europe_competition": "UCL",
+      "spell_length_seasons": 19,
+      "spell_status": "active"
+    },
+    {
+      "spell_id": "ligue_1__2009-10__montpellier_hsc",
+      "league_id": "ligue_1",
+      "league_name": "Ligue 1",
+      "club_name": "Montpellier",
+      "promotion_season": "2009-10",
+      "promotion_method": "automatic",
+      "y1_position": 5,
+      "best_position_in_spell": 1,
+      "best_position_season": "2011-12",
+      "best_europe_competition": "UCL",
+      "spell_length_seasons": 16,
+      "spell_status": "relegated"
+    },
+    {
+      "spell_id": "ligue_1__2013-14__as_monaco_fc",
+      "league_id": "ligue_1",
+      "league_name": "Ligue 1",
+      "club_name": "Monaco",
+      "promotion_season": "2013-14",
+      "promotion_method": "champion",
+      "y1_position": 2,
+      "best_position_in_spell": 1,
+      "best_position_season": "2016-17",
+      "best_europe_competition": "UCL",
+      "spell_length_seasons": 13,
+      "spell_status": "active"
+    },
+    {
+      "spell_id": "premier_league__2014-15__leicester_city_f_c",
+      "league_id": "premier_league",
+      "league_name": "Premier League",
+      "club_name": "Leicester City",
+      "promotion_season": "2014-15",
+      "promotion_method": "champion",
+      "y1_position": 14,
+      "best_position_in_spell": 1,
+      "best_position_season": "2015-16",
+      "best_europe_competition": "UCL",
+      "spell_length_seasons": 9,
+      "spell_status": "relegated"
+    },
+    {
+      "spell_id": "bundesliga__2016-17__rb_leipzig",
+      "league_id": "bundesliga",
+      "league_name": "Bundesliga",
+      "club_name": "RB Leipzig",
+      "promotion_season": "2016-17",
+      "promotion_method": "automatic",
+      "y1_position": 2,
+      "best_position_in_spell": 2,
+      "best_position_season": "2016-17",
+      "best_europe_competition": "UCL",
+      "spell_length_seasons": 10,
+      "spell_status": "active"
+    },
+    {
+      "spell_id": "bundesliga__2020-21__vfb_stuttgart",
+      "league_id": "bundesliga",
+      "league_name": "Bundesliga",
+      "club_name": "VfB Stuttgart",
+      "promotion_season": "2020-21",
+      "promotion_method": "automatic",
+      "y1_position": 9,
+      "best_position_in_spell": 2,
+      "best_position_season": "2023-24",
+      "best_europe_competition": "UCL",
+      "spell_length_seasons": 6,
+      "spell_status": "active"
+    },
+    {
+      "spell_id": "ligue_1__2020-21__rc_lens",
+      "league_id": "ligue_1",
+      "league_name": "Ligue 1",
+      "club_name": "Lens",
+      "promotion_season": "2020-21",
+      "promotion_method": "automatic",
+      "y1_position": 7,
+      "best_position_in_spell": 2,
+      "best_position_season": "2022-23",
+      "best_europe_competition": "UCL",
+      "spell_length_seasons": 6,
+      "spell_status": "active"
+    },
+    {
+      "spell_id": "bundesliga__2008-09__borussia_monchengladbach",
+      "league_id": "bundesliga",
+      "league_name": "Bundesliga",
+      "club_name": "Borussia Mönchengladbach",
+      "promotion_season": "2008-09",
+      "promotion_method": "champion",
+      "y1_position": 15,
+      "best_position_in_spell": 3,
+      "best_position_season": "2014-15",
+      "best_europe_competition": "UCL",
+      "spell_length_seasons": 18,
+      "spell_status": "active"
+    },
+    {
+      "spell_id": "bundesliga__2008-09__tsg_1899_hoffenheim",
+      "league_id": "bundesliga",
+      "league_name": "Bundesliga",
+      "club_name": "TSG Hoffenheim",
+      "promotion_season": "2008-09",
+      "promotion_method": "automatic",
+      "y1_position": 7,
+      "best_position_in_spell": 3,
+      "best_position_season": "2017-18",
+      "best_europe_competition": "UCL",
+      "spell_length_seasons": 18,
+      "spell_status": "active"
+    },
+    {
+      "spell_id": "serie_a__2011-12__atalanta_bc",
+      "league_id": "serie_a",
+      "league_name": "Serie A",
+      "club_name": "Atalanta",
+      "promotion_season": "2011-12",
+      "promotion_method": "champion",
+      "y1_position": 12,
+      "best_position_in_spell": 3,
+      "best_position_season": "2018-19",
+      "best_europe_competition": "UCL",
+      "spell_length_seasons": 15,
+      "spell_status": "active"
+    },
+    {
+      "spell_id": "bundesliga__2012-13__eintracht_frankfurt",
+      "league_id": "bundesliga",
+      "league_name": "Bundesliga",
+      "club_name": "Eintracht Frankfurt",
+      "promotion_season": "2012-13",
+      "promotion_method": "automatic",
+      "y1_position": 6,
+      "best_position_in_spell": 3,
+      "best_position_season": "2024-25",
+      "best_europe_competition": "UCL",
+      "spell_length_seasons": 14,
+      "spell_status": "active"
+    },
+    {
+      "spell_id": "la_liga__2013-14__villarreal_cf",
+      "league_id": "la_liga",
+      "league_name": "La Liga",
+      "club_name": "Villarreal",
+      "promotion_season": "2013-14",
+      "promotion_method": "automatic",
+      "y1_position": 6,
+      "best_position_in_spell": 3,
+      "best_position_season": "2025-26",
+      "best_europe_competition": "UCL",
+      "spell_length_seasons": 13,
+      "spell_status": "active"
+    },
+    {
+      "spell_id": "ligue_1__2019-20__stade_brestois_29",
+      "league_id": "ligue_1",
+      "league_name": "Ligue 1",
+      "club_name": "Brest",
+      "promotion_season": "2019-20",
+      "promotion_method": "automatic",
+      "y1_position": 14,
+      "best_position_in_spell": 3,
+      "best_position_season": "2023-24",
+      "best_europe_competition": "UCL",
+      "spell_length_seasons": 7,
+      "spell_status": "active"
+    },
+    {
+      "spell_id": "la_liga__2022-23__girona_fc",
+      "league_id": "la_liga",
+      "league_name": "La Liga",
+      "club_name": "Girona",
+      "promotion_season": "2022-23",
+      "promotion_method": "playoff_winner",
+      "y1_position": 10,
+      "best_position_in_spell": 3,
+      "best_position_season": "2023-24",
+      "best_europe_competition": "UCL",
+      "spell_length_seasons": 4,
+      "spell_status": "relegated"
+    },
+    {
+      "spell_id": "la_liga__2008-09__malaga_cf",
+      "league_id": "la_liga",
+      "league_name": "La Liga",
+      "club_name": "Málaga",
+      "promotion_season": "2008-09",
+      "promotion_method": "automatic",
+      "y1_position": 8,
+      "best_position_in_spell": 4,
+      "best_position_season": "2011-12",
+      "best_europe_competition": "UCL",
+      "spell_length_seasons": 10,
+      "spell_status": "relegated"
+    },
+    {
+      "spell_id": "la_liga__2010-11__real_sociedad",
+      "league_id": "la_liga",
+      "league_name": "La Liga",
+      "club_name": "Real Sociedad",
+      "promotion_season": "2010-11",
+      "promotion_method": "champion",
+      "y1_position": 15,
+      "best_position_in_spell": 4,
+      "best_position_season": "2012-13",
+      "best_europe_competition": "UCL",
+      "spell_length_seasons": 16,
+      "spell_status": "active"
+    },
+    {
+      "spell_id": "premier_league__2017-18__newcastle_united_f_c",
+      "league_id": "premier_league",
+      "league_name": "Premier League",
+      "club_name": "Newcastle United",
+      "promotion_season": "2017-18",
+      "promotion_method": "champion",
+      "y1_position": 10,
+      "best_position_in_spell": 4,
+      "best_position_season": "2022-23",
+      "best_europe_competition": "UCL",
+      "spell_length_seasons": 9,
+      "spell_status": "active"
+    },
+    {
+      "spell_id": "bundesliga__2019-20__1_fc_union_berlin",
+      "league_id": "bundesliga",
+      "league_name": "Bundesliga",
+      "club_name": "Union Berlin",
+      "promotion_season": "2019-20",
+      "promotion_method": "playoff_winner",
+      "y1_position": 11,
+      "best_position_in_spell": 4,
+      "best_position_season": "2022-23",
+      "best_europe_competition": "UCL",
+      "spell_length_seasons": 7,
+      "spell_status": "active"
+    },
+    {
+      "spell_id": "premier_league__2019-20__aston_villa_f_c",
+      "league_id": "premier_league",
+      "league_name": "Premier League",
+      "club_name": "Aston Villa",
+      "promotion_season": "2019-20",
+      "promotion_method": "playoff_winner",
+      "y1_position": 17,
+      "best_position_in_spell": 4,
+      "best_position_season": "2023-24",
+      "best_europe_competition": "UCL",
+      "spell_length_seasons": 7,
+      "spell_status": "active"
+    },
+    {
+      "spell_id": "serie_a__2024-25__como_1907",
+      "league_id": "serie_a",
+      "league_name": "Serie A",
+      "club_name": "Como",
+      "promotion_season": "2024-25",
+      "promotion_method": "automatic",
+      "y1_position": 10,
+      "best_position_in_spell": 4,
+      "best_position_season": "2025-26",
+      "best_europe_competition": "UCL",
+      "spell_length_seasons": 2,
+      "spell_status": "active"
+    }
+  ],
+  "top_yoyo_clubs": [
+    {
+      "league_id": "ligue_1",
+      "league_name": "Ligue 1",
+      "country": "France",
+      "club_id": "fc_metz",
+      "club_name": "Metz",
+      "promotions_count": 6,
+      "immediate_relegations_count": 4,
+      "immediate_relegation_rate": 0.6667,
+      "total_relegations_from_spells": 6,
+      "immediate_bounce_backs_count": 5,
+      "total_promoted_spell_seasons": 9,
+      "avg_y1_position": 17.0,
+      "best_position_overall": 10,
+      "ever_qualified_europe": false,
+      "is_chronic_yoyo": true,
+      "promotion_seasons": "2007-08;2014-15;2016-17;2019-20;2023-24;2025-26"
+    },
+    {
+      "league_id": "premier_league",
+      "league_name": "Premier League",
+      "country": "England",
+      "club_id": "burnley_f_c",
+      "club_name": "Burnley",
+      "promotions_count": 5,
+      "immediate_relegations_count": 4,
+      "immediate_relegation_rate": 0.8,
+      "total_relegations_from_spells": 5,
+      "immediate_bounce_backs_count": 3,
+      "total_promoted_spell_seasons": 10,
+      "avg_y1_position": 18.2,
+      "best_position_overall": 7,
+      "ever_qualified_europe": true,
+      "is_chronic_yoyo": true,
+      "promotion_seasons": "2009-10;2014-15;2016-17;2023-24;2025-26"
+    },
+    {
+      "league_id": "la_liga",
+      "league_name": "La Liga",
+      "country": "Spain",
+      "club_id": "real_valladolid",
+      "club_name": "Valladolid",
+      "promotions_count": 5,
+      "immediate_relegations_count": 2,
+      "immediate_relegation_rate": 0.4,
+      "total_relegations_from_spells": 5,
+      "immediate_bounce_backs_count": 2,
+      "total_promoted_spell_seasons": 10,
+      "avg_y1_position": 16.6,
+      "best_position_overall": 13,
+      "ever_qualified_europe": false,
+      "is_chronic_yoyo": true,
+      "promotion_seasons": "2007-08;2012-13;2018-19;2022-23;2024-25"
+    },
+    {
+      "league_id": "ligue_1",
+      "league_name": "Ligue 1",
+      "country": "France",
+      "club_id": "es_troyes_ac",
+      "club_name": "Troyes",
+      "promotions_count": 4,
+      "immediate_relegations_count": 3,
+      "immediate_relegation_rate": 0.75,
+      "total_relegations_from_spells": 4,
+      "immediate_bounce_backs_count": 1,
+      "total_promoted_spell_seasons": 5,
+      "avg_y1_position": 18.25,
+      "best_position_overall": 15,
+      "ever_qualified_europe": false,
+      "is_chronic_yoyo": true,
+      "promotion_seasons": "2012-13;2015-16;2017-18;2021-22"
+    },
+    {
+      "league_id": "premier_league",
+      "league_name": "Premier League",
+      "country": "England",
+      "club_id": "norwich_city_f_c",
+      "club_name": "Norwich City",
+      "promotions_count": 4,
+      "immediate_relegations_count": 3,
+      "immediate_relegation_rate": 0.75,
+      "total_relegations_from_spells": 4,
+      "immediate_bounce_backs_count": 2,
+      "total_promoted_spell_seasons": 6,
+      "avg_y1_position": 17.75,
+      "best_position_overall": 11,
+      "ever_qualified_europe": false,
+      "is_chronic_yoyo": true,
+      "promotion_seasons": "2011-12;2015-16;2019-20;2021-22"
+    },
+    {
+      "league_id": "serie_a",
+      "league_name": "Serie A",
+      "country": "Italy",
+      "club_id": "us_lecce",
+      "club_name": "Lecce",
+      "promotions_count": 4,
+      "immediate_relegations_count": 2,
+      "immediate_relegation_rate": 0.5,
+      "total_relegations_from_spells": 3,
+      "immediate_bounce_backs_count": 1,
+      "total_promoted_spell_seasons": 8,
+      "avg_y1_position": 17.75,
+      "best_position_overall": 14,
+      "ever_qualified_europe": false,
+      "is_chronic_yoyo": true,
+      "promotion_seasons": "2008-09;2010-11;2019-20;2022-23"
+    },
+    {
+      "league_id": "bundesliga",
+      "league_name": "Bundesliga",
+      "country": "Germany",
+      "club_id": "1_fc_koln",
+      "club_name": "1. FC Köln",
+      "promotions_count": 4,
+      "immediate_relegations_count": 0,
+      "immediate_relegation_rate": 0.0,
+      "total_relegations_from_spells": 3,
+      "immediate_bounce_backs_count": 2,
+      "total_promoted_spell_seasons": 14,
+      "avg_y1_position": 13.0,
+      "best_position_overall": 5,
+      "ever_qualified_europe": true,
+      "is_chronic_yoyo": true,
+      "promotion_seasons": "2008-09;2014-15;2019-20;2025-26"
+    },
+    {
+      "league_id": "la_liga",
+      "league_name": "La Liga",
+      "country": "Spain",
+      "club_id": "levante_ud",
+      "club_name": "Levante",
+      "promotions_count": 4,
+      "immediate_relegations_count": 0,
+      "immediate_relegation_rate": 0.0,
+      "total_relegations_from_spells": 3,
+      "immediate_bounce_backs_count": 1,
+      "total_promoted_spell_seasons": 14,
+      "avg_y1_position": 15.0,
+      "best_position_overall": 6,
+      "ever_qualified_europe": true,
+      "is_chronic_yoyo": true,
+      "promotion_seasons": "2006-07;2010-11;2017-18;2025-26"
+    },
+    {
+      "league_id": "serie_a",
+      "league_name": "Serie A",
+      "country": "Italy",
+      "club_id": "frosinone_calcio",
+      "club_name": "Frosinone",
+      "promotions_count": 3,
+      "immediate_relegations_count": 3,
+      "immediate_relegation_rate": 1.0,
+      "total_relegations_from_spells": 3,
+      "immediate_bounce_backs_count": 0,
+      "total_promoted_spell_seasons": 3,
+      "avg_y1_position": 18.67,
+      "best_position_overall": 18,
+      "ever_qualified_europe": false,
+      "is_chronic_yoyo": true,
+      "promotion_seasons": "2015-16;2018-19;2023-24"
+    },
+    {
+      "league_id": "premier_league",
+      "league_name": "Premier League",
+      "country": "England",
+      "club_id": "fulham_f_c",
+      "club_name": "Fulham",
+      "promotions_count": 3,
+      "immediate_relegations_count": 2,
+      "immediate_relegation_rate": 0.6667,
+      "total_relegations_from_spells": 2,
+      "immediate_bounce_backs_count": 2,
+      "total_promoted_spell_seasons": 6,
+      "avg_y1_position": 15.67,
+      "best_position_overall": 10,
+      "ever_qualified_europe": false,
+      "is_chronic_yoyo": true,
+      "promotion_seasons": "2018-19;2020-21;2022-23"
+    },
+    {
+      "league_id": "premier_league",
+      "league_name": "Premier League",
+      "country": "England",
+      "club_id": "sheffield_united_f_c",
+      "club_name": "Sheffield United",
+      "promotions_count": 3,
+      "immediate_relegations_count": 2,
+      "immediate_relegation_rate": 0.6667,
+      "total_relegations_from_spells": 3,
+      "immediate_bounce_backs_count": 0,
+      "total_promoted_spell_seasons": 4,
+      "avg_y1_position": 15.67,
+      "best_position_overall": 9,
+      "ever_qualified_europe": false,
+      "is_chronic_yoyo": true,
+      "promotion_seasons": "2006-07;2019-20;2023-24"
+    },
+    {
+      "league_id": "premier_league",
+      "league_name": "Premier League",
+      "country": "England",
+      "club_id": "watford_f_c",
+      "club_name": "Watford",
+      "promotions_count": 3,
+      "immediate_relegations_count": 2,
+      "immediate_relegation_rate": 0.6667,
+      "total_relegations_from_spells": 3,
+      "immediate_bounce_backs_count": 1,
+      "total_promoted_spell_seasons": 7,
+      "avg_y1_position": 17.33,
+      "best_position_overall": 11,
+      "ever_qualified_europe": false,
+      "is_chronic_yoyo": true,
+      "promotion_seasons": "2006-07;2015-16;2021-22"
+    },
+    {
+      "league_id": "premier_league",
+      "league_name": "Premier League",
+      "country": "England",
+      "club_id": "west_bromwich_albion_f_c",
+      "club_name": "West Bromwich Albion",
+      "promotions_count": 3,
+      "immediate_relegations_count": 2,
+      "immediate_relegation_rate": 0.6667,
+      "total_relegations_from_spells": 3,
+      "immediate_bounce_backs_count": 1,
+      "total_promoted_spell_seasons": 10,
+      "avg_y1_position": 16.67,
+      "best_position_overall": 8,
+      "ever_qualified_europe": false,
+      "is_chronic_yoyo": true,
+      "promotion_seasons": "2008-09;2010-11;2020-21"
+    },
+    {
+      "league_id": "la_liga",
+      "league_name": "La Liga",
+      "country": "Spain",
+      "club_id": "granada_cf",
+      "club_name": "Granada",
+      "promotions_count": 3,
+      "immediate_relegations_count": 1,
+      "immediate_relegation_rate": 0.3333,
+      "total_relegations_from_spells": 3,
+      "immediate_bounce_backs_count": 1,
+      "total_promoted_spell_seasons": 10,
+      "avg_y1_position": 14.67,
+      "best_position_overall": 7,
+      "ever_qualified_europe": true,
+      "is_chronic_yoyo": true,
+      "promotion_seasons": "2011-12;2019-20;2023-24"
+    },
+    {
+      "league_id": "la_liga",
+      "league_name": "La Liga",
+      "country": "Spain",
+      "club_id": "rayo_vallecano",
+      "club_name": "Rayo Vallecano",
+      "promotions_count": 3,
+      "immediate_relegations_count": 1,
+      "immediate_relegation_rate": 0.3333,
+      "total_relegations_from_spells": 2,
+      "immediate_bounce_backs_count": 0,
+      "total_promoted_spell_seasons": 11,
+      "avg_y1_position": 15.67,
+      "best_position_overall": 8,
+      "ever_qualified_europe": true,
+      "is_chronic_yoyo": true,
+      "promotion_seasons": "2011-12;2018-19;2021-22"
+    },
+    {
+      "league_id": "ligue_1",
+      "league_name": "Ligue 1",
+      "country": "France",
+      "club_id": "rc_lens",
+      "club_name": "Lens",
+      "promotions_count": 3,
+      "immediate_relegations_count": 1,
+      "immediate_relegation_rate": 0.3333,
+      "total_relegations_from_spells": 2,
+      "immediate_bounce_backs_count": 1,
+      "total_promoted_spell_seasons": 9,
+      "avg_y1_position": 12.67,
+      "best_position_overall": 2,
+      "ever_qualified_europe": true,
+      "is_chronic_yoyo": true,
+      "promotion_seasons": "2009-10;2014-15;2020-21"
+    },
+    {
+      "league_id": "premier_league",
+      "league_name": "Premier League",
+      "country": "England",
+      "club_id": "hull_city_a_f_c",
+      "club_name": "Hull City",
+      "promotions_count": 3,
+      "immediate_relegations_count": 1,
+      "immediate_relegation_rate": 0.3333,
+      "total_relegations_from_spells": 3,
+      "immediate_bounce_backs_count": 1,
+      "total_promoted_spell_seasons": 5,
+      "avg_y1_position": 17.0,
+      "best_position_overall": 16,
+      "ever_qualified_europe": true,
+      "is_chronic_yoyo": true,
+      "promotion_seasons": "2008-09;2013-14;2016-17"
+    },
+    {
+      "league_id": "serie_a",
+      "league_name": "Serie A",
+      "country": "Italy",
+      "club_id": "empoli_fc",
+      "club_name": "Empoli",
+      "promotions_count": 3,
+      "immediate_relegations_count": 1,
+      "immediate_relegation_rate": 0.3333,
+      "total_relegations_from_spells": 3,
+      "immediate_bounce_backs_count": 1,
+      "total_promoted_spell_seasons": 8,
+      "avg_y1_position": 15.67,
+      "best_position_overall": 10,
+      "ever_qualified_europe": false,
+      "is_chronic_yoyo": true,
+      "promotion_seasons": "2014-15;2018-19;2021-22"
+    },
+    {
+      "league_id": "serie_a",
+      "league_name": "Serie A",
+      "country": "Italy",
+      "club_id": "hellas_verona_fc",
+      "club_name": "Hellas Verona",
+      "promotions_count": 3,
+      "immediate_relegations_count": 1,
+      "immediate_relegation_rate": 0.3333,
+      "total_relegations_from_spells": 3,
+      "immediate_bounce_backs_count": 2,
+      "total_promoted_spell_seasons": 11,
+      "avg_y1_position": 12.67,
+      "best_position_overall": 9,
+      "ever_qualified_europe": false,
+      "is_chronic_yoyo": true,
+      "promotion_seasons": "2013-14;2017-18;2019-20"
+    },
+    {
+      "league_id": "la_liga",
+      "league_name": "La Liga",
+      "country": "Spain",
+      "club_id": "ud_almeria",
+      "club_name": "Almería",
+      "promotions_count": 3,
+      "immediate_relegations_count": 0,
+      "immediate_relegation_rate": 0.0,
+      "total_relegations_from_spells": 3,
+      "immediate_bounce_backs_count": 0,
+      "total_promoted_spell_seasons": 8,
+      "avg_y1_position": 14.0,
+      "best_position_overall": 8,
+      "ever_qualified_europe": false,
+      "is_chronic_yoyo": true,
+      "promotion_seasons": "2007-08;2013-14;2022-23"
+    },
+    {
+      "league_id": "la_liga",
+      "league_name": "La Liga",
+      "country": "Spain",
+      "club_id": "elche_cf",
+      "club_name": "Elche",
+      "promotions_count": 3,
+      "immediate_relegations_count": 0,
+      "immediate_relegation_rate": 0.0,
+      "total_relegations_from_spells": 2,
+      "immediate_bounce_backs_count": 0,
+      "total_promoted_spell_seasons": 6,
+      "avg_y1_position": 16.0,
+      "best_position_overall": 13,
+      "ever_qualified_europe": false,
+      "is_chronic_yoyo": true,
+      "promotion_seasons": "2013-14;2020-21;2025-26"
+    },
+    {
+      "league_id": "ligue_1",
+      "league_name": "Ligue 1",
+      "country": "France",
+      "club_id": "stade_malherbe_caen",
+      "club_name": "Caen",
+      "promotions_count": 3,
+      "immediate_relegations_count": 0,
+      "immediate_relegation_rate": 0.0,
+      "total_relegations_from_spells": 3,
+      "immediate_bounce_backs_count": 1,
+      "total_promoted_spell_seasons": 9,
+      "avg_y1_position": 13.0,
+      "best_position_overall": 7,
+      "ever_qualified_europe": false,
+      "is_chronic_yoyo": true,
+      "promotion_seasons": "2007-08;2010-11;2014-15"
+    },
+    {
+      "league_id": "ligue_1",
+      "league_name": "Ligue 1",
+      "country": "France",
+      "club_id": "fc_lorient",
+      "club_name": "Lorient",
+      "promotions_count": 3,
+      "immediate_relegations_count": 0,
+      "immediate_relegation_rate": 0.0,
+      "total_relegations_from_spells": 2,
+      "immediate_bounce_backs_count": 1,
+      "total_promoted_spell_seasons": 16,
+      "avg_y1_position": 13.33,
+      "best_position_overall": 7,
+      "ever_qualified_europe": false,
+      "is_chronic_yoyo": true,
+      "promotion_seasons": "2006-07;2020-21;2025-26"
+    },
+    {
+      "league_id": "serie_a",
+      "league_name": "Serie A",
+      "country": "Italy",
+      "club_id": "parma_calcio_1913",
+      "club_name": "Parma",
+      "promotions_count": 3,
+      "immediate_relegations_count": 0,
+      "immediate_relegation_rate": 0.0,
+      "total_relegations_from_spells": 2,
+      "immediate_bounce_backs_count": 1,
+      "total_promoted_spell_seasons": 11,
+      "avg_y1_position": 12.67,
+      "best_position_overall": 6,
+      "ever_qualified_europe": false,
+      "is_chronic_yoyo": true,
+      "promotion_seasons": "2009-10;2018-19;2024-25"
+    },
+    {
+      "league_id": "bundesliga",
+      "league_name": "Bundesliga",
+      "country": "Germany",
+      "club_id": "spvgg_greuther_furth",
+      "club_name": "Greuther Fürth",
+      "promotions_count": 2,
+      "immediate_relegations_count": 2,
+      "immediate_relegation_rate": 1.0,
+      "total_relegations_from_spells": 2,
+      "immediate_bounce_backs_count": 0,
+      "total_promoted_spell_seasons": 2,
+      "avg_y1_position": 18.0,
+      "best_position_overall": 18,
+      "ever_qualified_europe": false,
+      "is_chronic_yoyo": false,
+      "promotion_seasons": "2012-13;2021-22"
+    }
+  ]
+}
