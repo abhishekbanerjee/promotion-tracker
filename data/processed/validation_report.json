@@ -1,0 +1,319 @@
+{
+  "passed": true,
+  "summary": {
+    "t1_standing_rows": 2052,
+    "t2_standing_rows": 2103,
+    "promoted_spells": 281,
+    "errors_count": 0,
+    "warnings_count": 10,
+    "wiki_vs_actual_relegation_diffs_count": 0,
+    "missing_tier2_joins_count": 0,
+    "football_data_seasons_checked": 105,
+    "football_data_exact_match_seasons": 99,
+    "football_data_mismatch_seasons": 6
+  },
+  "errors": [],
+  "warnings": [
+    "T1 la_liga 2014-15 Almería: pts=29 != 3W+D=32 (no footnote)",
+    "T1 serie_a 2005-06 AC Milan: pts=58 != 3W+D=88 (no footnote)",
+    "T1 serie_a 2005-06 Fiorentina: pts=44 != 3W+D=74 (no footnote)",
+    "T1 serie_a 2005-06 Lazio: pts=32 != 3W+D=62 (no footnote)",
+    "T1 serie_a 2006-07 Lazio: pts=62 != 3W+D=65 (no footnote)",
+    "T1 serie_a 2006-07 AC Milan: pts=61 != 3W+D=69 (no footnote)",
+    "T1 serie_a 2006-07 Fiorentina: pts=58 != 3W+D=73 (no footnote)",
+    "T1 serie_a 2006-07 Reggina: pts=40 != 3W+D=51 (no footnote)",
+    "T1 serie_a 2006-07 Siena: pts=40 != 3W+D=41 (no footnote)",
+    "T1 ligue_1 2023-24 Montpellier: pts=41 != 3W+D=42 (no footnote)"
+  ],
+  "wiki_vs_actual_relegation_diffs": [],
+  "missing_tier2_joins": [],
+  "unusual_promotion_counts": [],
+  "football_data_mismatches": [
+    {
+      "league_id": "la_liga",
+      "season": "2006-07",
+      "wiki_teams": 20,
+      "fd_teams": 20,
+      "wiki_total_matches": 380,
+      "fd_total_matches": 380,
+      "diff_team_rows": 4,
+      "wiki_only_sample": [
+        [
+          38,
+          17,
+          9,
+          12,
+          47,
+          40
+        ],
+        [
+          38,
+          10,
+          12,
+          16,
+          38,
+          54
+        ],
+        [
+          38,
+          8,
+          11,
+          19,
+          30,
+          46
+        ]
+      ],
+      "fd_only_sample": [
+        [
+          38,
+          8,
+          11,
+          19,
+          32,
+          47
+        ],
+        [
+          38,
+          7,
+          7,
+          24,
+          34,
+          69
+        ],
+        [
+          38,
+          17,
+          9,
+          12,
+          46,
+          39
+        ]
+      ]
+    },
+    {
+      "league_id": "serie_a",
+      "season": "2005-06",
+      "wiki_teams": 20,
+      "fd_teams": 20,
+      "wiki_total_matches": 380,
+      "fd_total_matches": 380,
+      "diff_team_rows": 2,
+      "wiki_only_sample": [
+        [
+          38,
+          13,
+          6,
+          19,
+          47,
+          61
+        ],
+        [
+          38,
+          6,
+          13,
+          19,
+          33,
+          59
+        ]
+      ],
+      "fd_only_sample": [
+        [
+          38,
+          6,
+          13,
+          19,
+          34,
+          58
+        ],
+        [
+          38,
+          13,
+          6,
+          19,
+          46,
+          62
+        ]
+      ]
+    },
+    {
+      "league_id": "serie_a",
+      "season": "2020-21",
+      "wiki_teams": 20,
+      "fd_teams": 20,
+      "wiki_total_matches": 380,
+      "fd_total_matches": 380,
+      "diff_team_rows": 2,
+      "wiki_only_sample": [
+        [
+          38,
+          18,
+          8,
+          12,
+          68,
+          58
+        ],
+        [
+          38,
+          11,
+          12,
+          15,
+          46,
+          48
+        ]
+      ],
+      "fd_only_sample": [
+        [
+          38,
+          10,
+          13,
+          15,
+          43,
+          48
+        ],
+        [
+          38,
+          18,
+          9,
+          11,
+          68,
+          55
+        ]
+      ]
+    },
+    {
+      "league_id": "ligue_1",
+      "season": "2006-07",
+      "wiki_teams": 20,
+      "fd_teams": 20,
+      "wiki_total_matches": 380,
+      "fd_total_matches": 380,
+      "diff_team_rows": 2,
+      "wiki_only_sample": [
+        [
+          38,
+          17,
+          7,
+          14,
+          44,
+          43
+        ],
+        [
+          38,
+          7,
+          13,
+          18,
+          29,
+          49
+        ]
+      ],
+      "fd_only_sample": [
+        [
+          38,
+          7,
+          14,
+          17,
+          29,
+          49
+        ],
+        [
+          38,
+          16,
+          8,
+          14,
+          44,
+          43
+        ]
+      ]
+    },
+    {
+      "league_id": "ligue_1",
+      "season": "2013-14",
+      "wiki_teams": 20,
+      "fd_teams": 20,
+      "wiki_total_matches": 380,
+      "fd_total_matches": 380,
+      "diff_team_rows": 2,
+      "wiki_only_sample": [
+        [
+          38,
+          13,
+          10,
+          15,
+          42,
+          56
+        ],
+        [
+          38,
+          12,
+          10,
+          16,
+          38,
+          43
+        ]
+      ],
+      "fd_only_sample": [
+        [
+          38,
+          13,
+          10,
+          15,
+          40,
+          43
+        ],
+        [
+          38,
+          12,
+          10,
+          16,
+          42,
+          58
+        ]
+      ]
+    },
+    {
+      "league_id": "ligue_1",
+      "season": "2016-17",
+      "wiki_teams": 20,
+      "fd_teams": 20,
+      "wiki_total_matches": 380,
+      "fd_total_matches": 380,
+      "diff_team_rows": 2,
+      "wiki_only_sample": [
+        [
+          38,
+          21,
+          4,
+          13,
+          77,
+          48
+        ],
+        [
+          38,
+          8,
+          10,
+          20,
+          29,
+          54
+        ]
+      ],
+      "fd_only_sample": [
+        [
+          38,
+          8,
+          10,
+          20,
+          29,
+          57
+        ],
+        [
+          38,
+          21,
+          4,
+          13,
+          80,
+          48
+        ]
+      ]
+    }
+  ]
+}

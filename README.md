@@ -19,3 +19,26 @@ Each season, three clubs earn promotion to the top flight. Most struggle. Some s
 - Which leagues produce the most chronic yo-yo clubs?
 - Has the survival rate changed over time as financial gaps widen?
 - Does finishing 1st vs. 2nd vs. playoff winner in the second division predict survival?
+
+## Dataset & Pipeline
+
+This repository includes a reproducible Python pipeline (`src/promotion_tracker/`) that ingests and normalizes 21 seasons of top-flight tables (`2005-06` to `2025-26`, 2,052 rows) and 20 seasons of second-division tables (`2005-06` to `2024-25`, 2,103 rows) from Wikipedia, cross-verifies all 105 top-flight seasons against `football-data.co.uk` match logs, and outputs verified CSV/JSON datasets in `data/processed/`.
+
+### Quickstart
+
+```bash
+uv sync --extra dev
+uv run promotion-tracker all   # fetches raw sources (cached in data/raw/), builds & validates datasets
+uv run pytest                  # runs parser, tracker, and end-to-end dataset integrity tests
+```
+
+### Generated Datasets (`data/processed/`)
+
+- `promoted_spells.csv` / `promoted_spells.json` — All **281 promoted spells** (`2006-07` to `2025-26`), with immediate Year 1 performance, Tier 2 promotion path, full multi-season spell trajectory, outcome classifications, and yo-yo context.
+- `league_standings.csv` & `tier2_standings.csv` — Complete normalized standings for all five top flights and second divisions.
+- `club_yoyo_summary.csv` — Club-level promotion frequency, immediate relegation rate, bounce-backs, and chronic yo-yo flags.
+- `summary_metrics.json` — Pre-aggregated stats by league, 5-season era, season, promotion method (overall & per league), Tier 2 position/PPG quartiles, conditional survival curves, relegation-slot share, slot recycling, and top overperformers.
+- `validation_report.json` — Audit report for structural invariants, relegation continuity, and `football-data.co.uk` cross-checks.
+
+See [docs/DATA_DICTIONARY.md](docs/DATA_DICTIONARY.md) for the full schema and methodology.
+
