@@ -104,14 +104,16 @@ LEAGUES: tuple[LeagueConfig, ...] = (
 
 LEAGUE_BY_ID: dict[str, LeagueConfig] = {lg.league_id: lg for lg in LEAGUES}
 
-# Baseline season (2005-06) is fetched so we can identify 2006-07 promoted clubs
-# with 100% set-difference verification against the previous top-flight roster.
-BASELINE_START_YEAR = 2005
+# Two baseline top-flight seasons (2004-05 and 2005-06) are fetched so that:
+#  - 2005-06 verifies 2006-07 promotions via exact roster set difference, and
+#  - 2004-05 makes immediate bounce-backs (relegated in y-2, promoted in y) observable
+#    for all 20 cohorts (2006-07 through 2025-26) with zero left-censoring.
+BASELINE_START_YEAR = 2004
 FIRST_COHORT_YEAR = 2006
 LAST_COHORT_YEAR = 2025  # 2025-26 completed season
 
-T1_START_YEARS = list(range(BASELINE_START_YEAR, LAST_COHORT_YEAR + 1))  # 2005..2025 (21 seasons)
-T2_START_YEARS = list(range(BASELINE_START_YEAR, LAST_COHORT_YEAR))      # 2005..2024 (20 seasons)
+T1_START_YEARS = list(range(BASELINE_START_YEAR, LAST_COHORT_YEAR + 1))  # 2004..2025 (22 seasons)
+T2_START_YEARS = list(range(FIRST_COHORT_YEAR - 1, LAST_COHORT_YEAR))    # 2005..2024 (20 seasons)
 COHORT_START_YEARS = list(range(FIRST_COHORT_YEAR, LAST_COHORT_YEAR + 1))  # 2006..2025 (20 seasons)
 
 REPO_ROOT = Path(__file__).resolve().parents[2]

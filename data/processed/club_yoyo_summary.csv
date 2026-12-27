@@ -6,7 +6,7 @@ ligue_1,Ligue 1,France,es_troyes_ac,Troyes,4,3,0.75,4,1,5,18.25,15,False,True,20
 premier_league,Premier League,England,norwich_city_f_c,Norwich City,4,3,0.75,4,2,6,17.75,11,False,True,2011-12;2015-16;2019-20;2021-22
 serie_a,Serie A,Italy,us_lecce,Lecce,4,2,0.5,3,1,8,17.75,14,False,True,2008-09;2010-11;2019-20;2022-23
 bundesliga,Bundesliga,Germany,1_fc_koln,1. FC Köln,4,0,0.0,3,2,14,13.0,5,True,True,2008-09;2014-15;2019-20;2025-26
-la_liga,La Liga,Spain,levante_ud,Levante,4,0,0.0,3,1,14,15.0,6,True,True,2006-07;2010-11;2017-18;2025-26
+la_liga,La Liga,Spain,levante_ud,Levante,4,0,0.0,3,2,14,15.0,6,True,True,2006-07;2010-11;2017-18;2025-26
 serie_a,Serie A,Italy,frosinone_calcio,Frosinone,3,3,1.0,3,0,3,18.67,18,False,True,2015-16;2018-19;2023-24
 premier_league,Premier League,England,fulham_f_c,Fulham,3,2,0.6667,2,2,6,15.67,10,False,True,2018-19;2020-21;2022-23
 premier_league,Premier League,England,sheffield_united_f_c,Sheffield United,3,2,0.6667,3,0,4,15.67,9,False,True,2006-07;2019-20;2023-24
@@ -57,7 +57,7 @@ serie_a,Serie A,Italy,ac_cesena,Cesena,2,1,0.5,2,0,3,17.0,15,False,False,2010-11
 serie_a,Serie A,Italy,fc_crotone,Crotone,2,1,0.5,2,0,3,18.0,17,False,False,2016-17;2020-21
 bundesliga,Bundesliga,Germany,sc_freiburg,SC Freiburg,2,0,0.0,1,1,16,10.5,5,True,False,2009-10;2016-17
 bundesliga,Bundesliga,Germany,vfb_stuttgart,VfB Stuttgart,2,0,0.0,1,2,8,8.0,2,True,False,2017-18;2020-21
-bundesliga,Bundesliga,Germany,vfl_bochum,VfL Bochum,2,0,0.0,2,0,8,10.5,8,False,False,2006-07;2021-22
+bundesliga,Bundesliga,Germany,vfl_bochum,VfL Bochum,2,0,0.0,2,1,8,10.5,8,False,False,2006-07;2021-22
 la_liga,La Liga,Spain,deportivo_alaves,Alavés,2,0,0.0,1,1,9,9.5,9,False,False,2016-17;2023-24
 la_liga,La Liga,Spain,rcd_espanyol,Espanyol,2,0,0.0,1,2,4,14.0,11,False,False,2021-22;2024-25
 la_liga,La Liga,Spain,girona_fc,Girona,2,0,0.0,2,0,6,10.0,3,True,False,2017-18;2022-23
@@ -72,7 +72,7 @@ premier_league,Premier League,England,leeds_united_f_c,Leeds United,2,0,0.0,1,0,
 premier_league,Premier League,England,newcastle_united_f_c,Newcastle United,2,0,0.0,1,2,15,11.0,4,True,False,2010-11;2017-18
 premier_league,Premier League,England,sunderland_a_f_c,Sunderland,2,0,0.0,1,1,11,11.0,7,True,False,2007-08;2025-26
 premier_league,Premier League,England,wolverhampton_wanderers_f_c,Wolverhampton Wanderers,2,0,0.0,2,0,11,11.0,7,True,False,2009-10;2018-19
-serie_a,Serie A,Italy,atalanta_bc,Atalanta,2,0,0.0,1,1,19,10.0,3,True,False,2006-07;2011-12
+serie_a,Serie A,Italy,atalanta_bc,Atalanta,2,0,0.0,1,2,19,10.0,3,True,False,2006-07;2011-12
 serie_a,Serie A,Italy,bologna_fc_1909,Bologna,2,0,0.0,1,1,17,15.5,5,True,False,2008-09;2015-16
 serie_a,Serie A,Italy,cagliari_calcio,Cagliari,2,0,0.0,1,2,9,13.5,11,False,False,2016-17;2023-24
 serie_a,Serie A,Italy,genoa_cfc,Genoa,2,0,0.0,1,1,18,10.5,5,True,False,2007-08;2023-24

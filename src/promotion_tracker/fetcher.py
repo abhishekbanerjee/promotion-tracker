@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import threading
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
@@ -24,10 +25,68 @@ from .config import (
 )
 
 
+_THREAD_LOCAL = threading.local()
+
+
 def _make_session() -> requests.Session:
     session = requests.Session()
     session.headers.update({"User-Agent": USER_AGENT})
     return session
+
+
+def _get_thread_session() -> requests.Session:
+    sess = getattr(_THREAD_LOCAL, "session", None)
+    if sess is None:
+        sess = _make_session()
+        _THREAD_LOCAL.session = sess
+    return sess
+
+
+def _get_with_retry(
+    url: str,
+    *,
+    params: dict | None = None,
+    session: requests.Session | None = None,
+    max_attempts: int = 8,
+    timeout: int = 30,
+    label: str = "",
+) -> requests.Response:
+    """GET a URL with HTTP 429 Retry-After handling and exponential backoff."""
+    sess = session or _get_thread_session()
+    desc = label or url
+    last_err: Exception | None = None
+
+    for attempt in range(max_attempts):
+        try:
+            resp = sess.get(url, params=params, timeout=timeout)
+            if resp.status_code == 429:
+                last_err = RuntimeError(f"HTTP 429 Too Many Requests for '{desc}'")
+                retry_after = resp.headers.get("Retry-After")
+                wait_s = (
+                    float(retry_after)
+                    if (retry_after and retry_after.isdigit())
+                    else min(2.0 * (2**attempt), 30.0)
+                )
+                time.sleep(wait_s)
+                continue
+            if 500 <= resp.status_code < 600:
+                last_err = RuntimeError(f"HTTP {resp.status_code} for '{desc}'")
+                time.sleep(min(1.5 * (attempt + 1), 15.0))
+                continue
+            resp.raise_for_status()
+            return resp
+        except requests.HTTPError as exc:
+            # Fail fast on non-429 4xx client errors (e.g. 404 Not Found)
+            status = exc.response.status_code if exc.response is not None else None
+            if status is not None and 400 <= status < 500 and status != 429:
+                raise RuntimeError(f"HTTP {status} for '{desc}': {exc}") from exc
+            last_err = exc
+            time.sleep(min(1.5 * (attempt + 1), 15.0))
+        except requests.RequestException as exc:
+            last_err = exc
+            time.sleep(min(1.5 * (attempt + 1), 15.0))
+
+    raise RuntimeError(f"Failed to fetch '{desc}': {last_err}") from last_err
 
 
 def wiki_cache_path(tier: str, league_id: str, start_year: int) -> Path:
@@ -48,7 +107,6 @@ def fetch_wiki_page(
     if cache_path.exists() and not force:
         return json.loads(cache_path.read_text(encoding="utf-8"))
 
-    sess = session or _make_session()
     params = {
         "action": "parse",
         "page": title,
@@ -56,28 +114,21 @@ def fetch_wiki_page(
         "prop": "text|displaytitle",
         "format": "json",
     }
-    last_err: Exception | None = None
-    for attempt in range(8):
-        try:
-            resp = sess.get(WIKI_API_URL, params=params, timeout=30)
-            if resp.status_code == 429:
-                last_err = RuntimeError(f"HTTP 429 Too Many Requests for '{title}'")
-                retry_after = resp.headers.get("Retry-After")
-                wait_s = float(retry_after) if (retry_after and retry_after.isdigit()) else min(2.0 * (2**attempt), 30.0)
-                time.sleep(wait_s)
-                continue
-            resp.raise_for_status()
-            payload = resp.json()
-            if "error" in payload:
-                raise RuntimeError(f"Wikipedia API error for '{title}': {payload['error']}")
-            cache_path.parent.mkdir(parents=True, exist_ok=True)
-            cache_path.write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
-            time.sleep(0.15)
-            return payload
-        except Exception as exc:
-            last_err = exc
-            time.sleep(min(1.5 * (attempt + 1), 15.0))
-    raise RuntimeError(f"Failed to fetch Wikipedia page '{title}': {last_err}") from last_err
+    resp = _get_with_retry(
+        WIKI_API_URL,
+        params=params,
+        session=session,
+        max_attempts=8,
+        label=title,
+    )
+    payload = resp.json()
+    if "error" in payload:
+        # Permanent MediaWiki API error (e.g. missingtitle) — fail fast without retrying
+        raise RuntimeError(f"Wikipedia API error for '{title}': {payload['error']}")
+    cache_path.parent.mkdir(parents=True, exist_ok=True)
+    cache_path.write_text(json.dumps(payload, ensure_ascii=False), encoding="utf-8")
+    time.sleep(0.15)
+    return payload
 
 
 def fetch_fd_csv(
@@ -91,21 +142,12 @@ def fetch_fd_csv(
     if cache_path.exists() and not force:
         return cache_path
 
-    sess = session or _make_session()
     season_code = format_season_fd(start_year)
     url = f"https://www.football-data.co.uk/mmz4281/{season_code}/{league.football_data_t1_code}.csv"
-    last_err: Exception | None = None
-    for attempt in range(4):
-        try:
-            resp = sess.get(url, timeout=30)
-            resp.raise_for_status()
-            cache_path.parent.mkdir(parents=True, exist_ok=True)
-            cache_path.write_bytes(resp.content)
-            return cache_path
-        except Exception as exc:
-            last_err = exc
-            time.sleep(1.0 * (attempt + 1))
-    raise RuntimeError(f"Failed to fetch football-data CSV {url}: {last_err}") from last_err
+    resp = _get_with_retry(url, session=session, max_attempts=4, label=url)
+    cache_path.parent.mkdir(parents=True, exist_ok=True)
+    cache_path.write_bytes(resp.content)
+    return cache_path
 
 
 def resolve_wiki_redirects(
@@ -133,9 +175,17 @@ def resolve_wiki_redirects(
             "redirects": "1",
             "format": "json",
         }
-        resp = sess.get(WIKI_API_URL, params=params, timeout=30)
-        resp.raise_for_status()
-        data = resp.json()["query"]
+        resp = _get_with_retry(
+            WIKI_API_URL,
+            params=params,
+            session=sess,
+            max_attempts=6,
+            label=f"redirects batch {i // 45 + 1}",
+        )
+        payload = resp.json()
+        if "error" in payload:
+            raise RuntimeError(f"Wikipedia redirect API error: {payload['error']}")
+        data = payload["query"]
 
         norm_map = {n["from"]: n["to"] for n in data.get("normalized", [])}
         redir_map = {r["from"]: r["to"] for r in data.get("redirects", [])}
@@ -149,7 +199,6 @@ def resolve_wiki_redirects(
 
         for raw_title in batch:
             cur = norm_map.get(raw_title, raw_title)
-            # Follow redirect chain if multiple hops ever occur
             seen = set()
             while cur in redir_map and cur not in seen:
                 seen.add(cur)

@@ -6,7 +6,7 @@ import re
 from dataclasses import dataclass
 from urllib.parse import unquote
 
-from bs4 import BeautifulSoup, Tag
+from bs4 import BeautifulSoup, NavigableString, Tag
 
 
 @dataclass
@@ -39,19 +39,38 @@ class RawStandingRow:
 
 _STATUS_TOKEN_RE = re.compile(r"\(([A-Z,\s]+)\)\s*$")
 _INT_CLEAN_RE = re.compile(r"[^\d\-]")
+_SKIP_TAGS = frozenset({"style", "script", "sup"})
+
+
+def _extract_clean_text(node: Tag | None, *, skip_navbar: bool = False) -> str:
+    """Extract clean cell text without re-parsing HTML via BeautifulSoup."""
+    if node is None:
+        return ""
+    parts: list[str] = []
+
+    def _walk(cur: Tag) -> None:
+        for child in cur.children:
+            if isinstance(child, NavigableString):
+                txt = str(child)
+                if txt:
+                    parts.append(txt)
+            elif isinstance(child, Tag):
+                if child.name in _SKIP_TAGS:
+                    continue
+                if skip_navbar:
+                    classes = child.get("class") or ()
+                    if any(cls == "navbar" for cls in classes):
+                        continue
+                _walk(child)
+
+    _walk(node)
+    return re.sub(r"\s+", " ", " ".join(parts)).strip()
 
 
 def _clean_header_text(cell: Tag) -> str:
-    clone = BeautifulSoup(str(cell), "lxml")
-    for tag in clone.find_all(["style", "script", "sup"]):
-        tag.decompose()
-    for div in clone.find_all(class_=re.compile(r"\bnavbar\b")):
-        div.decompose()
-    text = clone.get_text(" ", strip=True)
-    text = re.sub(r"\s+", " ", text).strip()
-    # Strip trailing 'v t e' if navbar wasn't removed
-    text = re.sub(r"\s*v\s*t\s*e\s*$", "", text, flags=re.I).strip()
-    return text
+    text = _extract_clean_text(cell, skip_navbar=True)
+    # Strip trailing 'v t e' if navbar wasn't marked with class="navbar"
+    return re.sub(r"\s*v\s*t\s*e\s*$", "", text, flags=re.I).strip()
 
 
 def _safe_span(raw: object) -> int:
@@ -154,13 +173,7 @@ def _find_standings_table(soup: BeautifulSoup) -> tuple[list[list[Tag | None]], 
 
 
 def _clean_cell_text(cell: Tag | None) -> str:
-    if cell is None:
-        return ""
-    clone = BeautifulSoup(str(cell), "lxml")
-    for tag in clone.find_all(["style", "script", "sup"]):
-        tag.decompose()
-    text = clone.get_text(" ", strip=True)
-    return re.sub(r"\s+", " ", text).strip()
+    return _extract_clean_text(cell, skip_navbar=False)
 
 
 def _parse_int(cell: Tag | None) -> tuple[int, bool]:
@@ -299,9 +312,18 @@ def parse_standings_html(
             gd = gf - ga
         points, pts_footnote = _parse_int(tr_cells[col_map["pts"]])
 
-        qual_note = ""
-        if "qual" in col_map and col_map["qual"] < len(tr_cells) and tr_cells[col_map["qual"]] is not None:
-            qual_note = _clean_cell_text(tr_cells[col_map["qual"]])
+        qual_cell = (
+            tr_cells[col_map["qual"]]
+            if "qual" in col_map and col_map["qual"] < len(tr_cells)
+            else None
+        )
+        qual_note = _clean_cell_text(qual_cell) if qual_cell is not None else ""
+        if points != 3 * won + drawn and not pts_footnote:
+            # Wikipedia sometimes attaches points-deduction footnotes to the Team or Qualification cell.
+            if team_cell.find("sup") is not None or (
+                qual_cell is not None and qual_cell.find("sup") is not None
+            ):
+                pts_footnote = True
 
         europe_comp, qualified_europe = _classify_europe(qual_note) if tier == "t1" else ("NONE", False)
         wiki_relegated = _is_wiki_relegated(status_flags, qual_note)

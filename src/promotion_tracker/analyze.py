@@ -5,12 +5,12 @@ from __future__ import annotations
 from collections import Counter
 from statistics import mean, median
 
-from .config import COHORT_START_YEARS, LEAGUES, era_label, format_season_ascii
+from .config import COHORT_START_YEARS, LAST_COHORT_YEAR, LEAGUES, era_label, format_season_ascii
 from .tracker import NormalizedStanding, PromotedSpell
 
 
 ERAS = ("2006-2010", "2011-2015", "2016-2020", "2021-2025")
-FULL_5YR_OBSERVED_MAX_YEAR = 2021  # 2021-22 through 2025-26 = 5 full seasons observed
+FULL_5YR_OBSERVED_MAX_YEAR = LAST_COHORT_YEAR - 4  # 2021-22 through 2025-26 = 5 full seasons observed
 
 
 def _summarize_group(spells: list[PromotedSpell]) -> dict:
@@ -22,16 +22,24 @@ def _summarize_group(spells: list[PromotedSpell]) -> dict:
     survived_y1 = n - imm_releg
     y1_europe = sum(1 for s in spells if s.y1_qualified_europe)
     ever_europe = sum(1 for s in spells if s.ever_qualified_europe_in_spell)
-    bounce_backs = sum(1 for s in spells if s.is_immediate_bounce_back)
+    bounce_obs = [s for s in spells if s.is_immediate_bounce_back is not None]
+    bounce_backs = sum(1 for s in bounce_obs if s.is_immediate_bounce_back)
     repeat_promos = sum(1 for s in spells if s.prior_promotions_in_window > 0)
 
-    y2_obs = [s for s in spells if s.survived_y2 is not None]
-    y3_obs = [s for s in spells if s.survived_y3 is not None]
+    # Gate Y2/Y3 denominators by full-cohort observability to avoid right-censoring bias
+    # (recent cohorts where Y1 failures are known False while Y1 survivors are None).
+    y2_obs = [s for s in spells if s.promotion_year <= LAST_COHORT_YEAR - 1]
+    y3_obs = [s for s in spells if s.promotion_year <= LAST_COHORT_YEAR - 2]
 
     pts_above = [
         s.y1_points_above_relegation
         for s in spells
         if s.y1_points_above_relegation is not None
+    ]
+    ppg_above = [
+        s.y1_ppg_above_relegation
+        for s in spells
+        if s.y1_ppg_above_relegation is not None
     ]
     outcomes = Counter(s.outcome_category for s in spells)
     outcomes_5yr = Counter(s.outcome_5yr_window for s in spells)
@@ -58,12 +66,16 @@ def _summarize_group(spells: list[PromotedSpell]) -> dict:
         "avg_y1_position_pct": round(mean(s.y1_position_pct for s in spells), 4),
         "avg_y1_ppg": round(mean(s.y1_ppg for s in spells), 3),
         "avg_y1_points_above_relegation": round(mean(pts_above), 2) if pts_above else None,
+        "avg_y1_ppg_above_relegation": round(mean(ppg_above), 3) if ppg_above else None,
         "y1_europe_count": y1_europe,
         "y1_europe_rate": round(y1_europe / n, 4),
         "ever_europe_count": ever_europe,
         "ever_europe_rate": round(ever_europe / n, 4),
         "immediate_bounce_back_count": bounce_backs,
-        "immediate_bounce_back_rate": round(bounce_backs / n, 4),
+        "immediate_bounce_back_observable_count": len(bounce_obs),
+        "immediate_bounce_back_rate": (
+            round(bounce_backs / len(bounce_obs), 4) if bounce_obs else None
+        ),
         "repeat_promotion_rate": round(repeat_promos / n, 4),
         "avg_spell_length_seasons": round(mean(s.spell_length_seasons for s in spells), 2),
         "y1_finish_bands": dict(y1_bands),
@@ -163,7 +175,7 @@ def _compute_tier2_ppg_quartiles(spells: list[PromotedSpell]) -> list[dict]:
         [s for s in spells if s.tier2_ppg is not None],
         key=lambda s: (s.tier2_ppg, s.spell_id),
     )
-    if not with_ppg:
+    if len(with_ppg) < 4:
         return []
     q = len(with_ppg) // 4
     labels = ("Q1_bottom_25pct", "Q2_25_to_50pct", "Q3_50_to_75pct", "Q4_top_25pct")
@@ -347,7 +359,7 @@ def compute_summary_metrics(
     )
 
     return {
-        "dataset_window": "2006-07 to 2025-26 (20 completed seasons, baseline 2005-06)",
+        "dataset_window": "2006-07 to 2025-26 (20 completed seasons, top-flight baseline 2004-05 to 2005-06)",
         "overall": _summarize_group(spells),
         "by_league": by_league,
         "by_era": by_era,

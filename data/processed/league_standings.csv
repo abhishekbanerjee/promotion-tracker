@@ -1,4 +1,22 @@
 tier,league_id,league_name,country,season,start_year,league_size,position,club_id,club_name,team_display_raw,wiki_canonical_title,played,won,drawn,lost,goals_for,goals_against,goal_difference,points,ppg,points_footnote,relegated,wiki_relegated,wiki_promoted,wiki_playoff_winner,wiki_champion,europe_competition,qualified_europe,qualification_note
+t1,bundesliga,Bundesliga,Germany,2004-05,2004,18,1,fc_bayern_munich,Bayern Munich,Bayern Munich,FC Bayern Munich,34,24,5,5,75,33,42,77,2.265,False,False,False,False,False,True,UCL,True,Qualification to Champions League group stage
+t1,bundesliga,Bundesliga,Germany,2004-05,2004,18,2,fc_schalke_04,Schalke 04,Schalke 04,FC Schalke 04,34,20,3,11,56,46,10,63,1.853,False,False,False,False,False,False,UCL,True,Qualification to Champions League group stage
+t1,bundesliga,Bundesliga,Germany,2004-05,2004,18,3,sv_werder_bremen,Werder Bremen,Werder Bremen,SV Werder Bremen,34,18,5,11,68,37,31,59,1.735,False,False,False,False,False,False,UCL,True,Qualification to Champions League third qualifying round
+t1,bundesliga,Bundesliga,Germany,2004-05,2004,18,4,hertha_bsc,Hertha BSC,Hertha BSC,Hertha BSC,34,15,13,6,59,31,28,58,1.706,False,False,False,False,False,False,UEFA_CUP,True,Qualification to UEFA Cup first round
+t1,bundesliga,Bundesliga,Germany,2004-05,2004,18,5,vfb_stuttgart,VfB Stuttgart,VfB Stuttgart,VfB Stuttgart,34,17,7,10,54,40,14,58,1.706,False,False,False,False,False,False,UEFA_CUP,True,Qualification to UEFA Cup first round
+t1,bundesliga,Bundesliga,Germany,2004-05,2004,18,6,bayer_04_leverkusen,Bayer Leverkusen,Bayer Leverkusen,Bayer 04 Leverkusen,34,16,9,9,65,44,21,57,1.676,False,False,False,False,False,False,UEFA_CUP,True,Qualification to UEFA Cup first round
+t1,bundesliga,Bundesliga,Germany,2004-05,2004,18,7,borussia_dortmund,Borussia Dortmund,Borussia Dortmund,Borussia Dortmund,34,15,10,9,47,44,3,55,1.618,False,False,False,False,False,False,INTERTOTO,False,Qualification to Intertoto Cup third round
+t1,bundesliga,Bundesliga,Germany,2004-05,2004,18,8,hamburger_sv,Hamburger SV,Hamburger SV,Hamburger SV,34,16,3,15,55,50,5,51,1.5,False,False,False,False,False,False,INTERTOTO,False,Qualification to Intertoto Cup second round
+t1,bundesliga,Bundesliga,Germany,2004-05,2004,18,9,vfl_wolfsburg,VfL Wolfsburg,VfL Wolfsburg,VfL Wolfsburg,34,15,3,16,49,51,-2,48,1.412,False,False,False,False,False,False,INTERTOTO,False,Qualification to Intertoto Cup second round
+t1,bundesliga,Bundesliga,Germany,2004-05,2004,18,10,hannover_96,Hannover 96,Hannover 96,Hannover 96,34,13,6,15,34,36,-2,45,1.324,False,False,False,False,False,False,NONE,False,
+t1,bundesliga,Bundesliga,Germany,2004-05,2004,18,11,1_fsv_mainz_05,Mainz 05,Mainz 05,1. FSV Mainz 05,34,12,7,15,50,55,-5,43,1.265,False,False,False,False,False,False,UEFA_CUP,True,Qualification to UEFA Cup first qualifying round
+t1,bundesliga,Bundesliga,Germany,2004-05,2004,18,12,1_fc_kaiserslautern,1. FC Kaiserslautern,1. FC Kaiserslautern,1. FC Kaiserslautern,34,12,6,16,43,52,-9,42,1.235,False,False,False,False,False,False,NONE,False,
+t1,bundesliga,Bundesliga,Germany,2004-05,2004,18,13,arminia_bielefeld,Arminia Bielefeld,Arminia Bielefeld,Arminia Bielefeld,34,11,7,16,37,49,-12,40,1.176,False,False,False,False,False,False,NONE,False,
+t1,bundesliga,Bundesliga,Germany,2004-05,2004,18,14,1_fc_nurnberg,1. FC Nürnberg,1. FC Nürnberg,1. FC Nürnberg,34,10,8,16,55,63,-8,38,1.118,False,False,False,False,False,False,NONE,False,
+t1,bundesliga,Bundesliga,Germany,2004-05,2004,18,15,borussia_monchengladbach,Borussia Mönchengladbach,Borussia Mönchengladbach,Borussia Mönchengladbach,34,8,12,14,35,51,-16,36,1.059,False,False,False,False,False,False,NONE,False,
+t1,bundesliga,Bundesliga,Germany,2004-05,2004,18,16,vfl_bochum,VfL Bochum,VfL Bochum,VfL Bochum,34,9,8,17,47,68,-21,35,1.029,False,True,True,False,False,False,NONE,False,Relegation to 2. Bundesliga
+t1,bundesliga,Bundesliga,Germany,2004-05,2004,18,17,fc_hansa_rostock,Hansa Rostock,Hansa Rostock,FC Hansa Rostock,34,7,9,18,31,65,-34,30,0.882,False,True,True,False,False,False,NONE,False,Relegation to 2. Bundesliga
+t1,bundesliga,Bundesliga,Germany,2004-05,2004,18,18,sc_freiburg,SC Freiburg,SC Freiburg,SC Freiburg,34,3,9,22,30,75,-45,18,0.529,False,True,True,False,False,False,NONE,False,Relegation to 2. Bundesliga
 t1,bundesliga,Bundesliga,Germany,2005-06,2005,18,1,fc_bayern_munich,Bayern Munich,Bayern Munich,FC Bayern Munich,34,22,9,3,67,32,35,75,2.206,False,False,False,False,False,True,UCL,True,Qualification to Champions League group stage
 t1,bundesliga,Bundesliga,Germany,2005-06,2005,18,2,sv_werder_bremen,Werder Bremen,Werder Bremen,SV Werder Bremen,34,21,7,6,79,37,42,70,2.059,False,False,False,False,False,False,UCL,True,Qualification to Champions League group stage
 t1,bundesliga,Bundesliga,Germany,2005-06,2005,18,3,hamburger_sv,Hamburger SV,Hamburger SV,Hamburger SV,34,21,5,8,53,30,23,68,2.0,False,False,False,False,False,False,UCL,True,Qualification to Champions League third qualifying round
@@ -377,6 +395,26 @@ t1,bundesliga,Bundesliga,Germany,2025-26,2025,18,15,sv_werder_bremen,Werder Brem
 t1,bundesliga,Bundesliga,Germany,2025-26,2025,18,16,vfl_wolfsburg,VfL Wolfsburg,VfL Wolfsburg,VfL Wolfsburg,34,7,8,19,45,69,-24,29,0.853,False,True,True,False,False,False,NONE,False,Qualification for the relegation play-offs
 t1,bundesliga,Bundesliga,Germany,2025-26,2025,18,17,1_fc_heidenheim,1. FC Heidenheim,1. FC Heidenheim,1. FC Heidenheim,34,6,8,20,41,72,-31,26,0.765,False,True,True,False,False,False,NONE,False,Relegation to 2. Bundesliga
 t1,bundesliga,Bundesliga,Germany,2025-26,2025,18,18,fc_st_pauli,FC St. Pauli,FC St. Pauli,FC St. Pauli,34,6,8,20,29,60,-31,26,0.765,False,True,True,False,False,False,NONE,False,Relegation to 2. Bundesliga
+t1,la_liga,La Liga,Spain,2004-05,2004,20,1,fc_barcelona,Barcelona,Barcelona,FC Barcelona,38,25,9,4,73,29,44,84,2.211,False,False,False,False,False,True,UCL,True,Qualification for the Champions League group stage
+t1,la_liga,La Liga,Spain,2004-05,2004,20,2,real_madrid_cf,Real Madrid,Real Madrid,Real Madrid CF,38,25,5,8,71,32,39,80,2.105,False,False,False,False,False,False,UCL,True,Qualification for the Champions League group stage
+t1,la_liga,La Liga,Spain,2004-05,2004,20,3,villarreal_cf,Villarreal,Villarreal,Villarreal CF,38,18,11,9,69,37,32,65,1.711,False,False,False,False,False,False,UCL,True,Qualification for the Champions League third qualifying round
+t1,la_liga,La Liga,Spain,2004-05,2004,20,4,real_betis,Real Betis,Real Betis,Real Betis,38,16,14,8,62,50,12,62,1.632,False,False,False,False,False,False,UCL,True,Qualification for the Champions League third qualifying round
+t1,la_liga,La Liga,Spain,2004-05,2004,20,5,rcd_espanyol,Espanyol,Espanyol,RCD Espanyol,38,17,10,11,54,46,8,61,1.605,False,False,False,False,False,False,UEFA_CUP,True,Qualification for the UEFA Cup first round
+t1,la_liga,La Liga,Spain,2004-05,2004,20,6,sevilla_fc,Sevilla,Sevilla,Sevilla FC,38,17,9,12,44,41,3,60,1.579,False,False,False,False,False,False,UEFA_CUP,True,Qualification for the UEFA Cup first round
+t1,la_liga,La Liga,Spain,2004-05,2004,20,7,valencia_cf,Valencia,Valencia,Valencia CF,38,14,16,8,54,39,15,58,1.526,False,False,False,False,False,False,INTERTOTO,False,Qualification for the Intertoto Cup third round
+t1,la_liga,La Liga,Spain,2004-05,2004,20,8,deportivo_de_a_coruna,Deportivo La Coruña,Deportivo La Coruña,Deportivo de A Coruña,38,12,15,11,46,50,-4,51,1.342,True,False,False,False,False,False,INTERTOTO,False,Qualification for the Intertoto Cup second round
+t1,la_liga,La Liga,Spain,2004-05,2004,20,9,athletic_bilbao,Athletic Bilbao,Athletic Bilbao,Athletic Bilbao,38,14,9,15,59,54,5,51,1.342,True,False,False,False,False,False,INTERTOTO,False,Qualification for the Intertoto Cup second round
+t1,la_liga,La Liga,Spain,2004-05,2004,20,10,malaga_cf,Málaga,Málaga,Málaga CF,38,15,6,17,40,48,-8,51,1.342,True,False,False,False,False,False,NONE,False,
+t1,la_liga,La Liga,Spain,2004-05,2004,20,11,atletico_madrid,Atlético Madrid,Atlético Madrid,Atlético Madrid,38,13,11,14,40,34,6,50,1.316,True,False,False,False,False,False,NONE,False,
+t1,la_liga,La Liga,Spain,2004-05,2004,20,12,real_zaragoza,Zaragoza,Zaragoza,Real Zaragoza,38,14,8,16,52,57,-5,50,1.316,True,False,False,False,False,False,NONE,False,
+t1,la_liga,La Liga,Spain,2004-05,2004,20,13,getafe_cf,Getafe,Getafe,Getafe CF,38,12,11,15,38,46,-8,47,1.237,True,False,False,False,False,False,NONE,False,
+t1,la_liga,La Liga,Spain,2004-05,2004,20,14,real_sociedad,Real Sociedad,Real Sociedad,Real Sociedad,38,13,8,17,47,56,-9,47,1.237,True,False,False,False,False,False,NONE,False,
+t1,la_liga,La Liga,Spain,2004-05,2004,20,15,ca_osasuna,Osasuna,Osasuna,CA Osasuna,38,12,10,16,46,65,-19,46,1.211,False,False,False,False,False,False,UEFA_CUP,True,Qualification for the UEFA Cup first round
+t1,la_liga,La Liga,Spain,2004-05,2004,20,16,racing_de_santander,Racing Santander,Racing Santander,Racing de Santander,38,12,8,18,41,58,-17,44,1.158,False,False,False,False,False,False,NONE,False,
+t1,la_liga,La Liga,Spain,2004-05,2004,20,17,rcd_mallorca,Mallorca,Mallorca,RCD Mallorca,38,10,9,19,42,63,-21,39,1.026,False,False,False,False,False,False,NONE,False,
+t1,la_liga,La Liga,Spain,2004-05,2004,20,18,levante_ud,Levante,Levante,Levante UD,38,9,10,19,39,58,-19,37,0.974,False,True,True,False,False,False,NONE,False,Relegation to the Segunda División
+t1,la_liga,La Liga,Spain,2004-05,2004,20,19,cd_numancia,Numancia,Numancia,CD Numancia,38,6,11,21,30,61,-31,29,0.763,False,True,True,False,False,False,NONE,False,Relegation to the Segunda División
+t1,la_liga,La Liga,Spain,2004-05,2004,20,20,albacete_balompie,Albacete,Albacete,Albacete Balompié,38,6,10,22,33,56,-23,28,0.737,False,True,True,False,False,False,NONE,False,Relegation to the Segunda División
 t1,la_liga,La Liga,Spain,2005-06,2005,20,1,fc_barcelona,Barcelona,Barcelona,FC Barcelona,38,25,7,6,80,35,45,82,2.158,False,False,False,False,False,True,UCL,True,Qualification for the Champions League group stage
 t1,la_liga,La Liga,Spain,2005-06,2005,20,2,real_madrid_cf,Real Madrid,Real Madrid,Real Madrid CF,38,20,10,8,70,40,30,70,1.842,False,False,False,False,False,False,UCL,True,Qualification for the Champions League group stage
 t1,la_liga,La Liga,Spain,2005-06,2005,20,3,valencia_cf,Valencia,Valencia,Valencia CF,38,19,12,7,58,33,25,69,1.816,False,False,False,False,False,False,UCL,True,Qualification for the Champions League third qualifying round
@@ -575,7 +613,7 @@ t1,la_liga,La Liga,Spain,2014-15,2014,20,15,getafe_cf,Getafe,Getafe,Getafe CF,38
 t1,la_liga,La Liga,Spain,2014-15,2014,20,16,deportivo_de_a_coruna,Deportivo La Coruña,Deportivo La Coruña,Deportivo de A Coruña,38,7,14,17,35,60,-25,35,0.921,True,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2014-15,2014,20,17,granada_cf,Granada,Granada,Granada CF,38,7,14,17,29,64,-35,35,0.921,True,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2014-15,2014,20,18,sd_eibar,Eibar,Eibar,SD Eibar,38,9,8,21,34,55,-21,35,0.921,True,False,False,False,False,False,NONE,False,
-t1,la_liga,La Liga,Spain,2014-15,2014,20,19,ud_almeria,Almería,Almería,UD Almería,38,8,8,22,35,64,-29,29,0.763,False,True,True,False,False,False,NONE,False,Relegation to Segunda División
+t1,la_liga,La Liga,Spain,2014-15,2014,20,19,ud_almeria,Almería,Almería,UD Almería,38,8,8,22,35,64,-29,29,0.763,True,True,True,False,False,False,NONE,False,Relegation to Segunda División
 t1,la_liga,La Liga,Spain,2014-15,2014,20,20,cordoba_cf,Córdoba,Córdoba,Córdoba CF,38,3,11,24,22,68,-46,20,0.526,False,True,True,False,False,False,NONE,False,Relegation to Segunda División
 t1,la_liga,La Liga,Spain,2015-16,2015,20,1,fc_barcelona,Barcelona,Barcelona,FC Barcelona,38,29,4,5,112,29,83,91,2.395,False,False,False,False,False,True,UCL,True,Qualification for the Champions League group stage
 t1,la_liga,La Liga,Spain,2015-16,2015,20,2,real_madrid_cf,Real Madrid,Real Madrid,Real Madrid CF,38,28,6,4,110,34,76,90,2.368,False,False,False,False,False,False,UCL,True,Qualification for the Champions League group stage
@@ -797,6 +835,26 @@ t1,la_liga,La Liga,Spain,2025-26,2025,20,17,ca_osasuna,Osasuna,Osasuna,CA Osasun
 t1,la_liga,La Liga,Spain,2025-26,2025,20,18,rcd_mallorca,Mallorca,Mallorca,RCD Mallorca,38,11,9,18,47,57,-10,42,1.105,True,True,True,False,False,False,NONE,False,Relegation to Segunda División
 t1,la_liga,La Liga,Spain,2025-26,2025,20,19,girona_fc,Girona,Girona,Girona FC,38,9,14,15,39,55,-16,41,1.079,False,True,True,False,False,False,NONE,False,Relegation to Segunda División
 t1,la_liga,La Liga,Spain,2025-26,2025,20,20,real_oviedo,Oviedo,Oviedo,Real Oviedo,38,6,11,21,26,60,-34,29,0.763,False,True,True,False,False,False,NONE,False,Relegation to Segunda División
+t1,ligue_1,Ligue 1,France,2004-05,2004,20,1,olympique_lyonnais,Lyon,Lyon,Olympique Lyonnais,38,22,13,3,56,22,34,79,2.079,False,False,False,False,False,True,UCL,True,Qualification to Champions League group stage
+t1,ligue_1,Ligue 1,France,2004-05,2004,20,2,lille_osc,Lille,Lille,Lille OSC,38,18,13,7,52,29,23,67,1.763,False,False,False,False,False,False,UCL,True,Qualification to Champions League group stage
+t1,ligue_1,Ligue 1,France,2004-05,2004,20,3,as_monaco_fc,Monaco,Monaco,AS Monaco FC,38,15,18,5,52,35,17,63,1.658,False,False,False,False,False,False,UCL,True,Qualification to Champions League third qualifying round
+t1,ligue_1,Ligue 1,France,2004-05,2004,20,4,stade_rennais_fc,Rennes,Rennes,Stade Rennais FC,38,15,10,13,49,42,7,55,1.447,False,False,False,False,False,False,UEFA_CUP,True,Qualification to UEFA Cup first round
+t1,ligue_1,Ligue 1,France,2004-05,2004,20,5,olympique_de_marseille,Marseille,Marseille,Olympique de Marseille,38,15,10,13,47,42,5,55,1.447,False,False,False,False,False,False,INTERTOTO,False,Qualification to Intertoto Cup third round
+t1,ligue_1,Ligue 1,France,2004-05,2004,20,6,as_saint_etienne,Saint-Étienne,Saint-Étienne,AS Saint-Étienne,38,12,17,9,47,34,13,53,1.395,False,False,False,False,False,False,INTERTOTO,False,Qualification to Intertoto Cup second round
+t1,ligue_1,Ligue 1,France,2004-05,2004,20,7,rc_lens,Lens,Lens,RC Lens,38,13,13,12,45,39,6,52,1.368,False,False,False,False,False,False,INTERTOTO,False,Qualification to Intertoto Cup second round
+t1,ligue_1,Ligue 1,France,2004-05,2004,20,8,aj_auxerre,Auxerre,Auxerre,AJ Auxerre,38,14,10,14,48,47,1,52,1.368,False,False,False,False,False,False,UEFA_CUP,True,Qualification to UEFA Cup first round
+t1,ligue_1,Ligue 1,France,2004-05,2004,20,9,paris_saint_germain_fc,Paris Saint-Germain,Paris Saint-Germain,Paris Saint-Germain FC,38,12,15,11,40,41,-1,51,1.342,False,False,False,False,False,False,NONE,False,
+t1,ligue_1,Ligue 1,France,2004-05,2004,20,10,fc_sochaux_montbeliard,Sochaux,Sochaux,FC Sochaux-Montbéliard,38,13,11,14,42,41,1,50,1.316,False,False,False,False,False,False,NONE,False,
+t1,ligue_1,Ligue 1,France,2004-05,2004,20,11,rc_strasbourg_alsace,Strasbourg,Strasbourg,RC Strasbourg Alsace,38,12,12,14,42,43,-1,48,1.263,False,False,False,False,False,False,UEFA_CUP,True,Qualification to UEFA Cup first round
+t1,ligue_1,Ligue 1,France,2004-05,2004,20,12,ogc_nice,Nice,Nice,OGC Nice,38,10,16,12,38,45,-7,46,1.211,False,False,False,False,False,False,NONE,False,
+t1,ligue_1,Ligue 1,France,2004-05,2004,20,13,toulouse_fc,Toulouse,Toulouse,Toulouse FC,38,12,10,16,36,43,-7,46,1.211,False,False,False,False,False,False,NONE,False,
+t1,ligue_1,Ligue 1,France,2004-05,2004,20,14,ac_ajaccio,Ajaccio,Ajaccio,AC Ajaccio,38,10,15,13,36,40,-4,45,1.184,False,False,False,False,False,False,NONE,False,
+t1,ligue_1,Ligue 1,France,2004-05,2004,20,15,fc_girondins_de_bordeaux,Bordeaux,Bordeaux,FC Girondins de Bordeaux,38,8,20,10,37,41,-4,44,1.158,False,False,False,False,False,False,NONE,False,
+t1,ligue_1,Ligue 1,France,2004-05,2004,20,16,fc_metz,Metz,Metz,FC Metz,38,10,14,14,33,45,-12,44,1.158,False,False,False,False,False,False,NONE,False,
+t1,ligue_1,Ligue 1,France,2004-05,2004,20,17,fc_nantes,Nantes,Nantes,FC Nantes,38,10,13,15,33,38,-5,43,1.132,False,False,False,False,False,False,NONE,False,
+t1,ligue_1,Ligue 1,France,2004-05,2004,20,18,stade_malherbe_caen,Caen,Caen,Stade Malherbe Caen,38,10,12,16,36,60,-24,42,1.105,False,True,True,False,False,False,NONE,False,Relegation to Ligue 2
+t1,ligue_1,Ligue 1,France,2004-05,2004,20,19,sc_bastia,Bastia,Bastia,SC Bastia,38,11,8,19,32,48,-16,41,1.079,False,True,True,False,False,False,NONE,False,Relegation to Ligue 2
+t1,ligue_1,Ligue 1,France,2004-05,2004,20,20,istres_fc,Istres,Istres,Istres FC,38,6,14,18,25,51,-26,32,0.842,False,True,True,False,False,False,NONE,False,Relegation to Ligue 2
 t1,ligue_1,Ligue 1,France,2005-06,2005,20,1,olympique_lyonnais,Lyon,Lyon,Olympique Lyonnais,38,25,9,4,73,31,42,84,2.211,False,False,False,False,False,True,UCL,True,Qualification to Champions League group stage
 t1,ligue_1,Ligue 1,France,2005-06,2005,20,2,fc_girondins_de_bordeaux,Bordeaux,Bordeaux,FC Girondins de Bordeaux,38,18,15,5,43,25,18,69,1.816,False,False,False,False,False,False,UCL,True,Qualification to Champions League group stage
 t1,ligue_1,Ligue 1,France,2005-06,2005,20,3,lille_osc,Lille,Lille,Lille OSC,38,16,14,8,56,31,25,62,1.632,False,False,False,False,False,False,UCL,True,Qualification to Champions League third qualifying round
@@ -1168,7 +1226,7 @@ t1,ligue_1,Ligue 1,France,2023-24,2023,18,8,olympique_de_marseille,Marseille,Mar
 t1,ligue_1,Ligue 1,France,2023-24,2023,18,9,stade_de_reims,Reims,Reims,Stade de Reims,34,13,8,13,42,47,-5,47,1.382,False,False,False,False,False,False,NONE,False,
 t1,ligue_1,Ligue 1,France,2023-24,2023,18,10,stade_rennais_fc,Rennes,Rennes,Stade Rennais FC,34,12,10,12,53,46,7,46,1.353,False,False,False,False,False,False,NONE,False,
 t1,ligue_1,Ligue 1,France,2023-24,2023,18,11,toulouse_fc,Toulouse,Toulouse,Toulouse FC,34,11,10,13,42,46,-4,43,1.265,False,False,False,False,False,False,NONE,False,
-t1,ligue_1,Ligue 1,France,2023-24,2023,18,12,montpellier_hsc,Montpellier,Montpellier,Montpellier HSC,34,10,12,12,43,48,-5,41,1.206,False,False,False,False,False,False,NONE,False,
+t1,ligue_1,Ligue 1,France,2023-24,2023,18,12,montpellier_hsc,Montpellier,Montpellier,Montpellier HSC,34,10,12,12,43,48,-5,41,1.206,True,False,False,False,False,False,NONE,False,
 t1,ligue_1,Ligue 1,France,2023-24,2023,18,13,rc_strasbourg_alsace,Strasbourg,Strasbourg,RC Strasbourg Alsace,34,10,9,15,38,50,-12,39,1.147,False,False,False,False,False,False,NONE,False,
 t1,ligue_1,Ligue 1,France,2023-24,2023,18,14,fc_nantes,Nantes,Nantes,FC Nantes,34,9,6,19,30,55,-25,33,0.971,False,False,False,False,False,False,NONE,False,
 t1,ligue_1,Ligue 1,France,2023-24,2023,18,15,le_havre_ac,Le Havre,Le Havre,Le Havre AC,34,7,11,16,34,45,-11,32,0.941,False,False,False,False,False,False,NONE,False,
@@ -1211,6 +1269,26 @@ t1,ligue_1,Ligue 1,France,2025-26,2025,18,15,aj_auxerre,Auxerre,Auxerre,AJ Auxer
 t1,ligue_1,Ligue 1,France,2025-26,2025,18,16,ogc_nice,Nice,Nice,OGC Nice,34,7,11,16,37,60,-23,32,0.941,False,False,False,False,True,False,NONE,False,Qualification for the relegation play-offs
 t1,ligue_1,Ligue 1,France,2025-26,2025,18,17,fc_nantes,Nantes,Nantes,FC Nantes,34,5,9,20,29,52,-23,24,0.706,False,True,True,False,False,False,NONE,False,Relegation to Ligue 2
 t1,ligue_1,Ligue 1,France,2025-26,2025,18,18,fc_metz,Metz,Metz,FC Metz,34,3,8,23,32,76,-44,17,0.5,False,True,True,False,False,False,NONE,False,Relegation to Ligue 2
+t1,premier_league,Premier League,England,2004-05,2004,20,1,chelsea_f_c,Chelsea,Chelsea,Chelsea F.C.,38,29,8,1,72,15,57,95,2.5,False,False,False,False,False,True,UCL,True,Qualification for the Champions League group stage
+t1,premier_league,Premier League,England,2004-05,2004,20,2,arsenal_f_c,Arsenal,Arsenal,Arsenal F.C.,38,25,8,5,87,36,51,83,2.184,False,False,False,False,False,False,UCL,True,Qualification for the Champions League group stage
+t1,premier_league,Premier League,England,2004-05,2004,20,3,manchester_united_f_c,Manchester United,Manchester United,Manchester United F.C.,38,22,11,5,58,26,32,77,2.026,False,False,False,False,False,False,UCL,True,Qualification for the Champions League third qualifying round
+t1,premier_league,Premier League,England,2004-05,2004,20,4,everton_f_c,Everton,Everton,Everton F.C.,38,18,7,13,45,46,-1,61,1.605,False,False,False,False,False,False,UCL,True,Qualification for the Champions League third qualifying round
+t1,premier_league,Premier League,England,2004-05,2004,20,5,liverpool_f_c,Liverpool,Liverpool,Liverpool F.C.,38,17,7,14,52,41,11,58,1.526,False,False,False,False,False,False,UCL,True,Qualification for the Champions League first qualifying round
+t1,premier_league,Premier League,England,2004-05,2004,20,6,bolton_wanderers_f_c,Bolton Wanderers,Bolton Wanderers,Bolton Wanderers F.C.,38,16,10,12,49,44,5,58,1.526,False,False,False,False,False,False,UEFA_CUP,True,Qualification for the UEFA Cup first round
+t1,premier_league,Premier League,England,2004-05,2004,20,7,middlesbrough_f_c,Middlesbrough,Middlesbrough,Middlesbrough F.C.,38,14,13,11,53,46,7,55,1.447,False,False,False,False,False,False,UEFA_CUP,True,Qualification for the UEFA Cup first round
+t1,premier_league,Premier League,England,2004-05,2004,20,8,manchester_city_f_c,Manchester City,Manchester City,Manchester City F.C.,38,13,13,12,47,39,8,52,1.368,False,False,False,False,False,False,NONE,False,
+t1,premier_league,Premier League,England,2004-05,2004,20,9,tottenham_hotspur_f_c,Tottenham Hotspur,Tottenham Hotspur,Tottenham Hotspur F.C.,38,14,10,14,47,41,6,52,1.368,False,False,False,False,False,False,NONE,False,
+t1,premier_league,Premier League,England,2004-05,2004,20,10,aston_villa_f_c,Aston Villa,Aston Villa,Aston Villa F.C.,38,12,11,15,45,52,-7,47,1.237,False,False,False,False,False,False,NONE,False,
+t1,premier_league,Premier League,England,2004-05,2004,20,11,charlton_athletic_f_c,Charlton Athletic,Charlton Athletic,Charlton Athletic F.C.,38,12,10,16,42,58,-16,46,1.211,False,False,False,False,False,False,NONE,False,
+t1,premier_league,Premier League,England,2004-05,2004,20,12,birmingham_city_f_c,Birmingham City,Birmingham City,Birmingham City F.C.,38,11,12,15,40,46,-6,45,1.184,False,False,False,False,False,False,NONE,False,
+t1,premier_league,Premier League,England,2004-05,2004,20,13,fulham_f_c,Fulham,Fulham,Fulham F.C.,38,12,8,18,52,60,-8,44,1.158,False,False,False,False,False,False,NONE,False,
+t1,premier_league,Premier League,England,2004-05,2004,20,14,newcastle_united_f_c,Newcastle United,Newcastle United,Newcastle United F.C.,38,10,14,14,47,57,-10,44,1.158,False,False,False,False,False,False,INTERTOTO,False,Qualification for the Intertoto Cup third round
+t1,premier_league,Premier League,England,2004-05,2004,20,15,blackburn_rovers_f_c,Blackburn Rovers,Blackburn Rovers,Blackburn Rovers F.C.,38,9,15,14,32,43,-11,42,1.105,False,False,False,False,False,False,NONE,False,
+t1,premier_league,Premier League,England,2004-05,2004,20,16,portsmouth_f_c,Portsmouth,Portsmouth,Portsmouth F.C.,38,10,9,19,43,59,-16,39,1.026,False,False,False,False,False,False,NONE,False,
+t1,premier_league,Premier League,England,2004-05,2004,20,17,west_bromwich_albion_f_c,West Bromwich Albion,West Bromwich Albion,West Bromwich Albion F.C.,38,6,16,16,36,61,-25,34,0.895,False,False,False,False,False,False,NONE,False,
+t1,premier_league,Premier League,England,2004-05,2004,20,18,crystal_palace_f_c,Crystal Palace,Crystal Palace,Crystal Palace F.C.,38,7,12,19,41,62,-21,33,0.868,False,True,True,False,False,False,NONE,False,Relegation to the Football League Championship
+t1,premier_league,Premier League,England,2004-05,2004,20,19,norwich_city_f_c,Norwich City,Norwich City,Norwich City F.C.,38,7,12,19,42,77,-35,33,0.868,False,True,True,False,False,False,NONE,False,Relegation to the Football League Championship
+t1,premier_league,Premier League,England,2004-05,2004,20,20,southampton_f_c,Southampton,Southampton,Southampton F.C.,38,6,14,18,45,66,-21,32,0.842,False,True,True,False,False,False,NONE,False,Relegation to the Football League Championship
 t1,premier_league,Premier League,England,2005-06,2005,20,1,chelsea_f_c,Chelsea,Chelsea,Chelsea F.C.,38,29,4,5,72,22,50,91,2.395,False,False,False,False,False,True,UCL,True,Qualification for the Champions League group stage
 t1,premier_league,Premier League,England,2005-06,2005,20,2,manchester_united_f_c,Manchester United,Manchester United,Manchester United F.C.,38,25,8,5,72,34,38,83,2.184,False,False,False,False,False,False,UCL,True,Qualification for the Champions League group stage
 t1,premier_league,Premier League,England,2005-06,2005,20,3,liverpool_f_c,Liverpool,Liverpool,Liverpool F.C.,38,25,7,6,57,25,32,82,2.158,False,False,False,False,False,False,UCL,True,Qualification for the Champions League third qualifying round
@@ -1631,32 +1709,52 @@ t1,premier_league,Premier League,England,2025-26,2025,20,17,tottenham_hotspur_f_
 t1,premier_league,Premier League,England,2025-26,2025,20,18,west_ham_united_f_c,West Ham United,West Ham United,West Ham United F.C.,38,10,9,19,46,65,-19,39,1.026,False,True,True,False,False,False,NONE,False,Relegation to EFL Championship
 t1,premier_league,Premier League,England,2025-26,2025,20,19,burnley_f_c,Burnley,Burnley,Burnley F.C.,38,4,10,24,38,75,-37,22,0.579,False,True,True,False,False,False,NONE,False,Relegation to EFL Championship
 t1,premier_league,Premier League,England,2025-26,2025,20,20,wolverhampton_wanderers_f_c,Wolverhampton Wanderers,Wolverhampton Wanderers,Wolverhampton Wanderers F.C.,38,3,11,24,27,68,-41,20,0.526,False,True,True,False,False,False,NONE,False,Relegation to EFL Championship
+t1,serie_a,Serie A,Italy,2004-05,2004,20,1,juventus_fc,Juventus,Juventus,Juventus FC,38,26,8,4,67,27,40,86,2.263,False,False,False,False,False,False,UCL,True,Champions League group stage
+t1,serie_a,Serie A,Italy,2004-05,2004,20,2,ac_milan,AC Milan,Milan,AC Milan,38,23,10,5,63,28,35,79,2.079,False,False,False,False,False,False,UCL,True,Champions League group stage
+t1,serie_a,Serie A,Italy,2004-05,2004,20,3,inter_milan,Inter Milan,Internazionale,Inter Milan,38,18,18,2,65,37,28,72,1.895,False,False,False,False,False,False,UCL,True,Champions League third qualifying round
+t1,serie_a,Serie A,Italy,2004-05,2004,20,4,udinese_calcio,Udinese,Udinese,Udinese Calcio,38,17,11,10,56,40,16,62,1.632,False,False,False,False,False,False,UCL,True,Champions League third qualifying round
+t1,serie_a,Serie A,Italy,2004-05,2004,20,5,uc_sampdoria,Sampdoria,Sampdoria,UC Sampdoria,38,17,10,11,42,29,13,61,1.605,False,False,False,False,False,False,UEFA_CUP,True,UEFA Cup first round
+t1,serie_a,Serie A,Italy,2004-05,2004,20,6,palermo_fc,Palermo,Palermo,Palermo FC,38,12,17,9,48,44,4,53,1.395,False,False,False,False,False,False,UEFA_CUP,True,UEFA Cup first round
+t1,serie_a,Serie A,Italy,2004-05,2004,20,7,acr_messina,Messina,Messina,ACR Messina,38,12,12,14,44,52,-8,48,1.263,False,False,False,False,False,False,NONE,False,
+t1,serie_a,Serie A,Italy,2004-05,2004,20,8,as_roma,Roma,Roma,AS Roma,38,11,12,15,55,58,-3,45,1.184,False,False,False,False,False,False,UEFA_CUP,True,UEFA Cup first round
+t1,serie_a,Serie A,Italy,2004-05,2004,20,9,us_livorno_1915,Livorno,Livorno,US Livorno 1915,38,11,12,15,49,60,-11,45,1.184,False,False,False,False,False,False,NONE,False,
+t1,serie_a,Serie A,Italy,2004-05,2004,20,10,as_reggina_1914,Reggina,Reggina,AS Reggina 1914,38,10,14,14,36,45,-9,44,1.158,False,False,False,False,False,False,NONE,False,
+t1,serie_a,Serie A,Italy,2004-05,2004,20,11,us_lecce,Lecce,Lecce,US Lecce,38,10,14,14,66,73,-7,44,1.158,False,False,False,False,False,False,NONE,False,
+t1,serie_a,Serie A,Italy,2004-05,2004,20,12,cagliari_calcio,Cagliari,Cagliari,Cagliari Calcio,38,10,14,14,51,60,-9,44,1.158,False,False,False,False,False,False,NONE,False,
+t1,serie_a,Serie A,Italy,2004-05,2004,20,13,ss_lazio,Lazio,Lazio,SS Lazio,38,11,11,16,48,53,-5,44,1.158,False,False,False,False,False,False,INTERTOTO,False,Intertoto Cup third round
+t1,serie_a,Serie A,Italy,2004-05,2004,20,14,siena_fc,Siena,Siena,Siena FC,38,9,16,13,44,55,-11,43,1.132,False,False,False,False,False,False,NONE,False,
+t1,serie_a,Serie A,Italy,2004-05,2004,20,15,ac_chievoverona,Chievo,Chievo,AC ChievoVerona,38,11,10,17,32,49,-17,43,1.132,False,False,False,False,False,False,NONE,False,
+t1,serie_a,Serie A,Italy,2004-05,2004,20,16,acf_fiorentina,Fiorentina,Fiorentina,ACF Fiorentina,38,9,15,14,42,50,-8,42,1.105,False,False,False,False,False,False,NONE,False,
+t1,serie_a,Serie A,Italy,2004-05,2004,20,17,parma_calcio_1913,Parma,Parma,Parma Calcio 1913,38,10,12,16,48,65,-17,42,1.105,False,False,False,False,False,False,NONE,False,Relegation tie-breaker
+t1,serie_a,Serie A,Italy,2004-05,2004,20,18,bologna_fc_1909,Bologna,Bologna,Bologna FC 1909,38,9,15,14,33,36,-3,42,1.105,False,True,True,False,False,False,NONE,False,Serie B after tie-breaker
+t1,serie_a,Serie A,Italy,2004-05,2004,20,19,brescia_calcio,Brescia,Brescia,Brescia Calcio,38,11,8,19,37,54,-17,41,1.079,False,True,True,False,False,False,NONE,False,Relegation to Serie B
+t1,serie_a,Serie A,Italy,2004-05,2004,20,20,atalanta_bc,Atalanta,Atalanta,Atalanta BC,38,8,11,19,34,45,-11,35,0.921,False,True,True,False,False,False,NONE,False,Relegation to Serie B
 t1,serie_a,Serie A,Italy,2005-06,2005,20,1,inter_milan,Inter Milan,Inter Milan,Inter Milan,38,23,7,8,68,30,38,76,2.0,False,False,False,False,False,True,UCL,True,Qualification to Champions League group stage
 t1,serie_a,Serie A,Italy,2005-06,2005,20,2,as_roma,Roma,Roma,AS Roma,38,19,12,7,70,42,28,69,1.816,False,False,False,False,False,False,UCL,True,Qualification to Champions League group stage
-t1,serie_a,Serie A,Italy,2005-06,2005,20,3,ac_milan,AC Milan,Milan,AC Milan,38,28,4,6,85,31,54,58,1.526,False,False,False,False,False,False,UCL,True,Qualification to Champions League third qualifying round
+t1,serie_a,Serie A,Italy,2005-06,2005,20,3,ac_milan,AC Milan,Milan,AC Milan,38,28,4,6,85,31,54,58,1.526,True,False,False,False,False,False,UCL,True,Qualification to Champions League third qualifying round
 t1,serie_a,Serie A,Italy,2005-06,2005,20,4,ac_chievoverona,Chievo,Chievo,AC ChievoVerona,38,13,15,10,54,49,5,54,1.421,False,False,False,False,False,False,UCL,True,Qualification to Champions League third qualifying round
 t1,serie_a,Serie A,Italy,2005-06,2005,20,5,palermo_fc,Palermo,Palermo,Palermo FC,38,13,13,12,50,52,-2,52,1.368,False,False,False,False,False,False,UEFA_CUP,True,Qualification to UEFA Cup first round
 t1,serie_a,Serie A,Italy,2005-06,2005,20,6,us_livorno_1915,Livorno,Livorno,US Livorno 1915,38,12,13,13,37,44,-7,49,1.289,False,False,False,False,False,False,UEFA_CUP,True,Qualification to UEFA Cup first round
 t1,serie_a,Serie A,Italy,2005-06,2005,20,7,parma_calcio_1913,Parma,Parma,Parma Calcio 1913,38,12,9,17,46,60,-14,45,1.184,False,False,False,False,False,False,UEFA_CUP,True,Qualification to UEFA Cup first round
 t1,serie_a,Serie A,Italy,2005-06,2005,20,8,empoli_fc,Empoli,Empoli,Empoli FC,38,13,6,19,47,61,-14,45,1.184,False,False,False,False,False,False,NONE,False,
-t1,serie_a,Serie A,Italy,2005-06,2005,20,9,acf_fiorentina,Fiorentina,Fiorentina,ACF Fiorentina,38,22,8,8,66,41,25,44,1.158,False,False,False,False,False,False,NONE,False,
+t1,serie_a,Serie A,Italy,2005-06,2005,20,9,acf_fiorentina,Fiorentina,Fiorentina,ACF Fiorentina,38,22,8,8,66,41,25,44,1.158,True,False,False,False,False,False,NONE,False,
 t1,serie_a,Serie A,Italy,2005-06,2005,20,10,ascoli_calcio_1898_fc,Ascoli,Ascoli,Ascoli Calcio 1898 FC,38,9,16,13,43,53,-10,43,1.132,False,False,False,False,False,False,NONE,False,
 t1,serie_a,Serie A,Italy,2005-06,2005,20,11,udinese_calcio,Udinese,Udinese,Udinese Calcio,38,11,10,17,40,54,-14,43,1.132,False,False,False,False,False,False,NONE,False,
 t1,serie_a,Serie A,Italy,2005-06,2005,20,12,uc_sampdoria,Sampdoria,Sampdoria,UC Sampdoria,38,10,11,17,47,51,-4,41,1.079,False,False,False,False,False,False,NONE,False,
 t1,serie_a,Serie A,Italy,2005-06,2005,20,13,as_reggina_1914,Reggina,Reggina,AS Reggina 1914,38,11,8,19,39,65,-26,41,1.079,False,False,False,False,False,False,NONE,False,
 t1,serie_a,Serie A,Italy,2005-06,2005,20,14,cagliari_calcio,Cagliari,Cagliari,Cagliari Calcio,38,8,15,15,42,55,-13,39,1.026,False,False,False,False,False,False,NONE,False,
 t1,serie_a,Serie A,Italy,2005-06,2005,20,15,siena_fc,Siena,Siena,Siena FC,38,9,12,17,42,60,-18,39,1.026,False,False,False,False,False,False,NONE,False,
-t1,serie_a,Serie A,Italy,2005-06,2005,20,16,ss_lazio,Lazio,Lazio,SS Lazio,38,16,14,8,57,47,10,32,0.842,False,False,False,False,False,False,NONE,False,
+t1,serie_a,Serie A,Italy,2005-06,2005,20,16,ss_lazio,Lazio,Lazio,SS Lazio,38,16,14,8,57,47,10,32,0.842,True,False,False,False,False,False,NONE,False,
 t1,serie_a,Serie A,Italy,2005-06,2005,20,17,acr_messina,Messina,Messina,ACR Messina,38,6,13,19,33,59,-26,31,0.816,False,False,False,False,False,False,NONE,False,
 t1,serie_a,Serie A,Italy,2005-06,2005,20,18,us_lecce,Lecce,Lecce,US Lecce,38,7,8,23,30,57,-27,29,0.763,False,True,True,False,False,False,NONE,False,Relegation to Serie B
 t1,serie_a,Serie A,Italy,2005-06,2005,20,19,treviso_fbc,Treviso,Treviso,Treviso FBC,38,3,12,23,24,56,-32,21,0.553,False,True,True,False,False,False,NONE,False,Relegation to Serie B
 t1,serie_a,Serie A,Italy,2005-06,2005,20,20,juventus_fc,Juventus,Juventus,Juventus FC,38,27,10,1,71,24,47,91,2.395,False,True,True,False,False,False,UCL,True,"Placed last, relegation to Serie B and disqualified from the Champions League group stage"
 t1,serie_a,Serie A,Italy,2006-07,2006,20,1,inter_milan,Inter Milan,Internazionale,Inter Milan,38,30,7,1,80,34,46,97,2.553,False,False,False,False,False,True,UCL,True,Qualification to Champions League group stage
 t1,serie_a,Serie A,Italy,2006-07,2006,20,2,as_roma,Roma,Roma,AS Roma,38,22,9,7,74,34,40,75,1.974,False,False,False,False,False,False,UCL,True,Qualification to Champions League group stage
-t1,serie_a,Serie A,Italy,2006-07,2006,20,3,ss_lazio,Lazio,Lazio,SS Lazio,38,18,11,9,59,33,26,62,1.632,False,False,False,False,False,False,UCL,True,Qualification to Champions League third qualifying round
-t1,serie_a,Serie A,Italy,2006-07,2006,20,4,ac_milan,AC Milan,Milan,AC Milan,38,19,12,7,57,36,21,61,1.605,False,False,False,False,False,False,UCL,True,Qualification to Champions League group stage
+t1,serie_a,Serie A,Italy,2006-07,2006,20,3,ss_lazio,Lazio,Lazio,SS Lazio,38,18,11,9,59,33,26,62,1.632,True,False,False,False,False,False,UCL,True,Qualification to Champions League third qualifying round
+t1,serie_a,Serie A,Italy,2006-07,2006,20,4,ac_milan,AC Milan,Milan,AC Milan,38,19,12,7,57,36,21,61,1.605,True,False,False,False,False,False,UCL,True,Qualification to Champions League group stage
 t1,serie_a,Serie A,Italy,2006-07,2006,20,5,palermo_fc,Palermo,Palermo,Palermo FC,38,16,10,12,58,51,7,58,1.526,False,False,False,False,False,False,UEFA_CUP,True,Qualification to UEFA Cup first round
-t1,serie_a,Serie A,Italy,2006-07,2006,20,6,acf_fiorentina,Fiorentina,Fiorentina,ACF Fiorentina,38,21,10,7,62,31,31,58,1.526,False,False,False,False,False,False,UEFA_CUP,True,Qualification to UEFA Cup first round
+t1,serie_a,Serie A,Italy,2006-07,2006,20,6,acf_fiorentina,Fiorentina,Fiorentina,ACF Fiorentina,38,21,10,7,62,31,31,58,1.526,True,False,False,False,False,False,UEFA_CUP,True,Qualification to UEFA Cup first round
 t1,serie_a,Serie A,Italy,2006-07,2006,20,7,empoli_fc,Empoli,Empoli,Empoli FC,38,14,12,12,42,43,-1,54,1.421,False,False,False,False,False,False,UEFA_CUP,True,Qualification to UEFA Cup first round
 t1,serie_a,Serie A,Italy,2006-07,2006,20,8,atalanta_bc,Atalanta,Atalanta,Atalanta BC,38,12,14,12,56,54,2,50,1.316,False,False,False,False,False,False,NONE,False,
 t1,serie_a,Serie A,Italy,2006-07,2006,20,9,uc_sampdoria,Sampdoria,Sampdoria,UC Sampdoria,38,13,10,15,44,48,-4,49,1.289,False,False,False,False,False,False,INTERTOTO,False,Qualification to Intertoto Cup third round
@@ -1664,8 +1762,8 @@ t1,serie_a,Serie A,Italy,2006-07,2006,20,10,udinese_calcio,Udinese,Udinese,Udine
 t1,serie_a,Serie A,Italy,2006-07,2006,20,11,us_livorno_1915,Livorno,Livorno,US Livorno 1915,38,10,13,15,41,54,-13,43,1.132,False,False,False,False,False,False,NONE,False,
 t1,serie_a,Serie A,Italy,2006-07,2006,20,12,parma_calcio_1913,Parma,Parma,Parma Calcio 1913,38,10,12,16,41,56,-15,42,1.105,False,False,False,False,False,False,NONE,False,
 t1,serie_a,Serie A,Italy,2006-07,2006,20,13,catania_fc,Catania,Catania,Catania FC,38,10,11,17,46,68,-22,41,1.079,False,False,False,False,False,False,NONE,False,
-t1,serie_a,Serie A,Italy,2006-07,2006,20,14,as_reggina_1914,Reggina,Reggina,AS Reggina 1914,38,12,15,11,52,50,2,40,1.053,False,False,False,False,False,False,NONE,False,
-t1,serie_a,Serie A,Italy,2006-07,2006,20,15,siena_fc,Siena,Siena,Siena FC,38,9,14,15,35,45,-10,40,1.053,False,False,False,False,False,False,NONE,False,
+t1,serie_a,Serie A,Italy,2006-07,2006,20,14,as_reggina_1914,Reggina,Reggina,AS Reggina 1914,38,12,15,11,52,50,2,40,1.053,True,False,False,False,False,False,NONE,False,
+t1,serie_a,Serie A,Italy,2006-07,2006,20,15,siena_fc,Siena,Siena,Siena FC,38,9,14,15,35,45,-10,40,1.053,True,False,False,False,False,False,NONE,False,
 t1,serie_a,Serie A,Italy,2006-07,2006,20,16,torino_fc,Torino,Torino,Torino FC,38,10,10,18,27,47,-20,40,1.053,False,False,False,False,False,False,NONE,False,
 t1,serie_a,Serie A,Italy,2006-07,2006,20,17,cagliari_calcio,Cagliari,Cagliari,Cagliari Calcio,38,9,13,16,35,46,-11,40,1.053,False,False,False,False,False,False,NONE,False,
 t1,serie_a,Serie A,Italy,2006-07,2006,20,18,ac_chievoverona,Chievo,Chievo,AC ChievoVerona,38,9,12,17,38,48,-10,39,1.026,False,True,True,False,False,False,NONE,False,Relegation to Serie B

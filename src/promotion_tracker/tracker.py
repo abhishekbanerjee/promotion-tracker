@@ -5,6 +5,7 @@ from __future__ import annotations
 from dataclasses import asdict, dataclass
 
 from .config import (
+    BASELINE_START_YEAR,
     COHORT_START_YEARS,
     LAST_COHORT_YEAR,
     LEAGUE_BY_ID,
@@ -117,6 +118,7 @@ class PromotedSpell:
     y1_qualified_europe: bool
     y1_europe_competition: str
     y1_points_above_relegation: int | None
+    y1_ppg_above_relegation: float | None
     y1_finish_band: str
     y1_qualification_note: str
     # Full spell trajectory
@@ -138,7 +140,7 @@ class PromotedSpell:
     # Yo-yo context
     prior_promotions_in_window: int
     seasons_since_last_top_flight: int | None
-    is_immediate_bounce_back: bool
+    is_immediate_bounce_back: bool | None
     seasons: list[SpellSeasonEntry]
 
     def to_flat_dict(self) -> dict:
@@ -240,18 +242,18 @@ def _classify_promotion_method(t2_row: NormalizedStanding | None) -> str:
     return "administrative"
 
 
-def _compute_relegation_line_points(season_rows: list[NormalizedStanding]) -> int | None:
-    """Highest points total among on-pitch relegated clubs (bottom 5 positions)."""
+def _compute_relegation_line(season_rows: list[NormalizedStanding]) -> tuple[int | None, float | None]:
+    """Highest points and PPG among on-pitch relegated clubs (bottom 5 positions)."""
     league_size = len(season_rows)
     on_pitch_relegated = [
-        r.points
+        r
         for r in season_rows
         if r.relegated and r.position >= league_size - 4
     ]
-    if on_pitch_relegated:
-        return max(on_pitch_relegated)
-    any_relegated = [r.points for r in season_rows if r.relegated]
-    return max(any_relegated) if any_relegated else None
+    pool = on_pitch_relegated or [r for r in season_rows if r.relegated]
+    if not pool:
+        return None, None
+    return max(r.points for r in pool), max(r.ppg for r in pool)
 
 
 def _y1_finish_band(row: NormalizedStanding) -> str:
@@ -346,7 +348,9 @@ def build_promoted_spells(
             prev_map = t1_by_ls[(lg.league_id, y - 1)]
             curr_map = t1_by_ls[(lg.league_id, y)]
             t2_prev_map = t2_by_ls[(lg.league_id, y - 1)]
-            releg_line_pts = _compute_relegation_line_points(t1_rows_by_ls[(lg.league_id, y)])
+            releg_line_pts, releg_line_ppg = _compute_relegation_line(
+                t1_rows_by_ls[(lg.league_id, y)]
+            )
 
             promoted_ids = sorted(
                 set(curr_map.keys()) - set(prev_map.keys()),
@@ -414,9 +418,11 @@ def build_promoted_spells(
                 first_europe_season = europe_entries[0].season if europe_entries else None
                 best_europe_comp = (
                     max(
-                        spell_entries,
+                        europe_entries,
                         key=lambda e: EUROPE_RANK.get(e.europe_competition, 0),
                     ).europe_competition
+                    if europe_entries
+                    else "NONE"
                 )
                 ever_europe_3y = any(e.qualified_europe for e in spell_entries[:3])
                 ever_europe_5y = any(e.qualified_europe for e in spell_entries[:5])
@@ -452,12 +458,17 @@ def build_promoted_spells(
                     seasons=spell_entries,
                 )
 
-                # Prior top-flight presence (in our 2005-06..2025-26 window)
+                # Prior top-flight presence (in our 2005-06..2025-26 window).
+                # Detecting an immediate bounce-back requires observing season (y - 2);
+                # for 2006-07, season 2004-05 is outside our baseline window -> left-censored (None).
                 earlier_t1_years = [
                     yr for yr in t1_years_by_club.get((lg.league_id, cid), []) if yr < y
                 ]
                 seasons_away = (y - max(earlier_t1_years) - 1) if earlier_t1_years else None
-                is_bounce_back = seasons_away == 1
+                if y - 2 < BASELINE_START_YEAR:
+                    is_bounce_back: bool | None = None
+                else:
+                    is_bounce_back = seasons_away == 1
 
                 prior_promos = prior_promo_count.get((lg.league_id, cid), 0)
                 prior_promo_count[(lg.league_id, cid)] = prior_promos + 1
@@ -469,6 +480,9 @@ def build_promoted_spells(
                 )
                 pts_above_releg = (
                     y1_row.points - releg_line_pts if releg_line_pts is not None else None
+                )
+                ppg_above_releg = (
+                    round(y1_row.ppg - releg_line_ppg, 3) if releg_line_ppg is not None else None
                 )
 
                 spells.append(
@@ -504,6 +518,7 @@ def build_promoted_spells(
                         y1_qualified_europe=y1_row.qualified_europe,
                         y1_europe_competition=y1_row.europe_competition,
                         y1_points_above_relegation=pts_above_releg,
+                        y1_ppg_above_relegation=ppg_above_releg,
                         y1_finish_band=_y1_finish_band(y1_row),
                         y1_qualification_note=y1_row.qualification_note,
                         spell_length_seasons=spell_len,
@@ -542,7 +557,7 @@ def build_club_yoyo_summary(spells: list[PromotedSpell]) -> list[dict]:
         club_spells.sort(key=lambda s: s.promotion_year)
         n_promos = len(club_spells)
         n_imm_releg = sum(1 for s in club_spells if s.y1_relegated)
-        n_bounce_backs = sum(1 for s in club_spells if s.is_immediate_bounce_back)
+        n_bounce_backs = sum(1 for s in club_spells if s.is_immediate_bounce_back is True)
         n_relegations = sum(1 for s in club_spells if s.spell_status == "relegated")
         total_t1_seasons = sum(s.spell_length_seasons for s in club_spells)
         best_pos = min(s.best_position_in_spell for s in club_spells)

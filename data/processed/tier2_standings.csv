@@ -44,7 +44,7 @@ t2,bundesliga,Bundesliga,Germany,2007-08,2007,18,6,spvgg_greuther_furth,Greuther
 t2,bundesliga,Bundesliga,Germany,2007-08,2007,18,7,alemannia_aachen,Alemannia Aachen,Alemannia Aachen,Alemannia Aachen,34,14,9,11,49,44,5,51,1.5,False,False,False,False,False,False,NONE,False,
 t2,bundesliga,Bundesliga,Germany,2007-08,2007,18,8,sv_wehen_wiesbaden,Wehen Wiesbaden,Wehen Wiesbaden,SV Wehen Wiesbaden,34,11,11,12,47,53,-6,44,1.294,False,False,False,False,False,False,NONE,False,
 t2,bundesliga,Bundesliga,Germany,2007-08,2007,18,9,fc_st_pauli,FC St. Pauli,FC St. Pauli,FC St. Pauli,34,11,9,14,47,53,-6,42,1.235,False,False,False,False,False,False,NONE,False,
-t2,bundesliga,Bundesliga,Germany,2007-08,2007,18,10,tus_koblenz,TuS Koblenz,TuS Koblenz,TuS Koblenz,34,12,11,11,46,47,-1,41,1.206,False,False,False,False,False,False,NONE,False,
+t2,bundesliga,Bundesliga,Germany,2007-08,2007,18,10,tus_koblenz,TuS Koblenz,TuS Koblenz,TuS Koblenz,34,12,11,11,46,47,-1,41,1.206,True,False,False,False,False,False,NONE,False,
 t2,bundesliga,Bundesliga,Germany,2007-08,2007,18,11,tsv_1860_munich,1860 Munich,1860 Munich,TSV 1860 Munich,34,9,14,11,42,45,-3,41,1.206,False,False,False,False,False,False,NONE,False,
 t2,bundesliga,Bundesliga,Germany,2007-08,2007,18,12,vfl_osnabruck,VfL Osnabrück,VfL Osnabrück,VfL Osnabrück,34,10,10,14,43,54,-11,40,1.176,False,False,False,False,False,False,NONE,False,
 t2,bundesliga,Bundesliga,Germany,2007-08,2007,18,13,1_fc_kaiserslautern,1. FC Kaiserslautern,1. FC Kaiserslautern,1. FC Kaiserslautern,34,9,12,13,37,37,0,39,1.147,False,False,False,False,False,False,NONE,False,
@@ -666,7 +666,7 @@ t2,la_liga,La Liga,Spain,2018-19,2018,22,18,cd_lugo,Lugo,Lugo,CD Lugo,42,10,17,1
 t2,la_liga,La Liga,Spain,2018-19,2018,22,19,cf_rayo_majadahonda,Rayo Majadahonda,Rayo Majadahonda,CF Rayo Majadahonda,42,12,9,21,46,61,-15,45,1.071,False,True,True,False,False,False,NONE,False,Relegation to Segunda División B
 t2,la_liga,La Liga,Spain,2018-19,2018,22,20,gimnastic_de_tarragona,Gimnàstic,Gimnàstic,Gimnàstic de Tarragona,42,9,9,24,30,63,-33,36,0.857,False,True,True,False,False,False,NONE,False,Relegation to Segunda División B
 t2,la_liga,La Liga,Spain,2018-19,2018,22,21,cordoba_cf,Córdoba,Córdoba,Córdoba CF,42,7,13,22,48,79,-31,34,0.81,False,True,True,False,False,False,NONE,False,Relegation to Segunda División B
-t2,la_liga,La Liga,Spain,2018-19,2018,22,22,cf_reus_deportiu,Reus,Reus,CF Reus Deportiu,42,5,6,31,16,48,-32,0,0.0,False,True,True,False,False,False,NONE,False,Expelled from the league by the Federation for financial issues
+t2,la_liga,La Liga,Spain,2018-19,2018,22,22,cf_reus_deportiu,Reus,Reus,CF Reus Deportiu,42,5,6,31,16,48,-32,0,0.0,True,True,True,False,False,False,NONE,False,Expelled from the league by the Federation for financial issues
 t2,la_liga,La Liga,Spain,2019-20,2019,22,1,sd_huesca,Huesca,Huesca,SD Huesca,42,21,7,14,55,42,13,70,1.667,False,False,False,True,False,True,NONE,False,Promotion to La Liga
 t2,la_liga,La Liga,Spain,2019-20,2019,22,2,cadiz_cf,Cádiz,Cádiz,Cádiz CF,42,19,12,11,50,39,11,69,1.643,False,False,False,True,False,False,NONE,False,Promotion to La Liga
 t2,la_liga,La Liga,Spain,2019-20,2019,22,3,real_zaragoza,Zaragoza,Zaragoza,Real Zaragoza,42,18,11,13,59,53,6,65,1.548,False,False,False,False,False,False,NONE,False,Qualification to promotion play-offs
@@ -1012,7 +1012,7 @@ t2,ligue_1,Ligue 1,France,2015-16,2015,20,10,stade_brestois_29,Brest,Brest,Stade
 t2,ligue_1,Ligue 1,France,2015-16,2015,20,11,football_bourg_en_bresse_peronnas_01,Bourg-Péronnas,Bourg-en-Bresse,Football Bourg-en-Bresse Péronnas 01,38,13,8,17,47,59,-12,47,1.237,False,False,False,False,False,False,NONE,False,
 t2,ligue_1,Ligue 1,France,2015-16,2015,20,12,valenciennes_fc,Valenciennes,Valenciennes,Valenciennes FC,38,10,14,14,39,43,-4,44,1.158,False,False,False,False,False,False,NONE,False,
 t2,ligue_1,Ligue 1,France,2015-16,2015,20,13,stade_lavallois,Laval,Laval,Stade Lavallois,38,9,17,12,35,42,-7,44,1.158,False,False,False,False,False,False,NONE,False,
-t2,ligue_1,Ligue 1,France,2015-16,2015,20,14,nimes_olympique,Nîmes,Nîmes,Nîmes Olympique,38,13,12,13,50,52,-2,43,1.132,False,False,False,False,False,False,NONE,False,
+t2,ligue_1,Ligue 1,France,2015-16,2015,20,14,nimes_olympique,Nîmes,Nîmes,Nîmes Olympique,38,13,12,13,50,52,-2,43,1.132,True,False,False,False,False,False,NONE,False,
 t2,ligue_1,Ligue 1,France,2015-16,2015,20,15,fc_sochaux_montbeliard,Sochaux,Sochaux,FC Sochaux-Montbéliard,38,9,15,14,34,36,-2,42,1.105,False,False,False,False,False,False,NONE,False,
 t2,ligue_1,Ligue 1,France,2015-16,2015,20,16,chamois_niortais_fc,Niort,Niort,Chamois Niortais FC,38,8,18,12,38,45,-7,42,1.105,False,False,False,False,False,False,NONE,False,
 t2,ligue_1,Ligue 1,France,2015-16,2015,20,17,ac_ajaccio,Ajaccio,Ajaccio,AC Ajaccio,38,9,15,14,34,42,-8,42,1.105,False,False,False,False,False,False,NONE,False,
@@ -1036,7 +1036,7 @@ t2,ligue_1,Ligue 1,France,2016-17,2016,20,14,valenciennes_fc,Valenciennes,Valenc
 t2,ligue_1,Ligue 1,France,2016-17,2016,20,15,football_bourg_en_bresse_peronnas_01,Bourg-Péronnas,Bourg-Péronnas,Football Bourg-en-Bresse Péronnas 01,38,11,11,16,49,58,-9,44,1.158,False,False,False,False,False,False,NONE,False,
 t2,ligue_1,Ligue 1,France,2016-17,2016,20,16,tours_fc,Tours,Tours,Tours FC,38,10,13,15,55,60,-5,43,1.132,False,False,False,False,False,False,NONE,False,
 t2,ligue_1,Ligue 1,France,2016-17,2016,20,17,aj_auxerre,Auxerre,Auxerre,AJ Auxerre,38,11,10,17,28,40,-12,43,1.132,False,False,False,False,False,False,NONE,False,
-t2,ligue_1,Ligue 1,France,2016-17,2016,20,18,us_orleans,Orléans,Orléans,US Orléans,38,11,9,18,41,54,-13,38,1.0,False,False,False,False,True,False,NONE,False,Qualification to relegation play-offs
+t2,ligue_1,Ligue 1,France,2016-17,2016,20,18,us_orleans,Orléans,Orléans,US Orléans,38,11,9,18,41,54,-13,38,1.0,True,False,False,False,True,False,NONE,False,Qualification to relegation play-offs
 t2,ligue_1,Ligue 1,France,2016-17,2016,20,19,red_star_fc,Red Star,Red Star,Red Star FC,38,8,12,18,36,56,-20,36,0.947,False,True,True,False,False,False,NONE,False,Relegation to Championnat National
 t2,ligue_1,Ligue 1,France,2016-17,2016,20,20,stade_lavallois,Laval,Laval,Stade Lavallois,38,5,15,18,33,52,-19,30,0.789,False,True,True,False,False,False,NONE,False,Relegation to Championnat National
 t2,ligue_1,Ligue 1,France,2017-18,2017,20,1,stade_de_reims,Reims,Reims,Stade de Reims,38,28,4,6,74,24,50,88,2.316,False,False,False,True,False,True,NONE,False,Promotion to Ligue 1
@@ -1699,7 +1699,7 @@ t2,serie_a,Serie A,Italy,2005-06,2005,22,19,us_avellino_1912,Avellino,Avellino,U
 t2,serie_a,Serie A,Italy,2005-06,2005,22,20,nuova_ternana_1925,Ternana,Ternana,Nuova Ternana 1925,42,7,18,17,36,58,-22,39,0.929,False,True,True,False,False,False,NONE,False,Relegation to Serie C1
 t2,serie_a,Serie A,Italy,2005-06,2005,22,21,us_cremonese,Cremonese,Cremonese,US Cremonese,42,6,12,24,36,60,-24,30,0.714,False,True,True,False,False,False,NONE,False,Relegation to Serie C1
 t2,serie_a,Serie A,Italy,2005-06,2005,22,22,us_catanzaro_1929,Catanzaro,Catanzaro,US Catanzaro 1929,42,7,7,28,26,63,-37,28,0.667,False,True,True,False,False,False,NONE,False,Phoenix in Serie C2
-t2,serie_a,Serie A,Italy,2006-07,2006,22,1,juventus_fc,Juventus,Juventus,Juventus FC,42,28,10,4,83,30,53,85,2.024,False,False,False,True,False,True,NONE,False,Promotion to Serie A
+t2,serie_a,Serie A,Italy,2006-07,2006,22,1,juventus_fc,Juventus,Juventus,Juventus FC,42,28,10,4,83,30,53,85,2.024,True,False,False,True,False,True,NONE,False,Promotion to Serie A
 t2,serie_a,Serie A,Italy,2006-07,2006,22,2,ssc_napoli,Napoli,Napoli,SSC Napoli,42,21,16,5,52,29,23,79,1.881,False,False,False,True,False,False,NONE,False,Promotion to Serie A
 t2,serie_a,Serie A,Italy,2006-07,2006,22,3,genoa_cfc,Genoa,Genoa,Genoa CFC,42,23,9,10,68,44,24,78,1.857,False,False,False,True,False,False,NONE,False,Promotion to Serie A
 t2,serie_a,Serie A,Italy,2006-07,2006,22,4,piacenza_calcio_1919,Piacenza,Piacenza,Piacenza Calcio 1919,42,20,8,14,57,50,7,68,1.619,False,False,False,False,False,False,NONE,False,
@@ -1718,9 +1718,9 @@ t2,serie_a,Serie A,Italy,2006-07,2006,22,16,modena_fc_2018,Modena,Modena,Modena 
 t2,serie_a,Serie A,Italy,2006-07,2006,22,17,us_triestina_calcio_1918,Triestina,Triestina,US Triestina Calcio 1918,42,11,16,15,37,48,-11,48,1.143,True,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2006-07,2006,22,18,hellas_verona_fc,Hellas Verona,Hellas Verona,Hellas Verona FC,42,12,12,18,34,46,-12,48,1.143,True,True,True,False,False,False,NONE,False,Qualification to relegation play-offs
 t2,serie_a,Serie A,Italy,2006-07,2006,22,19,spezia_calcio,Spezia,Spezia,Spezia Calcio,42,11,13,18,50,61,-11,46,1.095,False,False,False,False,True,False,NONE,False,Qualification to relegation play-offs
-t2,serie_a,Serie A,Italy,2006-07,2006,22,20,ss_arezzo,Arezzo,Arezzo,SS Arezzo,42,12,15,15,42,46,-4,45,1.071,False,True,True,False,False,False,NONE,False,Relegation to Serie C1
+t2,serie_a,Serie A,Italy,2006-07,2006,22,20,ss_arezzo,Arezzo,Arezzo,SS Arezzo,42,12,15,15,42,46,-4,45,1.071,True,True,True,False,False,False,NONE,False,Relegation to Serie C1
 t2,serie_a,Serie A,Italy,2006-07,2006,22,21,fc_crotone,Crotone,Crotone,FC Crotone,42,7,11,24,36,67,-31,32,0.762,False,True,True,False,False,False,NONE,False,Relegation to Serie C1
-t2,serie_a,Serie A,Italy,2006-07,2006,22,22,delfino_pescara_1936,Pescara,Pescara,Delfino Pescara 1936,42,5,10,27,36,77,-41,24,0.571,False,True,True,False,False,False,NONE,False,Relegation to Serie C1
+t2,serie_a,Serie A,Italy,2006-07,2006,22,22,delfino_pescara_1936,Pescara,Pescara,Delfino Pescara 1936,42,5,10,27,36,77,-41,24,0.571,True,True,True,False,False,False,NONE,False,Relegation to Serie C1
 t2,serie_a,Serie A,Italy,2007-08,2007,22,1,ac_chievoverona,Chievo,Chievo,AC ChievoVerona,42,24,13,5,77,43,34,85,2.024,False,False,False,True,False,True,NONE,False,Promotion to Serie A
 t2,serie_a,Serie A,Italy,2007-08,2007,22,2,bologna_fc_1909,Bologna,Bologna,Bologna FC 1909,42,24,12,6,58,29,29,84,2.0,False,False,False,True,False,False,NONE,False,Promotion to Serie A
 t2,serie_a,Serie A,Italy,2007-08,2007,22,3,us_lecce,Lecce,Lecce,US Lecce,42,23,14,5,70,29,41,83,1.976,False,False,False,True,True,False,NONE,False,Qualification to promotion play-offs
@@ -1741,7 +1741,7 @@ t2,serie_a,Serie A,Italy,2007-08,2007,22,17,lr_vicenza,Vicenza,Vicenza,LR Vicenz
 t2,serie_a,Serie A,Italy,2007-08,2007,22,18,treviso_fbc,Treviso,Treviso,Treviso FBC,42,11,12,19,41,52,-11,45,1.071,False,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2007-08,2007,22,19,us_avellino_1912,Avellino,Avellino,US Avellino 1912,42,8,12,22,42,64,-22,36,0.857,False,False,False,False,False,False,NONE,False,Spared from relegation
 t2,serie_a,Serie A,Italy,2007-08,2007,22,20,ravenna_fc,Ravenna,Ravenna,Ravenna FC,42,8,11,23,48,75,-27,35,0.833,False,True,True,False,False,False,NONE,False,Relegation to Lega Pro 1ªDiv
-t2,serie_a,Serie A,Italy,2007-08,2007,22,21,spezia_calcio,Spezia,Spezia,Spezia Calcio,42,6,16,20,45,66,-21,33,0.786,False,True,True,False,False,False,NONE,False,Relegation to Serie D
+t2,serie_a,Serie A,Italy,2007-08,2007,22,21,spezia_calcio,Spezia,Spezia,Spezia Calcio,42,6,16,20,45,66,-21,33,0.786,True,True,True,False,False,False,NONE,False,Relegation to Serie D
 t2,serie_a,Serie A,Italy,2007-08,2007,22,22,ac_cesena,Cesena,Cesena,AC Cesena,42,5,17,20,37,66,-29,32,0.762,False,True,True,False,False,False,NONE,False,Relegation to Lega Pro 1ªDiv
 t2,serie_a,Serie A,Italy,2008-09,2008,22,1,ssc_bari,Bari,Bari,SSC Bari,42,22,14,6,65,35,30,80,1.905,False,False,False,True,False,True,NONE,False,Promotion to Serie A
 t2,serie_a,Serie A,Italy,2008-09,2008,22,2,parma_calcio_1913,Parma,Parma,Parma Calcio 1913,42,19,19,4,65,34,31,76,1.81,False,False,False,True,False,False,NONE,False,Promotion to Serie A
@@ -1763,8 +1763,8 @@ t2,serie_a,Serie A,Italy,2008-09,2008,22,17,as_cittadella,Cittadella,Cittadella,
 t2,serie_a,Serie A,Italy,2008-09,2008,22,18,rimini_calcio_s_s_d,Rimini,Rimini,Rimini Calcio S.S.D.,42,13,11,18,43,56,-13,50,1.19,True,True,True,False,False,False,NONE,False,Qualification to relegation play-offs
 t2,serie_a,Serie A,Italy,2008-09,2008,22,19,ac_ancona,Ancona,Ancona,AC Ancona,42,14,7,21,54,66,-12,49,1.167,False,False,False,False,False,False,NONE,False,Qualification to relegation play-offs
 t2,serie_a,Serie A,Italy,2008-09,2008,22,20,pisa_sc,Pisa,Pisa,Pisa SC,42,12,12,18,45,55,-10,48,1.143,False,True,True,False,False,False,NONE,False,Relegation to Serie D
-t2,serie_a,Serie A,Italy,2008-09,2008,22,21,us_avellino_1912,Avellino,Avellino,US Avellino 1912,42,9,15,18,41,61,-20,40,0.952,False,True,True,False,False,False,NONE,False,Relegation to Serie D
-t2,serie_a,Serie A,Italy,2008-09,2008,22,22,treviso_fbc,Treviso,Treviso,Treviso FBC,42,7,15,20,37,62,-25,35,0.833,False,True,True,False,False,False,NONE,False,Relegation to Eccellenza
+t2,serie_a,Serie A,Italy,2008-09,2008,22,21,us_avellino_1912,Avellino,Avellino,US Avellino 1912,42,9,15,18,41,61,-20,40,0.952,True,True,True,False,False,False,NONE,False,Relegation to Serie D
+t2,serie_a,Serie A,Italy,2008-09,2008,22,22,treviso_fbc,Treviso,Treviso,Treviso FBC,42,7,15,20,37,62,-25,35,0.833,True,True,True,False,False,False,NONE,False,Relegation to Eccellenza
 t2,serie_a,Serie A,Italy,2009-10,2009,22,1,us_lecce,Lecce,Lecce,US Lecce,42,20,15,7,66,47,19,75,1.786,False,False,False,True,False,True,NONE,False,Promotion to Serie A
 t2,serie_a,Serie A,Italy,2009-10,2009,22,2,ac_cesena,Cesena,Cesena,AC Cesena,42,20,14,8,55,29,26,74,1.762,False,False,False,True,False,False,NONE,False,Promotion to Serie A
 t2,serie_a,Serie A,Italy,2009-10,2009,22,3,brescia_calcio,Brescia,Brescia,Brescia Calcio,42,21,9,12,60,44,16,72,1.714,False,False,False,True,True,False,NONE,False,Qualification to play-offs
@@ -1772,7 +1772,7 @@ t2,serie_a,Serie A,Italy,2009-10,2009,22,4,us_sassuolo_calcio,Sassuolo,Sassuolo,
 t2,serie_a,Serie A,Italy,2009-10,2009,22,5,torino_fc,Torino,Torino,Torino FC,42,19,11,12,53,36,17,68,1.619,False,False,False,False,False,False,NONE,False,Qualification to play-offs
 t2,serie_a,Serie A,Italy,2009-10,2009,22,6,as_cittadella,Cittadella,Cittadella,AS Cittadella,42,18,12,12,62,43,19,66,1.571,False,False,False,False,False,False,NONE,False,Qualification to play-offs
 t2,serie_a,Serie A,Italy,2009-10,2009,22,7,us_grosseto_1912,Grosseto,Grosseto,US Grosseto 1912,42,14,19,9,66,63,3,61,1.452,False,False,False,False,False,False,NONE,False,
-t2,serie_a,Serie A,Italy,2009-10,2009,22,8,fc_crotone,Crotone,Crotone,FC Crotone,42,17,11,14,53,50,3,60,1.429,False,False,False,False,False,False,NONE,False,
+t2,serie_a,Serie A,Italy,2009-10,2009,22,8,fc_crotone,Crotone,Crotone,FC Crotone,42,17,11,14,53,50,3,60,1.429,True,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2009-10,2009,22,9,ascoli_calcio_1898_fc,Ascoli,Ascoli,Ascoli Calcio 1898 FC,42,15,12,15,57,57,0,57,1.357,False,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2009-10,2009,22,10,empoli_fc,Empoli,Empoli,Empoli FC,42,15,11,16,66,56,10,56,1.333,False,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2009-10,2009,22,11,uc_albinoleffe,AlbinoLeffe,AlbinoLeffe,UC AlbinoLeffe,42,14,13,15,59,56,3,55,1.31,False,False,False,False,False,False,NONE,False,
@@ -1781,12 +1781,12 @@ t2,serie_a,Serie A,Italy,2009-10,2009,22,13,as_reggina_1914,Reggina,Reggina,AS R
 t2,serie_a,Serie A,Italy,2009-10,2009,22,14,lr_vicenza,Vicenza,Vicenza,LR Vicenza,42,12,17,13,40,41,-1,53,1.262,True,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2009-10,2009,22,15,piacenza_calcio_1919,Piacenza,Piacenza,Piacenza Calcio 1919,42,13,14,15,40,45,-5,53,1.262,True,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2009-10,2009,22,16,frosinone_calcio,Frosinone,Frosinone,Frosinone Calcio,42,15,8,19,50,67,-17,53,1.262,True,False,False,False,False,False,NONE,False,
-t2,serie_a,Serie A,Italy,2009-10,2009,22,17,ac_ancona,Ancona,Ancona,AC Ancona,42,15,9,18,55,56,-1,52,1.238,False,True,True,False,False,False,NONE,False,Claiming club in Eccellenza
+t2,serie_a,Serie A,Italy,2009-10,2009,22,17,ac_ancona,Ancona,Ancona,AC Ancona,42,15,9,18,55,56,-1,52,1.238,True,True,True,False,False,False,NONE,False,Claiming club in Eccellenza
 t2,serie_a,Serie A,Italy,2009-10,2009,22,18,us_triestina_calcio_1918,Triestina,Triestina,US Triestina Calcio 1918,42,13,12,17,41,51,-10,51,1.214,True,False,False,False,False,False,NONE,False,Relegation play-off (annulled)
 t2,serie_a,Serie A,Italy,2009-10,2009,22,19,calcio_padova,Padova,Padova,Calcio Padova,42,12,15,15,44,48,-4,51,1.214,True,False,False,False,False,False,NONE,False,Relegation play-off (annulled)
 t2,serie_a,Serie A,Italy,2009-10,2009,22,20,mantova_1911,Mantova,Mantova,Mantova 1911,42,10,18,14,46,58,-12,48,1.143,False,True,True,False,False,False,NONE,False,Phoenix in Serie D
 t2,serie_a,Serie A,Italy,2009-10,2009,22,21,asd_citta_di_gallipoli,Gallipoli,Gallipoli,ASD Città di Gallipoli,42,10,10,22,43,74,-31,40,0.952,False,True,True,False,False,False,NONE,False,Phoenix in Promozione
-t2,serie_a,Serie A,Italy,2009-10,2009,22,22,us_salernitana_1919,Salernitana,Salernitana,US Salernitana 1919,42,5,8,29,40,80,-40,17,0.405,False,True,True,False,False,False,NONE,False,Relegation to Prima Divisione
+t2,serie_a,Serie A,Italy,2009-10,2009,22,22,us_salernitana_1919,Salernitana,Salernitana,US Salernitana 1919,42,5,8,29,40,80,-40,17,0.405,True,True,True,False,False,False,NONE,False,Relegation to Prima Divisione
 t2,serie_a,Serie A,Italy,2010-11,2010,22,1,atalanta_bc,Atalanta,Atalanta,Atalanta BC,42,22,13,7,61,35,26,79,1.881,False,False,False,True,False,True,NONE,False,Promotion to Serie A
 t2,serie_a,Serie A,Italy,2010-11,2010,22,2,siena_fc,Siena,Siena,Siena FC,42,21,14,7,67,35,32,77,1.833,False,False,False,True,False,False,NONE,False,Promotion to Serie A
 t2,serie_a,Serie A,Italy,2010-11,2010,22,3,novara_fc,Novara,Novara,Novara FC,42,18,16,8,63,38,25,70,1.667,False,False,False,True,True,False,NONE,False,Qualification to promotion play-offs
@@ -1803,7 +1803,7 @@ t2,serie_a,Serie A,Italy,2010-11,2010,22,13,delfino_pescara_1936,Pescara,Pescara
 t2,serie_a,Serie A,Italy,2010-11,2010,22,14,as_cittadella,Cittadella,Cittadella,AS Cittadella,42,12,15,15,50,54,-4,51,1.214,True,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2010-11,2010,22,15,us_grosseto_1912,Grosseto,Grosseto,US Grosseto 1912,42,12,15,15,43,50,-7,51,1.214,True,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2010-11,2010,22,16,us_sassuolo_calcio,Sassuolo,Sassuolo,US Sassuolo Calcio,42,13,12,17,42,46,-4,51,1.214,True,False,False,False,False,False,NONE,False,
-t2,serie_a,Serie A,Italy,2010-11,2010,22,17,ascoli_calcio_1898_fc,Ascoli,Ascoli,Ascoli Calcio 1898 FC,42,14,14,14,44,48,-4,50,1.19,False,False,False,False,False,False,NONE,False,
+t2,serie_a,Serie A,Italy,2010-11,2010,22,17,ascoli_calcio_1898_fc,Ascoli,Ascoli,Ascoli Calcio 1898 FC,42,14,14,14,44,48,-4,50,1.19,True,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2010-11,2010,22,18,uc_albinoleffe,AlbinoLeffe,AlbinoLeffe,UC AlbinoLeffe,42,13,10,19,55,66,-11,49,1.167,False,False,False,False,False,False,NONE,False,Qualification to relegation play-offs
 t2,serie_a,Serie A,Italy,2010-11,2010,22,19,piacenza_calcio_1919,Piacenza,Piacenza,Piacenza Calcio 1919,42,11,13,18,50,63,-13,46,1.095,False,True,True,False,False,False,NONE,False,Qualification to relegation play-offs
 t2,serie_a,Serie A,Italy,2010-11,2010,22,20,us_triestina_calcio_1918,Triestina,Triestina,US Triestina Calcio 1918,42,8,16,18,34,57,-23,40,0.952,True,True,True,False,False,False,NONE,False,Relegation to Lega Pro Prima Divisione
@@ -1821,7 +1821,7 @@ t2,serie_a,Serie A,Italy,2011-12,2011,22,9,ss_juve_stabia,Juve Stabia,Juve Stabi
 t2,serie_a,Serie A,Italy,2011-12,2011,22,10,as_reggina_1914,Reggina,Reggina,AS Reggina 1914,42,14,13,15,63,59,4,55,1.31,False,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2011-12,2011,22,11,fc_crotone,Crotone,Crotone,FC Crotone,42,13,15,14,60,58,2,52,1.238,True,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2011-12,2011,22,12,modena_fc_2018,Modena,Modena,Modena FC 2018,42,12,16,14,50,58,-8,52,1.238,True,False,False,False,False,False,NONE,False,
-t2,serie_a,Serie A,Italy,2011-12,2011,22,13,ssc_bari,Bari,Bari,SSC Bari,42,14,14,14,47,48,-1,50,1.19,False,False,False,False,False,False,NONE,False,
+t2,serie_a,Serie A,Italy,2011-12,2011,22,13,ssc_bari,Bari,Bari,SSC Bari,42,14,14,14,47,48,-1,50,1.19,True,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2011-12,2011,22,14,us_grosseto_1912,Grosseto,Grosseto,US Grosseto 1912,42,11,16,15,47,60,-13,49,1.167,True,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2011-12,2011,22,15,ascoli_calcio_1898_fc,Ascoli,Ascoli,Ascoli Calcio 1898 FC,42,15,11,16,47,50,-3,49,1.167,True,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2011-12,2011,22,16,as_cittadella,Cittadella,Cittadella,AS Cittadella,42,13,9,20,51,64,-13,48,1.143,True,False,False,False,False,False,NONE,False,
@@ -1835,10 +1835,10 @@ t2,serie_a,Serie A,Italy,2012-13,2012,22,1,us_sassuolo_calcio,Sassuolo,Sassuolo,
 t2,serie_a,Serie A,Italy,2012-13,2012,22,2,hellas_verona_fc,Hellas Verona,Hellas Verona,Hellas Verona FC,42,23,13,6,67,32,35,82,1.952,False,False,False,True,False,False,NONE,False,Promotion to Serie A
 t2,serie_a,Serie A,Italy,2012-13,2012,22,3,us_livorno_1915,Livorno,Livorno,US Livorno 1915,42,23,11,8,77,47,30,80,1.905,False,False,False,True,True,False,NONE,False,Qualification to promotion play-offs
 t2,serie_a,Serie A,Italy,2012-13,2012,22,4,empoli_fc,Empoli,Empoli,Empoli FC,42,20,13,9,69,51,18,73,1.738,False,False,False,False,False,False,NONE,False,Qualification to promotion play-offs
-t2,serie_a,Serie A,Italy,2012-13,2012,22,5,novara_fc,Novara,Novara,Novara FC,42,19,10,13,73,46,27,64,1.524,False,False,False,False,False,False,NONE,False,Qualification to promotion play-offs
+t2,serie_a,Serie A,Italy,2012-13,2012,22,5,novara_fc,Novara,Novara,Novara FC,42,19,10,13,73,46,27,64,1.524,True,False,False,False,False,False,NONE,False,Qualification to promotion play-offs
 t2,serie_a,Serie A,Italy,2012-13,2012,22,6,brescia_calcio,Brescia,Brescia,Brescia Calcio,42,15,17,10,58,50,8,62,1.476,False,False,False,False,False,False,NONE,False,Qualification to promotion play-offs
-t2,serie_a,Serie A,Italy,2012-13,2012,22,7,varese_fc,Varese,Varese,Varese FC,42,16,13,13,55,53,2,60,1.429,False,False,False,False,False,False,NONE,False,
-t2,serie_a,Serie A,Italy,2012-13,2012,22,8,modena_fc_2018,Modena,Modena,Modena FC 2018,42,15,12,15,52,51,1,55,1.31,False,False,False,False,False,False,NONE,False,
+t2,serie_a,Serie A,Italy,2012-13,2012,22,7,varese_fc,Varese,Varese,Varese FC,42,16,13,13,55,53,2,60,1.429,True,False,False,False,False,False,NONE,False,
+t2,serie_a,Serie A,Italy,2012-13,2012,22,8,modena_fc_2018,Modena,Modena,Modena FC 2018,42,15,12,15,52,51,1,55,1.31,True,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2012-13,2012,22,9,nuova_ternana_1925,Ternana,Ternana,Nuova Ternana 1925,42,12,17,13,37,38,-1,53,1.262,True,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2012-13,2012,22,10,ssc_bari,Bari,Bari,SSC Bari,42,16,12,14,55,47,8,53,1.262,True,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2012-13,2012,22,11,calcio_padova,Padova,Padova,Calcio Padova,42,12,17,13,47,51,-4,53,1.262,True,False,False,False,False,False,NONE,False,
@@ -1847,10 +1847,10 @@ t2,serie_a,Serie A,Italy,2012-13,2012,22,13,spezia_calcio,Spezia,Spezia,Spezia C
 t2,serie_a,Serie A,Italy,2012-13,2012,22,14,ac_cesena,Cesena,Cesena,AC Cesena,42,12,14,16,46,58,-12,50,1.19,True,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2012-13,2012,22,15,as_cittadella,Cittadella,Cittadella,AS Cittadella,42,12,14,16,48,61,-13,50,1.19,True,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2012-13,2012,22,16,ss_juve_stabia,Juve Stabia,Juve Stabia,SS Juve Stabia,42,12,14,16,54,65,-11,50,1.19,True,False,False,False,False,False,NONE,False,
-t2,serie_a,Serie A,Italy,2012-13,2012,22,17,as_reggina_1914,Reggina,Reggina,AS Reggina 1914,42,12,15,15,42,51,-9,49,1.167,False,False,False,False,False,False,NONE,False,
+t2,serie_a,Serie A,Italy,2012-13,2012,22,17,as_reggina_1914,Reggina,Reggina,AS Reggina 1914,42,12,15,15,42,51,-9,49,1.167,True,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2012-13,2012,22,18,ss_virtus_lanciano_1924,Virtus Lanciano,Virtus Lanciano,SS Virtus Lanciano 1924,42,9,21,12,50,60,-10,48,1.143,False,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2012-13,2012,22,19,lr_vicenza,Vicenza,Vicenza,LR Vicenza,42,10,12,20,41,58,-17,42,1.0,False,True,True,False,False,False,NONE,False,Relegation to Lega Pro Prima Divisione
-t2,serie_a,Serie A,Italy,2012-13,2012,22,20,ascoli_calcio_1898_fc,Ascoli,Ascoli,Ascoli Calcio 1898 FC,42,11,9,22,48,67,-19,41,0.976,False,True,True,False,False,False,NONE,False,Relegation to Lega Pro Prima Divisione
+t2,serie_a,Serie A,Italy,2012-13,2012,22,20,ascoli_calcio_1898_fc,Ascoli,Ascoli,Ascoli Calcio 1898 FC,42,11,9,22,48,67,-19,41,0.976,True,True,True,False,False,False,NONE,False,Relegation to Lega Pro Prima Divisione
 t2,serie_a,Serie A,Italy,2012-13,2012,22,21,fc_pro_vercelli_1892,Pro Vercelli,Pro Vercelli,FC Pro Vercelli 1892,42,8,9,25,37,67,-30,33,0.786,False,True,True,False,False,False,NONE,False,Relegation to Lega Pro Prima Divisione
 t2,serie_a,Serie A,Italy,2012-13,2012,22,22,us_grosseto_1912,Grosseto,Grosseto,US Grosseto 1912,42,7,13,22,44,72,-28,28,0.667,True,True,True,False,False,False,NONE,False,Relegation to Lega Pro Prima Divisione
 t2,serie_a,Serie A,Italy,2013-14,2013,22,1,palermo_fc,Palermo,Palermo,Palermo FC,42,25,11,6,62,28,34,86,2.048,False,False,False,True,False,True,NONE,False,Promotion to Serie A
@@ -1861,7 +1861,7 @@ t2,serie_a,Serie A,Italy,2013-14,2013,22,5,modena_fc_2018,Modena,Modena,Modena F
 t2,serie_a,Serie A,Italy,2013-14,2013,22,6,fc_crotone,Crotone,Crotone,FC Crotone,42,17,12,13,56,52,4,63,1.5,True,False,False,False,False,False,NONE,False,Qualification to promotion play-offs preliminary round
 t2,serie_a,Serie A,Italy,2013-14,2013,22,7,ssc_bari,Bari,Bari,SSC Bari,42,19,10,13,52,43,9,63,1.5,True,False,False,False,False,False,NONE,False,Qualification to promotion play-offs preliminary round
 t2,serie_a,Serie A,Italy,2013-14,2013,22,8,spezia_calcio,Spezia,Spezia,Spezia Calcio,42,16,14,12,46,48,-2,62,1.476,False,False,False,False,False,False,NONE,False,Qualification to promotion play-offs preliminary round
-t2,serie_a,Serie A,Italy,2013-14,2013,22,9,siena_fc,Siena,Siena,Siena FC,42,18,15,9,57,41,16,61,1.452,False,True,True,False,False,False,NONE,False,Relegation to Serie D
+t2,serie_a,Serie A,Italy,2013-14,2013,22,9,siena_fc,Siena,Siena,Siena FC,42,18,15,9,57,41,16,61,1.452,True,True,True,False,False,False,NONE,False,Relegation to Serie D
 t2,serie_a,Serie A,Italy,2013-14,2013,22,10,ss_virtus_lanciano_1924,Virtus Lanciano,Virtus Lanciano,SS Virtus Lanciano 1924,42,15,15,12,44,45,-1,60,1.429,False,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2013-14,2013,22,11,us_avellino_1912,Avellino,Avellino,US Avellino 1912,42,15,14,13,48,45,3,59,1.405,True,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2013-14,2013,22,12,ac_carpi,Carpi,Carpi,AC Carpi,42,16,11,15,50,49,1,59,1.405,True,False,False,False,False,False,NONE,False,
@@ -1873,7 +1873,7 @@ t2,serie_a,Serie A,Italy,2013-14,2013,22,17,as_cittadella,Cittadella,Cittadella,
 t2,serie_a,Serie A,Italy,2013-14,2013,22,18,varese_fc,Varese,Varese,Varese FC,42,12,11,19,51,63,-12,47,1.119,True,False,False,False,False,False,NONE,False,Qualification for relegation playoff
 t2,serie_a,Serie A,Italy,2013-14,2013,22,19,novara_fc,Novara,Novara,Novara FC,42,10,14,18,40,58,-18,44,1.048,False,True,True,False,False,False,NONE,False,Qualification for relegation playoff
 t2,serie_a,Serie A,Italy,2013-14,2013,22,20,calcio_padova,Padova,Padova,Calcio Padova,42,10,11,21,45,63,-18,41,0.976,False,True,True,False,False,False,NONE,False,Relegation to Serie D
-t2,serie_a,Serie A,Italy,2013-14,2013,22,21,as_reggina_1914,Reggina,Reggina,AS Reggina 1914,42,6,11,25,38,70,-32,26,0.619,False,True,True,False,False,False,NONE,False,Relegation to Divisione Unica
+t2,serie_a,Serie A,Italy,2013-14,2013,22,21,as_reggina_1914,Reggina,Reggina,AS Reggina 1914,42,6,11,25,38,70,-32,26,0.619,True,True,True,False,False,False,NONE,False,Relegation to Divisione Unica
 t2,serie_a,Serie A,Italy,2013-14,2013,22,22,ss_juve_stabia,Juve Stabia,Juve Stabia,SS Juve Stabia,42,2,13,27,37,80,-43,19,0.452,False,True,True,False,False,False,NONE,False,Relegation to Divisione Unica
 t2,serie_a,Serie A,Italy,2014-15,2014,22,1,ac_carpi,Carpi,Carpi,AC Carpi,42,22,14,6,59,28,31,80,1.905,False,False,False,True,False,True,NONE,False,Promotion to Serie A
 t2,serie_a,Serie A,Italy,2014-15,2014,22,2,frosinone_calcio,Frosinone,Frosinone,Frosinone Calcio,42,20,11,11,62,49,13,71,1.69,False,False,False,True,False,False,NONE,False,Promotion to Serie A
@@ -1894,8 +1894,8 @@ t2,serie_a,Serie A,Italy,2014-15,2014,22,16,fc_crotone,Crotone,Crotone,FC Croton
 t2,serie_a,Serie A,Italy,2014-15,2014,22,17,modena_fc_2018,Modena,Modena,Modena FC 2018,42,10,17,15,37,39,-2,47,1.119,False,False,False,False,False,False,NONE,False,Qualification to relegation play-offs
 t2,serie_a,Serie A,Italy,2014-15,2014,22,18,virtus_entella,Virtus Entella,Virtus Entella,Virtus Entella,42,10,17,15,37,52,-15,47,1.119,False,False,False,False,False,False,NONE,False,Qualification to relegation play-offs
 t2,serie_a,Serie A,Italy,2014-15,2014,22,19,as_cittadella,Cittadella,Cittadella,AS Cittadella,42,9,17,16,47,56,-9,44,1.048,False,True,True,False,False,False,NONE,False,Relegation to Lega Pro
-t2,serie_a,Serie A,Italy,2014-15,2014,22,20,brescia_calcio,Brescia,Brescia,Brescia Calcio,42,12,12,18,54,63,-9,42,1.0,False,False,False,False,False,False,NONE,False,Spared from relegation
-t2,serie_a,Serie A,Italy,2014-15,2014,22,21,varese_fc,Varese,Varese,Varese FC,42,9,12,21,40,67,-27,35,0.833,False,True,True,False,False,False,NONE,False,Revival in Eccellenza
+t2,serie_a,Serie A,Italy,2014-15,2014,22,20,brescia_calcio,Brescia,Brescia,Brescia Calcio,42,12,12,18,54,63,-9,42,1.0,True,False,False,False,False,False,NONE,False,Spared from relegation
+t2,serie_a,Serie A,Italy,2014-15,2014,22,21,varese_fc,Varese,Varese,Varese FC,42,9,12,21,40,67,-27,35,0.833,True,True,True,False,False,False,NONE,False,Revival in Eccellenza
 t2,serie_a,Serie A,Italy,2014-15,2014,22,22,catania_fc,Catania,Catania,Catania FC,42,12,13,17,59,60,-1,49,1.167,False,True,True,False,False,False,NONE,False,Relegation to Lega Pro
 t2,serie_a,Serie A,Italy,2015-16,2015,22,1,cagliari_calcio,Cagliari,Cagliari,Cagliari Calcio,42,25,8,9,78,41,37,83,1.976,False,False,False,True,False,True,NONE,False,Promotion to Serie A
 t2,serie_a,Serie A,Italy,2015-16,2015,22,2,fc_crotone,Crotone,Crotone,FC Crotone,42,23,13,6,61,36,25,82,1.952,False,False,False,True,False,False,NONE,False,Promotion to Serie A
@@ -1904,7 +1904,7 @@ t2,serie_a,Serie A,Italy,2015-16,2015,22,4,delfino_pescara_1936,Pescara,Pescara,
 t2,serie_a,Serie A,Italy,2015-16,2015,22,5,ssc_bari,Bari,Bari,SSC Bari,42,19,11,12,58,48,10,68,1.619,False,False,False,False,False,False,NONE,False,Qualification to promotion play-offs preliminary round
 t2,serie_a,Serie A,Italy,2015-16,2015,22,6,ac_cesena,Cesena,Cesena,AC Cesena,42,19,11,12,57,37,20,68,1.619,False,False,False,False,False,False,NONE,False,Qualification to promotion play-offs preliminary round
 t2,serie_a,Serie A,Italy,2015-16,2015,22,7,spezia_calcio,Spezia,Spezia,Spezia Calcio,42,17,15,10,47,45,2,66,1.571,False,False,False,False,False,False,NONE,False,Qualification to promotion play-offs preliminary round
-t2,serie_a,Serie A,Italy,2015-16,2015,22,8,novara_fc,Novara,Novara,Novara FC,42,19,10,13,57,35,22,65,1.548,False,False,False,False,False,False,NONE,False,Qualification to promotion play-offs preliminary round
+t2,serie_a,Serie A,Italy,2015-16,2015,22,8,novara_fc,Novara,Novara,Novara FC,42,19,10,13,57,35,22,65,1.548,True,False,False,False,False,False,NONE,False,Qualification to promotion play-offs preliminary round
 t2,serie_a,Serie A,Italy,2015-16,2015,22,9,virtus_entella,Virtus Entella,Virtus Entella,Virtus Entella,42,17,13,12,51,40,11,64,1.524,False,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2015-16,2015,22,10,ac_perugia_calcio,Perugia,Perugia,AC Perugia Calcio,42,14,13,15,40,40,0,55,1.31,False,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2015-16,2015,22,11,brescia_calcio,Brescia,Brescia,Brescia Calcio,42,14,12,16,55,64,-9,54,1.286,False,False,False,False,False,False,NONE,False,
@@ -1915,7 +1915,7 @@ t2,serie_a,Serie A,Italy,2015-16,2015,22,15,ascoli_calcio_1898_fc,Ascoli,Ascoli,
 t2,serie_a,Serie A,Italy,2015-16,2015,22,16,latina_calcio_1932,Latina,Latina,Latina Calcio 1932,42,10,16,16,44,51,-7,46,1.095,False,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2015-16,2015,22,17,fc_pro_vercelli_1892,Pro Vercelli,Pro Vercelli,FC Pro Vercelli 1892,42,11,13,18,43,53,-10,46,1.095,False,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2015-16,2015,22,18,us_salernitana_1919,Salernitana,Salernitana,US Salernitana 1919,42,9,18,15,48,62,-14,45,1.071,False,False,False,False,True,False,NONE,False,Relegation play-out
-t2,serie_a,Serie A,Italy,2015-16,2015,22,19,ss_virtus_lanciano_1924,Virtus Lanciano,Virtus Lanciano,SS Virtus Lanciano 1924,42,12,12,18,43,56,-13,44,1.048,False,True,True,False,False,False,NONE,False,Bankruptcy after play-out
+t2,serie_a,Serie A,Italy,2015-16,2015,22,19,ss_virtus_lanciano_1924,Virtus Lanciano,Virtus Lanciano,SS Virtus Lanciano 1924,42,12,12,18,43,56,-13,44,1.048,True,True,True,False,False,False,NONE,False,Bankruptcy after play-out
 t2,serie_a,Serie A,Italy,2015-16,2015,22,20,us_livorno_1915,Livorno,Livorno,US Livorno 1915,42,10,12,20,45,57,-12,42,1.0,False,True,True,False,False,False,NONE,False,Relegation to Lega Pro
 t2,serie_a,Serie A,Italy,2015-16,2015,22,21,modena_fc_2018,Modena,Modena,Modena FC 2018,42,11,9,22,37,55,-18,42,1.0,False,True,True,False,False,False,NONE,False,Relegation to Lega Pro
 t2,serie_a,Serie A,Italy,2015-16,2015,22,22,como_1907,Como,Como,Como 1907,42,5,18,19,39,64,-25,33,0.786,False,True,True,False,False,False,NONE,False,Relegation to Lega Pro
@@ -1947,7 +1947,7 @@ t2,serie_a,Serie A,Italy,2017-18,2017,22,3,frosinone_calcio,Frosinone,Frosinone,
 t2,serie_a,Serie A,Italy,2017-18,2017,22,4,palermo_fc,Palermo,Palermo,Palermo FC,42,18,17,7,59,39,20,71,1.69,False,False,False,False,False,False,NONE,False,Qualification to promotion play-offs semi-finals
 t2,serie_a,Serie A,Italy,2017-18,2017,22,5,venezia_fc,Venezia,Venezia,Venezia FC,42,17,16,9,56,42,14,67,1.595,False,False,False,False,False,False,NONE,False,Qualification to promotion play-offs preliminary round
 t2,serie_a,Serie A,Italy,2017-18,2017,22,6,as_cittadella,Cittadella,Cittadella,AS Cittadella,42,18,12,12,61,48,13,66,1.571,False,False,False,False,False,False,NONE,False,Qualification to promotion play-offs preliminary round
-t2,serie_a,Serie A,Italy,2017-18,2017,22,7,ssc_bari,Bari,Bari,SSC Bari,42,18,13,11,59,48,11,65,1.548,False,True,True,False,False,False,NONE,False,Relegation to Serie D
+t2,serie_a,Serie A,Italy,2017-18,2017,22,7,ssc_bari,Bari,Bari,SSC Bari,42,18,13,11,59,48,11,65,1.548,True,True,True,False,False,False,NONE,False,Relegation to Serie D
 t2,serie_a,Serie A,Italy,2017-18,2017,22,8,ac_perugia_calcio,Perugia,Perugia,AC Perugia Calcio,42,16,12,14,67,58,9,60,1.429,False,False,False,False,False,False,NONE,False,Qualification to promotion play-offs preliminary round
 t2,serie_a,Serie A,Italy,2017-18,2017,22,9,calcio_foggia_1920,Foggia,Foggia,Calcio Foggia 1920,42,16,10,16,66,68,-2,58,1.381,False,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2017-18,2017,22,10,spezia_calcio,Spezia,Spezia,Spezia Calcio,42,13,14,15,46,45,1,53,1.262,False,False,False,False,False,False,NONE,False,
@@ -1979,7 +1979,7 @@ t2,serie_a,Serie A,Italy,2018-19,2018,19,13,ascoli_calcio_1898_fc,Ascoli,Ascoli,
 t2,serie_a,Serie A,Italy,2018-19,2018,19,14,us_livorno_1915,Livorno,Livorno,US Livorno 1915,36,9,12,15,38,51,-13,39,1.083,False,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2018-19,2018,19,15,venezia_fc,Venezia,Venezia,Venezia FC,36,8,14,14,35,46,-11,38,1.056,True,False,False,False,False,False,NONE,False,Relegation play-out (annulled)
 t2,serie_a,Serie A,Italy,2018-19,2018,19,16,us_salernitana_1919,Salernitana,Salernitana,US Salernitana 1919,36,10,8,18,41,57,-16,38,1.056,True,False,False,False,False,False,NONE,False,Relegation play-out (annulled)
-t2,serie_a,Serie A,Italy,2018-19,2018,19,17,calcio_foggia_1920,Foggia,Foggia,Calcio Foggia 1920,36,10,13,13,44,49,-5,37,1.028,False,True,True,False,False,False,NONE,False,Phoenix in Serie D
+t2,serie_a,Serie A,Italy,2018-19,2018,19,17,calcio_foggia_1920,Foggia,Foggia,Calcio Foggia 1920,36,10,13,13,44,49,-5,37,1.028,True,True,True,False,False,False,NONE,False,Phoenix in Serie D
 t2,serie_a,Serie A,Italy,2018-19,2018,19,18,calcio_padova,Padova,Padova,Calcio Padova,36,5,16,15,36,49,-13,31,0.861,False,True,True,False,False,False,NONE,False,Relegation to Serie C
 t2,serie_a,Serie A,Italy,2018-19,2018,19,19,ac_carpi,Carpi,Carpi,AC Carpi,36,7,8,21,39,67,-28,29,0.806,False,True,True,False,False,False,NONE,False,Relegation to Serie C
 t2,serie_a,Serie A,Italy,2019-20,2019,20,1,benevento_calcio,Benevento,Benevento,Benevento Calcio,38,26,8,4,67,27,40,86,2.263,False,False,False,True,False,True,NONE,False,Promotion to Serie A
@@ -1999,7 +1999,7 @@ t2,serie_a,Serie A,Italy,2019-20,2019,20,14,ascoli_calcio_1898_fc,Ascoli,Ascoli,
 t2,serie_a,Serie A,Italy,2019-20,2019,20,15,cosenza_calcio,Cosenza,Cosenza,Cosenza Calcio,38,12,10,16,50,49,1,46,1.211,True,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2019-20,2019,20,16,ac_perugia_calcio,Perugia,Perugia,AC Perugia Calcio,38,12,9,17,38,49,-11,45,1.184,True,True,True,False,False,False,NONE,False,Qualification for relegation play-out
 t2,serie_a,Serie A,Italy,2019-20,2019,20,17,delfino_pescara_1936,Pescara,Pescara,Delfino Pescara 1936,38,12,9,17,48,55,-7,45,1.184,True,False,False,False,True,False,NONE,False,Qualification for relegation play-out
-t2,serie_a,Serie A,Italy,2019-20,2019,20,18,fc_trapani_1905,Trapani,Trapani,FC Trapani 1905,38,11,13,14,48,60,-12,44,1.158,False,True,True,False,False,False,NONE,False,Relegation to Serie C
+t2,serie_a,Serie A,Italy,2019-20,2019,20,18,fc_trapani_1905,Trapani,Trapani,FC Trapani 1905,38,11,13,14,48,60,-12,44,1.158,True,True,True,False,False,False,NONE,False,Relegation to Serie C
 t2,serie_a,Serie A,Italy,2019-20,2019,20,19,ss_juve_stabia,Juve Stabia,Juve Stabia,SS Juve Stabia,38,11,8,19,47,63,-16,41,1.079,False,True,True,False,False,False,NONE,False,Relegation to Serie C
 t2,serie_a,Serie A,Italy,2019-20,2019,20,20,us_livorno_1915,Livorno,Livorno,US Livorno 1915,38,5,6,27,30,67,-37,21,0.553,False,True,True,False,False,False,NONE,False,Relegation to Serie C
 t2,serie_a,Serie A,Italy,2020-21,2020,20,1,empoli_fc,Empoli,Empoli,Empoli FC,38,19,16,3,68,35,33,73,1.921,False,False,False,True,False,True,NONE,False,Promotion to Serie A
@@ -2035,7 +2035,7 @@ t2,serie_a,Serie A,Italy,2021-22,2021,20,10,nuova_ternana_1925,Ternana,Ternana,N
 t2,serie_a,Serie A,Italy,2021-22,2021,20,11,as_cittadella,Cittadella,Cittadella,AS Cittadella,38,13,13,12,38,36,2,52,1.368,False,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2021-22,2021,20,12,parma_calcio_1913,Parma,Parma,Parma Calcio 1913,38,11,16,11,48,43,5,49,1.289,False,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2021-22,2021,20,13,como_1907,Como,Como,Como 1907,38,11,14,13,49,54,-5,47,1.237,False,False,False,False,False,False,NONE,False,
-t2,serie_a,Serie A,Italy,2021-22,2021,20,14,as_reggina_1914,Reggina,Reggina,AS Reggina 1914,38,13,9,16,31,49,-18,46,1.211,False,False,False,False,False,False,NONE,False,
+t2,serie_a,Serie A,Italy,2021-22,2021,20,14,as_reggina_1914,Reggina,Reggina,AS Reggina 1914,38,13,9,16,31,49,-18,46,1.211,True,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2021-22,2021,20,15,ars_et_labor_ferrara_calcio,SPAL,SPAL,Ars et Labor Ferrara Calcio,38,9,15,14,46,54,-8,42,1.105,False,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2021-22,2021,20,16,cosenza_calcio,Cosenza,Cosenza,Cosenza Calcio,38,8,11,19,36,59,-23,35,0.921,False,False,False,False,False,False,NONE,False,Relegation play-out
 t2,serie_a,Serie A,Italy,2021-22,2021,20,17,lr_vicenza,Vicenza,Vicenza,LR Vicenza,38,9,7,22,38,59,-21,34,0.895,True,True,True,False,False,False,NONE,False,Relegation play-out
@@ -2043,12 +2043,12 @@ t2,serie_a,Serie A,Italy,2021-22,2021,20,18,us_alessandria_calcio_1912,Alessandr
 t2,serie_a,Serie A,Italy,2021-22,2021,20,19,fc_crotone,Crotone,Crotone,FC Crotone,38,4,14,20,41,61,-20,26,0.684,False,True,True,False,False,False,NONE,False,Relegation to Serie C
 t2,serie_a,Serie A,Italy,2021-22,2021,20,20,nuovo_pordenone_2024_fc_asd,Pordenone,Pordenone,Nuovo Pordenone 2024 FC ASD,38,3,9,26,29,71,-42,18,0.474,False,True,True,False,False,False,NONE,False,Relegation to Serie C
 t2,serie_a,Serie A,Italy,2022-23,2022,20,1,frosinone_calcio,Frosinone,Frosinone,Frosinone Calcio,38,24,8,6,63,26,37,80,2.105,False,False,False,True,False,True,NONE,False,Promotion to Serie A
-t2,serie_a,Serie A,Italy,2022-23,2022,20,2,genoa_cfc,Genoa,Genoa,Genoa CFC,38,21,11,6,53,28,25,73,1.921,False,False,False,True,False,False,NONE,False,Promotion to Serie A
+t2,serie_a,Serie A,Italy,2022-23,2022,20,2,genoa_cfc,Genoa,Genoa,Genoa CFC,38,21,11,6,53,28,25,73,1.921,True,False,False,True,False,False,NONE,False,Promotion to Serie A
 t2,serie_a,Serie A,Italy,2022-23,2022,20,3,ssc_bari,Bari,Bari,SSC Bari,38,17,14,7,58,37,21,65,1.711,False,False,False,False,False,False,NONE,False,Qualification for promotion play-offs semi-finals
 t2,serie_a,Serie A,Italy,2022-23,2022,20,4,parma_calcio_1913,Parma,Parma,Parma Calcio 1913,38,17,10,11,48,39,9,60,1.579,True,False,False,False,False,False,NONE,False,Qualification for promotion play-offs semi-finals
 t2,serie_a,Serie A,Italy,2022-23,2022,20,5,cagliari_calcio,Cagliari,Cagliari,Cagliari Calcio,38,15,15,8,50,34,16,60,1.579,True,False,False,True,True,False,NONE,False,0 Qualification for promotion play-offs preliminary round 0
 t2,serie_a,Serie A,Italy,2022-23,2022,20,6,fc_sudtirol,Südtirol,Südtirol,FC Südtirol,38,14,16,8,38,34,4,58,1.526,False,False,False,False,False,False,NONE,False,0 Qualification for promotion play-offs preliminary round 0
-t2,serie_a,Serie A,Italy,2022-23,2022,20,7,as_reggina_1914,Reggina,Reggina,AS Reggina 1914,38,17,4,17,49,45,4,50,1.316,False,False,False,False,False,False,NONE,False,Revival in Serie D
+t2,serie_a,Serie A,Italy,2022-23,2022,20,7,as_reggina_1914,Reggina,Reggina,AS Reggina 1914,38,17,4,17,49,45,4,50,1.316,True,False,False,False,False,False,NONE,False,Revival in Serie D
 t2,serie_a,Serie A,Italy,2022-23,2022,20,8,venezia_fc,Venezia,Venezia,Venezia FC,38,13,10,15,51,50,1,49,1.289,False,False,False,False,False,False,NONE,False,0 Qualification for promotion play-offs preliminary round 0
 t2,serie_a,Serie A,Italy,2022-23,2022,20,9,palermo_fc,Palermo,Palermo,Palermo FC,38,11,16,11,48,49,-1,49,1.289,False,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2022-23,2022,20,10,modena_fc_2018,Modena,Modena,Modena FC 2018,38,13,9,16,47,53,-6,48,1.263,False,False,False,False,False,False,NONE,False,
@@ -2068,7 +2068,7 @@ t2,serie_a,Serie A,Italy,2023-24,2023,20,3,venezia_fc,Venezia,Venezia,Venezia FC
 t2,serie_a,Serie A,Italy,2023-24,2023,20,4,us_cremonese,Cremonese,Cremonese,US Cremonese,38,19,10,9,50,32,18,67,1.763,False,False,False,False,False,False,NONE,False,0 Qualification for promotion play-offs semi-finals
 t2,serie_a,Serie A,Italy,2023-24,2023,20,5,us_catanzaro_1929,Catanzaro,Catanzaro,US Catanzaro 1929,38,17,9,12,59,50,9,60,1.579,False,False,False,False,False,False,NONE,False,0 Qualification for promotion play-offs preliminary round
 t2,serie_a,Serie A,Italy,2023-24,2023,20,6,palermo_fc,Palermo,Palermo,Palermo FC,38,15,11,12,62,53,9,56,1.474,False,False,False,False,False,False,NONE,False,0 Qualification for promotion play-offs preliminary round
-t2,serie_a,Serie A,Italy,2023-24,2023,20,7,uc_sampdoria,Sampdoria,Sampdoria,UC Sampdoria,38,16,9,13,53,50,3,55,1.447,False,False,False,False,False,False,NONE,False,0 Qualification for promotion play-offs preliminary round
+t2,serie_a,Serie A,Italy,2023-24,2023,20,7,uc_sampdoria,Sampdoria,Sampdoria,UC Sampdoria,38,16,9,13,53,50,3,55,1.447,True,False,False,False,False,False,NONE,False,0 Qualification for promotion play-offs preliminary round
 t2,serie_a,Serie A,Italy,2023-24,2023,20,8,brescia_calcio,Brescia,Brescia,Brescia Calcio,38,12,15,11,44,40,4,51,1.342,False,False,False,False,False,False,NONE,False,0 Qualification for promotion play-offs preliminary round
 t2,serie_a,Serie A,Italy,2023-24,2023,20,9,cosenza_calcio,Cosenza,Cosenza,Cosenza Calcio,38,11,14,13,47,42,5,47,1.237,True,False,False,False,False,False,NONE,False,
 t2,serie_a,Serie A,Italy,2023-24,2023,20,10,modena_fc_2018,Modena,Modena,Modena FC 2018,38,10,17,11,41,47,-6,47,1.237,True,False,False,False,False,False,NONE,False,

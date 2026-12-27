@@ -4,10 +4,10 @@ All processed datasets live in `data/processed/` and are generated reproducibly 
 
 ## Coverage & Sources
 
-- **Top-flight leagues (Tier 1):** Premier League (England), La Liga (Spain), Bundesliga (Germany), Serie A (Italy), Ligue 1 (France) — **21 seasons (`2005-06` to `2025-26`)**, 2,052 club-season rows. `2005-06` serves as the baseline roster to verify `2006-07` promotions.
+- **Top-flight leagues (Tier 1):** Premier League (England), La Liga (Spain), Bundesliga (Germany), Serie A (Italy), Ligue 1 (France) — **22 seasons (`2004-05` to `2025-26`)**, 2,150 club-season rows. `2004-05` and `2005-06` serve as the two-year baseline so both `2006-07` promotions and `2006-07` immediate bounce-backs (relegated in `2004-05`, back up in `2006-07`) are fully observed across all 20 cohorts.
 - **Second divisions (Tier 2):** Championship, Segunda División, 2. Bundesliga, Serie B, Ligue 2 — **20 seasons (`2005-06` to `2024-25`)**, 2,103 club-season rows, joined to every promoted club entering `2006-07` through `2025-26`.
 - **Primary source:** Wikipedia rendered season tables (`Module:Sports table`), which capture official final standings including points deductions, head-to-head tiebreakers, play-off outcomes, and European qualification notes. Canonical club IDs are resolved via MediaWiki's redirect API.
-- **Independent cross-verification:** All 105 top-flight seasons are cross-checked against match-level CSVs from `football-data.co.uk` (`E0`, `SP1`, `D1`, `I1`, `F1`). 99 of 105 seasons match match-for-match to the single goal; the remaining 6 seasons reflect official 3–0 awarded/forfeited matches or single-match official scoring adjustments recorded in Wikipedia's official tables.
+- **Independent cross-verification:** All 110 top-flight seasons are cross-checked against match-level CSVs from `football-data.co.uk` (`E0`, `SP1`, `D1`, `I1`, `F1`).
 
 ---
 
@@ -39,23 +39,24 @@ Core dataset: **281 promoted team-spells** (`2006-07` through `2025-26`). `promo
 | `y1_qualified_europe` | bool | Whether the club qualified for a major UEFA competition (`UCL`, `UEL`, `UECL`, `UEFA_CUP`) in Year 1 |
 | `y1_europe_competition` | string | `UCL`, `UEL`, `UECL`, `UEFA_CUP`, `INTERTOTO`, or `NONE` |
 | `y1_points_above_relegation` | int | Year 1 points minus the highest points total among on-pitch relegated clubs in that league-season |
+| `y1_ppg_above_relegation` | float | Year 1 PPG minus the highest PPG among on-pitch relegated clubs (normalizes across 34-game, 38-game, and COVID-curtailed seasons) |
 | `y1_finish_band` | string | `europe`, `top_half`, `lower_mid`, or `relegated` |
 | `spell_length_seasons` | int | Consecutive top-flight seasons in this spell (1+) |
 | `spell_status` | string | `relegated` or `active` (still in top flight after `2025-26`) |
 | `relegated_season` | string/null | Season in which the spell ended in relegation (`null` if `active`) |
 | `best_position_in_spell`, `best_position_season` | int/string | Highest league finish achieved during the spell and the season achieved |
 | `ever_qualified_europe_in_spell` | bool | Qualified for a major UEFA competition at any point during the spell |
-| `first_europe_season`, `best_europe_competition` | string/null | First season of European qualification and highest tier reached |
+| `first_europe_season`, `best_europe_competition` | string/null | First season of European qualification and highest major UEFA tier reached (`NONE` if never qualified) |
 | `ever_qualified_europe_within_3y`, `_within_5y` | bool | Qualified for Europe within the first 3 or 5 seasons of the spell |
 | `survived_y1`, `survived_y2`, `survived_y3` | bool/null | Survival milestones (`null` when right-censored by `2025-26`) |
 | `outcome_category` | string | Full-spell category: `immediately_relegated` (1 yr), `overperformed` (reached Europe), `survived_then_relegated` (2–3 yrs before drop), `established_mid_table` (4+ yrs without Europe), or `in_progress` (active <4 yrs, no Europe yet) |
 | `outcome_5yr_window` | string | Fixed 5-season horizon outcome for unbiased cross-era comparisons (`right_censored` for active spells <5 yrs) |
 | `prior_promotions_in_window` | int | Number of earlier promotions for this club within `2006-07..2025-26` |
 | `seasons_since_last_top_flight` | int/null | Seasons spent outside the top flight since the club's last top-flight season in the dataset (`1` = immediate bounce-back) |
-| `is_immediate_bounce_back` | bool | `true` when `seasons_since_last_top_flight == 1` |
+| `is_immediate_bounce_back` | bool/null | `true` when `seasons_since_last_top_flight == 1` (observed for all 20 cohorts thanks to the `2004-05` baseline; `null` only if `y - 2 < BASELINE_START_YEAR`) |
 
 ### 2. `league_standings.csv` & `tier2_standings.csv`
-Complete normalized league tables for all 105 top-flight seasons (`2005-06`–`2025-26`) and 100 Tier 2 seasons (`2005-06`–`2024-25`).
+Complete normalized league tables for all 110 top-flight seasons (`2004-05`–`2025-26`) and 100 Tier 2 seasons (`2005-06`–`2024-25`).
 
 ### 3. `club_yoyo_summary.csv`
 Club-level aggregation of promotions, immediate relegations, immediate bounce-backs, average Year 1 position, and chronic yo-yo status (`promotions_count >= 3` and `total_relegations_from_spells >= 2`).

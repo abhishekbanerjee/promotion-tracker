@@ -17,7 +17,7 @@ def test_validation_report_passes():
     assert report["passed"] is True, f"Validation failed: {report['errors']}"
     assert report["summary"]["errors_count"] == 0
     assert report["summary"]["missing_tier2_joins_count"] == 0
-    assert report["summary"]["football_data_seasons_checked"] == 105
+    assert report["summary"]["football_data_seasons_checked"] == 110
 
 
 def test_promoted_spells_csv_and_json_parity():
@@ -57,8 +57,8 @@ def test_standings_and_yoyo_files_exist_and_nonempty():
     yoyo = _read_csv(PROCESSED_DATA_DIR / "club_yoyo_summary.csv")
     summary = json.loads((PROCESSED_DATA_DIR / "summary_metrics.json").read_text(encoding="utf-8"))
 
-    # 105 top-flight seasons: PL(21*20)+LL(21*20)+BL(21*18)+SA(21*20)+L1(18*20+3*18) = 2052
-    assert len(t1) == 2052
+    # 110 top-flight seasons (2004-05..2025-26): PL(22*20)+LL(22*20)+BL(22*18)+SA(22*20)+L1(19*20+3*18) = 2150
+    assert len(t1) == 2150
     assert len(t2) >= 2000
     assert len(yoyo) >= 100
     assert len(summary["by_league"]) == 5
