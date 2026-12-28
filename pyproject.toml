@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "promotion-tracker"
+version = "0.1.0"
+description = "Data pipeline and verified dataset tracking promoted clubs across Europe's top five football leagues (2006-07 to 2025-26)."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "beautifulsoup4>=4.12.3",
+    "lxml>=5.3.0",
+    "requests>=2.32.3",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[project.scripts]
+promotion-tracker = "promotion_tracker.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/promotion_tracker"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
