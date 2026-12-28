@@ -1,7 +1,10 @@
 """Unit tests for spell tracking, outcome classification, right-censoring, and yo-yo logic."""
 
+from promotion_tracker.normalize import ClubIdentity
+from promotion_tracker.parser import RawStandingRow
 from promotion_tracker.tracker import (
     SpellSeasonEntry,
+    build_normalized_standings,
     classify_5yr_window_outcome,
     classify_spell_outcome,
 )
@@ -145,3 +148,50 @@ def test_classify_5yr_window_outcome():
         )
         == "survived_then_relegated"
     )
+
+
+def test_build_normalized_standings_uses_extra_t1_rosters():
+    def _row(pos: int, name: str, wiki_rel: bool) -> RawStandingRow:
+        return RawStandingRow(
+            tier="t1",
+            league_id="premier_league",
+            season="2025-26",
+            start_year=2025,
+            position=pos,
+            team_display=name,
+            wiki_club_title=name,
+            status_flags=("R",) if wiki_rel else (),
+            played=38,
+            won=10,
+            drawn=10,
+            lost=18,
+            goals_for=40,
+            goals_against=55,
+            goal_difference=-15,
+            points=40,
+            points_footnote=False,
+            qualification_note="",
+            wiki_relegated=wiki_rel,
+            wiki_promoted=False,
+            wiki_playoff_winner=False,
+            wiki_champion=False,
+            europe_competition="NONE",
+            qualified_europe=False,
+        )
+
+    rows = [_row(17, "Safe FC", False), _row(18, "Dropped FC", True)]
+    lookup = {
+        ("premier_league", "Safe FC", "Safe FC"): ClubIdentity("safe_fc", "Safe FC", "Safe FC", 1),
+        ("premier_league", "Dropped FC", "Dropped FC"): ClubIdentity("dropped_fc", "Dropped FC", "Dropped FC", 2),
+    }
+
+    # Simulate an administrative reprieve where Dropped FC stayed in 2026-27 while Safe FC was expelled
+    t1, _ = build_normalized_standings(
+        rows,
+        lookup,
+        extra_t1_rosters={("premier_league", 2026): {"dropped_fc"}},
+    )
+    by_id = {r.club_id: r for r in t1}
+    assert by_id["safe_fc"].relegated is True
+    assert by_id["dropped_fc"].relegated is False
+

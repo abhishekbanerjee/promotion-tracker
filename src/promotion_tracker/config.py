@@ -111,6 +111,9 @@ LEAGUE_BY_ID: dict[str, LeagueConfig] = {lg.league_id: lg for lg in LEAGUES}
 BASELINE_START_YEAR = 2004
 FIRST_COHORT_YEAR = 2006
 LAST_COHORT_YEAR = 2025  # 2025-26 completed season
+# Ongoing season (2026-27) whose club rosters are locked; used strictly to verify
+# 2025-26 relegations by next-season presence (never exported as completed standings).
+NEXT_ROSTER_YEAR = LAST_COHORT_YEAR + 1
 
 T1_START_YEARS = list(range(BASELINE_START_YEAR, LAST_COHORT_YEAR + 1))  # 2004..2025 (22 seasons)
 T2_START_YEARS = list(range(FIRST_COHORT_YEAR - 1, LAST_COHORT_YEAR))    # 2005..2024 (20 seasons)

@@ -491,7 +491,7 @@ t2,la_liga,La Liga,Spain,2010-11,2010,22,19,ud_salamanca,Salamanca,Salamanca,UD 
 t2,la_liga,La Liga,Spain,2010-11,2010,22,20,cd_tenerife,Tenerife,Tenerife,CD Tenerife,42,9,11,22,42,66,-24,38,0.905,False,True,True,False,False,False,NONE,False,Relegation to Segunda División B
 t2,la_liga,La Liga,Spain,2010-11,2010,22,21,sd_ponferradina,Ponferradina,Ponferradina,SD Ponferradina,42,5,19,18,36,63,-27,34,0.81,False,True,True,False,False,False,NONE,False,Relegation to Segunda División B
 t2,la_liga,La Liga,Spain,2010-11,2010,22,22,albacete_balompie,Albacete,Albacete,Albacete Balompié,42,7,11,24,35,64,-29,32,0.762,False,True,True,False,False,False,NONE,False,Relegation to Segunda División B
-t2,la_liga,La Liga,Spain,2011-12,2011,22,1,deportivo_de_a_coruna,Deportivo La Coruña,Deportivo La Coruña,Deportivo de A Coruña,42,29,4,9,76,45,31,91,2.167,False,False,False,True,False,True,NONE,False,Promotion to La Liga
+t2,la_liga,La Liga,Spain,2011-12,2011,22,1,deportivo_de_a_coruna,Deportivo A Coruña,Deportivo La Coruña,Deportivo de A Coruña,42,29,4,9,76,45,31,91,2.167,False,False,False,True,False,True,NONE,False,Promotion to La Liga
 t2,la_liga,La Liga,Spain,2011-12,2011,22,2,rc_celta_de_vigo,Celta Vigo,Celta de Vigo,RC Celta de Vigo,42,26,7,9,83,37,46,85,2.024,False,False,False,True,False,False,NONE,False,Promotion to La Liga
 t2,la_liga,La Liga,Spain,2011-12,2011,22,3,real_valladolid,Valladolid,Valladolid,Real Valladolid,42,23,13,6,69,37,32,82,1.952,False,False,False,True,False,False,NONE,False,Qualification to promotion play-offs
 t2,la_liga,La Liga,Spain,2011-12,2011,22,4,ad_alcorcon,Alcorcón,Alcorcón,AD Alcorcón,42,21,10,11,58,42,16,73,1.738,False,False,False,False,False,False,NONE,False,Qualification to promotion play-offs
@@ -536,7 +536,7 @@ t2,la_liga,La Liga,Spain,2012-13,2012,22,20,racing_de_santander,Racing Santander
 t2,la_liga,La Liga,Spain,2012-13,2012,22,21,sd_huesca,Huesca,Huesca,SD Huesca,42,11,12,19,46,58,-12,45,1.071,False,True,True,False,False,False,NONE,False,Relegation to Segunda División B
 t2,la_liga,La Liga,Spain,2012-13,2012,22,22,xerez_cd,Xerez,Xerez,Xerez CD,42,7,9,26,38,74,-36,30,0.714,False,True,True,False,False,False,NONE,False,Relegation to Tercera División
 t2,la_liga,La Liga,Spain,2013-14,2013,22,1,sd_eibar,Eibar,Eibar,SD Eibar,42,19,14,9,49,28,21,71,1.69,False,False,False,True,False,True,NONE,False,Promotion to La Liga
-t2,la_liga,La Liga,Spain,2013-14,2013,22,2,deportivo_de_a_coruna,Deportivo La Coruña,Deportivo La Coruña,Deportivo de A Coruña,42,19,12,11,48,36,12,69,1.643,False,False,False,True,False,False,NONE,False,Promotion to La Liga
+t2,la_liga,La Liga,Spain,2013-14,2013,22,2,deportivo_de_a_coruna,Deportivo A Coruña,Deportivo La Coruña,Deportivo de A Coruña,42,19,12,11,48,36,12,69,1.643,False,False,False,True,False,False,NONE,False,Promotion to La Liga
 t2,la_liga,La Liga,Spain,2013-14,2013,22,3,fc_barcelona_atletic,Barcelona B,Barcelona B,FC Barcelona Atlètic,42,20,6,16,60,46,14,66,1.571,False,False,False,False,False,False,NONE,False,
 t2,la_liga,La Liga,Spain,2013-14,2013,22,4,real_murcia_cf,Murcia,Murcia,Real Murcia CF,42,16,17,9,55,44,11,65,1.548,False,True,True,False,False,False,NONE,False,Qualification to the promotion play offs and relegation to Segunda División B
 t2,la_liga,La Liga,Spain,2013-14,2013,22,5,sporting_de_gijon,Sporting Gijón,Sporting Gijón,Sporting de Gijón,42,16,16,10,63,51,12,64,1.524,False,False,False,False,False,False,NONE,False,Qualification to promotion play-offs
@@ -650,7 +650,7 @@ t2,la_liga,La Liga,Spain,2018-19,2018,22,2,granada_cf,Granada,Granada,Granada CF
 t2,la_liga,La Liga,Spain,2018-19,2018,22,3,malaga_cf,Málaga,Málaga,Málaga CF,42,21,11,10,51,31,20,74,1.762,False,False,False,False,False,False,NONE,False,Qualification to promotion play-offs
 t2,la_liga,La Liga,Spain,2018-19,2018,22,4,albacete_balompie,Albacete,Albacete,Albacete Balompié,42,19,14,9,54,38,16,71,1.69,False,False,False,False,False,False,NONE,False,Qualification to promotion play-offs
 t2,la_liga,La Liga,Spain,2018-19,2018,22,5,rcd_mallorca,Mallorca,Mallorca,RCD Mallorca,42,19,12,11,53,37,16,69,1.643,False,False,False,True,True,False,NONE,False,Qualification to promotion play-offs
-t2,la_liga,La Liga,Spain,2018-19,2018,22,6,deportivo_de_a_coruna,Deportivo La Coruña,Deportivo La Coruña,Deportivo de A Coruña,42,17,17,8,50,32,18,68,1.619,False,False,False,False,False,False,NONE,False,Qualification to promotion play-offs
+t2,la_liga,La Liga,Spain,2018-19,2018,22,6,deportivo_de_a_coruna,Deportivo A Coruña,Deportivo La Coruña,Deportivo de A Coruña,42,17,17,8,50,32,18,68,1.619,False,False,False,False,False,False,NONE,False,Qualification to promotion play-offs
 t2,la_liga,La Liga,Spain,2018-19,2018,22,7,cadiz_cf,Cádiz,Cádiz,Cádiz CF,42,16,16,10,53,36,17,64,1.524,False,False,False,False,False,False,NONE,False,
 t2,la_liga,La Liga,Spain,2018-19,2018,22,8,real_oviedo,Oviedo,Oviedo,Real Oviedo,42,17,12,13,48,48,0,63,1.5,False,False,False,False,False,False,NONE,False,
 t2,la_liga,La Liga,Spain,2018-19,2018,22,9,sporting_de_gijon,Sporting Gijón,Sporting Gijón,Sporting de Gijón,42,16,13,13,43,38,5,61,1.452,False,False,False,False,False,False,NONE,False,
@@ -685,7 +685,7 @@ t2,la_liga,La Liga,Spain,2019-20,2019,22,15,real_oviedo,Oviedo,Oviedo,Real Ovied
 t2,la_liga,La Liga,Spain,2019-20,2019,22,16,cd_lugo,Lugo,Lugo,CD Lugo,42,12,16,14,43,54,-11,52,1.238,True,False,False,False,False,False,NONE,False,
 t2,la_liga,La Liga,Spain,2019-20,2019,22,17,albacete_balompie,Albacete,Albacete,Albacete Balompié,42,13,13,16,36,46,-10,52,1.238,True,False,False,False,False,False,NONE,False,
 t2,la_liga,La Liga,Spain,2019-20,2019,22,18,sd_ponferradina,Ponferradina,Ponferradina,SD Ponferradina,42,12,15,15,45,50,-5,51,1.214,True,False,False,False,False,False,NONE,False,
-t2,la_liga,La Liga,Spain,2019-20,2019,22,19,deportivo_de_a_coruna,Deportivo La Coruña,Deportivo La Coruña,Deportivo de A Coruña,42,12,15,15,43,60,-17,51,1.214,True,True,True,False,False,False,NONE,False,Relegation to Segunda División B
+t2,la_liga,La Liga,Spain,2019-20,2019,22,19,deportivo_de_a_coruna,Deportivo A Coruña,Deportivo La Coruña,Deportivo de A Coruña,42,12,15,15,43,60,-17,51,1.214,True,True,True,False,False,False,NONE,False,Relegation to Segunda División B
 t2,la_liga,La Liga,Spain,2019-20,2019,22,20,cd_numancia,Numancia,Numancia,CD Numancia,42,13,11,18,45,53,-8,50,1.19,False,True,True,False,False,False,NONE,False,Relegation to Segunda División B
 t2,la_liga,La Liga,Spain,2019-20,2019,22,21,extremadura_ud,Extremadura,Extremadura,Extremadura UD,42,10,13,19,43,59,-16,43,1.024,False,True,True,False,False,False,NONE,False,Relegation to Segunda División B
 t2,la_liga,La Liga,Spain,2019-20,2019,22,22,racing_de_santander,Racing Santander,Racing Santander,Racing de Santander,42,5,18,19,39,56,-17,33,0.786,False,True,True,False,False,False,NONE,False,Relegation to Segunda División B
@@ -791,7 +791,7 @@ t2,la_liga,La Liga,Spain,2024-25,2024,22,11,sporting_de_gijon,Sporting Gijón,Sp
 t2,la_liga,La Liga,Spain,2024-25,2024,22,12,burgos_cf,Burgos,Burgos,Burgos CF,42,15,10,17,41,48,-7,55,1.31,True,False,False,False,False,False,NONE,False,
 t2,la_liga,La Liga,Spain,2024-25,2024,22,13,cadiz_cf,Cádiz,Cádiz,Cádiz CF,42,14,13,15,55,53,2,55,1.31,True,False,False,False,False,False,NONE,False,
 t2,la_liga,La Liga,Spain,2024-25,2024,22,14,cordoba_cf,Córdoba,Córdoba,Córdoba CF,42,14,13,15,59,63,-4,55,1.31,True,False,False,False,False,False,NONE,False,
-t2,la_liga,La Liga,Spain,2024-25,2024,22,15,deportivo_de_a_coruna,Deportivo La Coruña,Deportivo La Coruña,Deportivo de A Coruña,42,13,14,15,56,54,2,53,1.262,True,False,False,False,False,False,NONE,False,
+t2,la_liga,La Liga,Spain,2024-25,2024,22,15,deportivo_de_a_coruna,Deportivo A Coruña,Deportivo La Coruña,Deportivo de A Coruña,42,13,14,15,56,54,2,53,1.262,True,False,False,False,False,False,NONE,False,
 t2,la_liga,La Liga,Spain,2024-25,2024,22,16,malaga_cf,Málaga,Málaga,Málaga CF,42,12,17,13,42,46,-4,53,1.262,True,False,False,False,False,False,NONE,False,
 t2,la_liga,La Liga,Spain,2024-25,2024,22,17,cd_castellon,Castellón,Castellón,CD Castellón,42,14,11,17,65,63,2,53,1.262,True,False,False,False,False,False,NONE,False,
 t2,la_liga,La Liga,Spain,2024-25,2024,22,18,real_zaragoza,Zaragoza,Zaragoza,Real Zaragoza,42,13,12,17,56,63,-7,51,1.214,False,False,False,False,False,False,NONE,False,

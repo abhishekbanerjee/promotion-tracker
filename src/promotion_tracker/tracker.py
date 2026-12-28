@@ -155,10 +155,14 @@ class PromotedSpell:
 def build_normalized_standings(
     raw_rows: list[RawStandingRow],
     club_lookup: dict[tuple[str, str | None, str], ClubIdentity],
+    extra_t1_rosters: dict[tuple[str, int], set[str]] | None = None,
 ) -> tuple[list[NormalizedStanding], list[NormalizedStanding]]:
     """Convert raw parsed rows into canonicalized top-flight and tier-2 standings."""
     # Group raw T1 club sets by (league_id, start_year) to verify ground-truth relegation
     t1_club_sets: dict[tuple[str, int], set[str]] = {}
+    if extra_t1_rosters:
+        for key, clubs in extra_t1_rosters.items():
+            t1_club_sets[key] = set(clubs)
     size_counts: dict[tuple[str, str, int], int] = {}
 
     for r in raw_rows:

@@ -10,6 +10,7 @@ from pathlib import Path
 from .analyze import compute_summary_metrics
 from .config import (
     LEAGUES,
+    NEXT_ROSTER_YEAR,
     PROCESSED_DATA_DIR,
     T1_START_YEARS,
     T2_START_YEARS,
@@ -43,9 +44,10 @@ def _write_json(path: Path, payload: object) -> None:
     path.write_text(json.dumps(payload, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
 
-def parse_all_cached_tables() -> list[RawStandingRow]:
-    """Parse all 105 top-flight and 100 tier-2 cached Wikipedia HTML pages."""
+def parse_all_cached_tables() -> tuple[list[RawStandingRow], list[RawStandingRow]]:
+    """Parse completed T1/T2 cached Wikipedia pages plus ongoing next-season roster pages."""
     all_rows: list[RawStandingRow] = []
+    next_roster_rows: list[RawStandingRow] = []
     for lg in LEAGUES:
         for y in T1_START_YEARS:
             cache_file = wiki_cache_path("t1", lg.league_id, y)
@@ -61,6 +63,18 @@ def parse_all_cached_tables() -> list[RawStandingRow]:
                     league_id=lg.league_id,
                     season=format_season_ascii(y),
                     start_year=y,
+                )
+            )
+        roster_cache = wiki_cache_path("t1_roster", lg.league_id, NEXT_ROSTER_YEAR)
+        if roster_cache.exists():
+            html = json.loads(roster_cache.read_text(encoding="utf-8"))["parse"]["text"]["*"]
+            next_roster_rows.extend(
+                parse_standings_html(
+                    html,
+                    tier="t1",
+                    league_id=lg.league_id,
+                    season=format_season_ascii(NEXT_ROSTER_YEAR),
+                    start_year=NEXT_ROSTER_YEAR,
                 )
             )
         for y in T2_START_YEARS:
@@ -79,7 +93,7 @@ def parse_all_cached_tables() -> list[RawStandingRow]:
                     start_year=y,
                 )
             )
-    return all_rows
+    return all_rows, next_roster_rows
 
 
 def run_build(output_dir: Path | None = None, fetch_if_missing: bool = False) -> dict:
@@ -88,15 +102,25 @@ def run_build(output_dir: Path | None = None, fetch_if_missing: bool = False) ->
     if fetch_if_missing:
         fetch_all_sources(force=False)
 
-    raw_rows = parse_all_cached_tables()
-    wiki_titles = [r.wiki_club_title for r in raw_rows if r.wiki_club_title]
+    raw_rows, next_roster_rows = parse_all_cached_tables()
+    combined_rows = raw_rows + next_roster_rows
+    wiki_titles = [r.wiki_club_title for r in combined_rows if r.wiki_club_title]
     redirect_map = resolve_wiki_redirects(wiki_titles)
-    club_lookup, _ = build_club_registry(raw_rows, redirect_map)
+    club_lookup, _ = build_club_registry(combined_rows, redirect_map)
 
-    t1_standings, t2_standings = build_normalized_standings(raw_rows, club_lookup)
+    extra_t1_rosters: dict[tuple[str, int], set[str]] = {}
+    for r in next_roster_rows:
+        ident = club_lookup[(r.league_id, r.wiki_club_title, r.team_display)]
+        extra_t1_rosters.setdefault((r.league_id, r.start_year), set()).add(ident.club_id)
+
+    t1_standings, t2_standings = build_normalized_standings(
+        raw_rows, club_lookup, extra_t1_rosters=extra_t1_rosters
+    )
     spells = build_promoted_spells(t1_standings, t2_standings)
     club_yoyo = build_club_yoyo_summary(spells)
-    validation = validate_dataset(t1_standings, t2_standings, spells)
+    validation = validate_dataset(
+        t1_standings, t2_standings, spells, extra_t1_rosters=extra_t1_rosters
+    )
     summary = compute_summary_metrics(spells, club_yoyo, t1_standings)
 
     _write_csv(out / "league_standings.csv", [asdict(r) for r in t1_standings])

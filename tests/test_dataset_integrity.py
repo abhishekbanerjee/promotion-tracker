@@ -16,6 +16,9 @@ def test_validation_report_passes():
     report = json.loads((PROCESSED_DATA_DIR / "validation_report.json").read_text(encoding="utf-8"))
     assert report["passed"] is True, f"Validation failed: {report['errors']}"
     assert report["summary"]["errors_count"] == 0
+    assert report["summary"]["warnings_count"] == 0
+    assert report["summary"]["roster_verified_t1_seasons"] == 110
+    assert report["summary"]["wiki_vs_actual_relegation_diffs_count"] == 0
     assert report["summary"]["missing_tier2_joins_count"] == 0
     assert report["summary"]["football_data_seasons_checked"] == 110
 

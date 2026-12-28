@@ -68,6 +68,7 @@ def validate_dataset(
     t1_standings: list[NormalizedStanding],
     t2_standings: list[NormalizedStanding],
     spells: list[PromotedSpell],
+    extra_t1_rosters: dict[tuple[str, int], set[str]] | None = None,
 ) -> dict:
     """Run all structural, continuity, and cross-source checks and return an audit report."""
     errors: list[str] = []
@@ -122,10 +123,16 @@ def validate_dataset(
             if positions != list(range(1, len(rows) + 1)):
                 errors.append(f"T2 {lg.league_id} {format_season_ascii(y)}: non-contiguous positions")
 
-    # 2. Wiki relegated flag vs next-season presence audit
+    # 2. Wiki relegated flag vs next-season presence audit (including 2025-26 via 2026-27 rosters)
     wiki_releg_diffs: list[dict] = []
+    roster_verified_seasons = 0
+    extra = extra_t1_rosters or {}
     for lg in LEAGUES:
-        for y in T1_START_YEARS[:-1]:
+        for y in T1_START_YEARS:
+            has_next = (lg.league_id, y + 1) in t1_by_ls or (lg.league_id, y + 1) in extra
+            if not has_next:
+                continue
+            roster_verified_seasons += 1
             for r in t1_by_ls[(lg.league_id, y)]:
                 if r.relegated != r.wiki_relegated:
                     wiki_releg_diffs.append(
@@ -164,7 +171,7 @@ def validate_dataset(
             if cnt == 0:
                 errors.append(f"No promoted teams found for {lg.league_id} {format_season_ascii(y)}")
 
-    # 4. Cross-source verification against football-data.co.uk (all 105 top-flight seasons)
+    # 4. Cross-source verification against football-data.co.uk (all 110 top-flight seasons)
     fd_checked = 0
     fd_exact_match = 0
     fd_mismatches: list[dict] = []
@@ -209,6 +216,7 @@ def validate_dataset(
             "promoted_spells": len(spells),
             "errors_count": len(errors),
             "warnings_count": len(warnings),
+            "roster_verified_t1_seasons": roster_verified_seasons,
             "wiki_vs_actual_relegation_diffs_count": len(wiki_releg_diffs),
             "missing_tier2_joins_count": len(missing_t2_joins),
             "football_data_seasons_checked": fd_checked,

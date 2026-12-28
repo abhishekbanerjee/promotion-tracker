@@ -22,7 +22,7 @@ Each season, three clubs earn promotion to the top flight. Most struggle. Some s
 
 ## Dataset & Pipeline
 
-This repository includes a reproducible Python pipeline (`src/promotion_tracker/`) that ingests and normalizes 22 seasons of top-flight tables (`2004-05` to `2025-26`, 2,150 rows — with `2004-05` and `2005-06` as baseline) and 20 seasons of second-division tables (`2005-06` to `2024-25`, 2,103 rows) from Wikipedia, cross-verifies all 110 top-flight seasons against `football-data.co.uk` match logs, and outputs verified CSV/JSON datasets in `data/processed/`.
+This repository includes a reproducible Python pipeline (`src/promotion_tracker/`) that ingests and normalizes 22 completed seasons of top-flight tables (`2004-05` to `2025-26`, 2,150 rows — with `2004-05`/`2005-06` as baseline and locked `2026-27` rosters verifying `2025-26` relegations) and 20 seasons of second-division tables (`2005-06` to `2024-25`, 2,103 rows) from Wikipedia, cross-verifies all 110 top-flight seasons against `football-data.co.uk` match logs, and outputs verified CSV/JSON datasets in `data/processed/`.
 
 ### Quickstart
 

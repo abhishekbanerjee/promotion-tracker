@@ -15,6 +15,7 @@ from .config import (
     FD_CACHE_DIR,
     LEAGUES,
     LeagueConfig,
+    NEXT_ROSTER_YEAR,
     T1_START_YEARS,
     T2_START_YEARS,
     USER_AGENT,
@@ -215,12 +216,22 @@ def resolve_wiki_redirects(
 
 
 def fetch_all_sources(force: bool = False, max_workers: int = 2) -> dict[str, int]:
-    """Download and cache all 205 Wikipedia pages and 105 football-data.co.uk CSVs."""
+    """Download and cache all Wikipedia season tables (including next-season rosters) and football-data CSVs."""
     wiki_jobs: list[tuple[str, str, int, str, Path]] = []
     for lg in LEAGUES:
         for y in T1_START_YEARS:
             title = lg.wiki_t1_title_fn(y)
             wiki_jobs.append(("t1", lg.league_id, y, title, wiki_cache_path("t1", lg.league_id, y)))
+        roster_title = lg.wiki_t1_title_fn(NEXT_ROSTER_YEAR)
+        wiki_jobs.append(
+            (
+                "t1_roster",
+                lg.league_id,
+                NEXT_ROSTER_YEAR,
+                roster_title,
+                wiki_cache_path("t1_roster", lg.league_id, NEXT_ROSTER_YEAR),
+            )
+        )
         for y in T2_START_YEARS:
             title = lg.wiki_t2_title_fn(y)
             wiki_jobs.append(("t2", lg.league_id, y, title, wiki_cache_path("t2", lg.league_id, y)))

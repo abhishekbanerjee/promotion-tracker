@@ -402,7 +402,7 @@ t1,la_liga,La Liga,Spain,2004-05,2004,20,4,real_betis,Real Betis,Real Betis,Real
 t1,la_liga,La Liga,Spain,2004-05,2004,20,5,rcd_espanyol,Espanyol,Espanyol,RCD Espanyol,38,17,10,11,54,46,8,61,1.605,False,False,False,False,False,False,UEFA_CUP,True,Qualification for the UEFA Cup first round
 t1,la_liga,La Liga,Spain,2004-05,2004,20,6,sevilla_fc,Sevilla,Sevilla,Sevilla FC,38,17,9,12,44,41,3,60,1.579,False,False,False,False,False,False,UEFA_CUP,True,Qualification for the UEFA Cup first round
 t1,la_liga,La Liga,Spain,2004-05,2004,20,7,valencia_cf,Valencia,Valencia,Valencia CF,38,14,16,8,54,39,15,58,1.526,False,False,False,False,False,False,INTERTOTO,False,Qualification for the Intertoto Cup third round
-t1,la_liga,La Liga,Spain,2004-05,2004,20,8,deportivo_de_a_coruna,Deportivo La Coruña,Deportivo La Coruña,Deportivo de A Coruña,38,12,15,11,46,50,-4,51,1.342,True,False,False,False,False,False,INTERTOTO,False,Qualification for the Intertoto Cup second round
+t1,la_liga,La Liga,Spain,2004-05,2004,20,8,deportivo_de_a_coruna,Deportivo A Coruña,Deportivo La Coruña,Deportivo de A Coruña,38,12,15,11,46,50,-4,51,1.342,True,False,False,False,False,False,INTERTOTO,False,Qualification for the Intertoto Cup second round
 t1,la_liga,La Liga,Spain,2004-05,2004,20,9,athletic_bilbao,Athletic Bilbao,Athletic Bilbao,Athletic Bilbao,38,14,9,15,59,54,5,51,1.342,True,False,False,False,False,False,INTERTOTO,False,Qualification for the Intertoto Cup second round
 t1,la_liga,La Liga,Spain,2004-05,2004,20,10,malaga_cf,Málaga,Málaga,Málaga CF,38,15,6,17,40,48,-8,51,1.342,True,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2004-05,2004,20,11,atletico_madrid,Atlético Madrid,Atlético Madrid,Atlético Madrid,38,13,11,14,40,34,6,50,1.316,True,False,False,False,False,False,NONE,False,
@@ -422,7 +422,7 @@ t1,la_liga,La Liga,Spain,2005-06,2005,20,4,ca_osasuna,Osasuna,Osasuna,CA Osasuna
 t1,la_liga,La Liga,Spain,2005-06,2005,20,5,sevilla_fc,Sevilla,Sevilla,Sevilla FC,38,20,8,10,54,39,15,68,1.789,False,False,False,False,False,False,UEFA_CUP,True,Qualification for the UEFA Cup first round
 t1,la_liga,La Liga,Spain,2005-06,2005,20,6,rc_celta_de_vigo,Celta Vigo,Celta Vigo,RC Celta de Vigo,38,20,4,14,45,33,12,64,1.684,False,False,False,False,False,False,UEFA_CUP,True,Qualification for the UEFA Cup first round
 t1,la_liga,La Liga,Spain,2005-06,2005,20,7,villarreal_cf,Villarreal,Villarreal,Villarreal CF,38,14,15,9,50,39,11,57,1.5,False,False,False,False,False,False,INTERTOTO,False,Qualification for the Intertoto Cup third round
-t1,la_liga,La Liga,Spain,2005-06,2005,20,8,deportivo_de_a_coruna,Deportivo La Coruña,Deportivo La Coruña,Deportivo de A Coruña,38,15,10,13,47,45,2,55,1.447,False,False,False,False,False,False,NONE,False,
+t1,la_liga,La Liga,Spain,2005-06,2005,20,8,deportivo_de_a_coruna,Deportivo A Coruña,Deportivo La Coruña,Deportivo de A Coruña,38,15,10,13,47,45,2,55,1.447,False,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2005-06,2005,20,9,getafe_cf,Getafe,Getafe,Getafe CF,38,15,9,14,54,49,5,54,1.421,False,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2005-06,2005,20,10,atletico_madrid,Atlético Madrid,Atlético Madrid,Atlético Madrid,38,13,13,12,45,37,8,52,1.368,False,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2005-06,2005,20,11,real_zaragoza,Zaragoza,Zaragoza,Real Zaragoza,38,10,16,12,46,51,-5,46,1.211,False,False,False,False,False,False,NONE,False,
@@ -447,7 +447,7 @@ t1,la_liga,La Liga,Spain,2006-07,2006,20,9,getafe_cf,Getafe,Getafe,Getafe CF,38,
 t1,la_liga,La Liga,Spain,2006-07,2006,20,10,racing_de_santander,Racing Santander,Racing,Racing de Santander,38,12,14,12,42,48,-6,50,1.316,False,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2006-07,2006,20,11,rcd_espanyol,Espanyol,Espanyol,RCD Espanyol,38,12,13,13,46,53,-7,49,1.289,True,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2006-07,2006,20,12,rcd_mallorca,Mallorca,Mallorca,RCD Mallorca,38,14,7,17,41,47,-6,49,1.289,True,False,False,False,False,False,NONE,False,
-t1,la_liga,La Liga,Spain,2006-07,2006,20,13,deportivo_de_a_coruna,Deportivo La Coruña,RC Deportivo,Deportivo de A Coruña,38,12,11,15,32,45,-13,47,1.237,False,False,False,False,False,False,NONE,False,
+t1,la_liga,La Liga,Spain,2006-07,2006,20,13,deportivo_de_a_coruna,Deportivo A Coruña,RC Deportivo,Deportivo de A Coruña,38,12,11,15,32,45,-13,47,1.237,False,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2006-07,2006,20,14,ca_osasuna,Osasuna,Osasuna,CA Osasuna,38,13,7,18,51,49,2,46,1.211,False,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2006-07,2006,20,15,levante_ud,Levante,Levante,Levante UD,38,10,12,16,38,54,-16,42,1.105,False,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2006-07,2006,20,16,real_betis,Real Betis,Real Betis,Real Betis,38,8,16,14,36,49,-13,40,1.053,True,False,False,False,False,False,NONE,False,
@@ -463,7 +463,7 @@ t1,la_liga,La Liga,Spain,2007-08,2007,20,5,sevilla_fc,Sevilla,Sevilla,Sevilla FC
 t1,la_liga,La Liga,Spain,2007-08,2007,20,6,racing_de_santander,Racing Santander,Racing Santander,Racing de Santander,38,17,9,12,42,41,1,60,1.579,False,False,False,False,False,False,UEFA_CUP,True,Qualification for the UEFA Cup first round
 t1,la_liga,La Liga,Spain,2007-08,2007,20,7,rcd_mallorca,Mallorca,Mallorca,RCD Mallorca,38,15,14,9,69,54,15,59,1.553,False,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2007-08,2007,20,8,ud_almeria,Almería,Almería,UD Almería,38,14,10,14,42,45,-3,52,1.368,True,False,False,False,False,False,NONE,False,
-t1,la_liga,La Liga,Spain,2007-08,2007,20,9,deportivo_de_a_coruna,Deportivo La Coruña,Deportivo La Coruña,Deportivo de A Coruña,38,15,7,16,46,47,-1,52,1.368,True,False,False,False,False,False,INTERTOTO,False,Qualification for the Intertoto Cup third round
+t1,la_liga,La Liga,Spain,2007-08,2007,20,9,deportivo_de_a_coruna,Deportivo A Coruña,Deportivo La Coruña,Deportivo de A Coruña,38,15,7,16,46,47,-1,52,1.368,True,False,False,False,False,False,INTERTOTO,False,Qualification for the Intertoto Cup third round
 t1,la_liga,La Liga,Spain,2007-08,2007,20,10,valencia_cf,Valencia,Valencia,Valencia CF,38,15,6,17,48,62,-14,51,1.342,False,False,False,False,False,False,UEFA_CUP,True,Qualification for the UEFA Cup first round
 t1,la_liga,La Liga,Spain,2007-08,2007,20,11,athletic_bilbao,Athletic Bilbao,Athletic Bilbao,Athletic Bilbao,38,13,11,14,40,43,-3,50,1.316,False,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2007-08,2007,20,12,rcd_espanyol,Espanyol,Espanyol,RCD Espanyol,38,13,9,16,43,53,-10,48,1.263,False,False,False,False,False,False,NONE,False,
@@ -481,7 +481,7 @@ t1,la_liga,La Liga,Spain,2008-09,2008,20,3,sevilla_fc,Sevilla,Sevilla,Sevilla FC
 t1,la_liga,La Liga,Spain,2008-09,2008,20,4,atletico_madrid,Atlético Madrid,Atlético Madrid,Atlético Madrid,38,20,7,11,80,57,23,67,1.763,False,False,False,False,False,False,UCL,True,Qualification for the Champions League play-off round
 t1,la_liga,La Liga,Spain,2008-09,2008,20,5,villarreal_cf,Villarreal,Villarreal,Villarreal CF,38,18,11,9,61,54,7,65,1.711,False,False,False,False,False,False,UEL,True,Qualification for the Europa League play-off round
 t1,la_liga,La Liga,Spain,2008-09,2008,20,6,valencia_cf,Valencia,Valencia,Valencia CF,38,18,8,12,68,54,14,62,1.632,False,False,False,False,False,False,UEL,True,Qualification for the Europa League play-off round
-t1,la_liga,La Liga,Spain,2008-09,2008,20,7,deportivo_de_a_coruna,Deportivo La Coruña,Deportivo La Coruña,Deportivo de A Coruña,38,16,10,12,48,47,1,58,1.526,False,False,False,False,False,False,NONE,False,
+t1,la_liga,La Liga,Spain,2008-09,2008,20,7,deportivo_de_a_coruna,Deportivo A Coruña,Deportivo La Coruña,Deportivo de A Coruña,38,16,10,12,48,47,1,58,1.526,False,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2008-09,2008,20,8,malaga_cf,Málaga,Málaga,Málaga CF,38,15,10,13,55,59,-4,55,1.447,False,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2008-09,2008,20,9,rcd_mallorca,Mallorca,Mallorca,RCD Mallorca,38,14,9,15,53,60,-7,51,1.342,False,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2008-09,2008,20,10,rcd_espanyol,Espanyol,Espanyol,RCD Espanyol,38,12,11,15,46,49,-3,47,1.237,False,False,False,False,False,False,NONE,False,
@@ -504,7 +504,7 @@ t1,la_liga,La Liga,Spain,2009-10,2009,20,6,getafe_cf,Getafe,Getafe,Getafe CF,38,
 t1,la_liga,La Liga,Spain,2009-10,2009,20,7,villarreal_cf,Villarreal,Villarreal,Villarreal CF,38,16,8,14,58,57,1,56,1.474,True,False,False,False,False,False,UEL,True,Qualification for the Europa League play-off round
 t1,la_liga,La Liga,Spain,2009-10,2009,20,8,athletic_bilbao,Athletic Bilbao,Athletic Bilbao,Athletic Bilbao,38,15,9,14,50,53,-3,54,1.421,False,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2009-10,2009,20,9,atletico_madrid,Atlético Madrid,Atlético Madrid,Atlético Madrid,38,13,8,17,57,61,-4,47,1.237,True,False,False,False,False,False,UEL,True,Qualification for the Europa League group stage
-t1,la_liga,La Liga,Spain,2009-10,2009,20,10,deportivo_de_a_coruna,Deportivo La Coruña,Deportivo La Coruña,Deportivo de A Coruña,38,13,8,17,35,49,-14,47,1.237,True,False,False,False,False,False,NONE,False,
+t1,la_liga,La Liga,Spain,2009-10,2009,20,10,deportivo_de_a_coruna,Deportivo A Coruña,Deportivo La Coruña,Deportivo de A Coruña,38,13,8,17,35,49,-14,47,1.237,True,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2009-10,2009,20,11,rcd_espanyol,Espanyol,Espanyol,RCD Espanyol,38,11,11,16,29,46,-17,44,1.158,False,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2009-10,2009,20,12,ca_osasuna,Osasuna,Osasuna,CA Osasuna,38,11,10,17,37,46,-9,43,1.132,False,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2009-10,2009,20,13,ud_almeria,Almería,Almería,UD Almería,38,10,12,16,43,55,-12,42,1.105,False,False,False,False,False,False,NONE,False,
@@ -532,7 +532,7 @@ t1,la_liga,La Liga,Spain,2010-11,2010,20,14,levante_ud,Levante,Levante,Levante U
 t1,la_liga,La Liga,Spain,2010-11,2010,20,15,real_sociedad,Real Sociedad,Real Sociedad,Real Sociedad,38,14,3,21,49,66,-17,45,1.184,True,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2010-11,2010,20,16,getafe_cf,Getafe,Getafe,Getafe CF,38,12,8,18,49,60,-11,44,1.158,True,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2010-11,2010,20,17,rcd_mallorca,Mallorca,Mallorca,RCD Mallorca,38,12,8,18,41,56,-15,44,1.158,True,False,False,False,False,False,NONE,False,
-t1,la_liga,La Liga,Spain,2010-11,2010,20,18,deportivo_de_a_coruna,Deportivo La Coruña,Deportivo La Coruña,Deportivo de A Coruña,38,10,13,15,31,47,-16,43,1.132,False,True,True,False,False,False,NONE,False,Relegation to the Segunda División
+t1,la_liga,La Liga,Spain,2010-11,2010,20,18,deportivo_de_a_coruna,Deportivo A Coruña,Deportivo La Coruña,Deportivo de A Coruña,38,10,13,15,31,47,-16,43,1.132,False,True,True,False,False,False,NONE,False,Relegation to the Segunda División
 t1,la_liga,La Liga,Spain,2010-11,2010,20,19,hercules_cf,Hércules,Hércules,Hércules CF,38,9,8,21,36,60,-24,35,0.921,False,True,True,False,False,False,NONE,False,Relegation to the Segunda División
 t1,la_liga,La Liga,Spain,2010-11,2010,20,20,ud_almeria,Almería,Almería,UD Almería,38,6,12,20,36,70,-34,30,0.789,False,True,True,False,False,False,NONE,False,Relegation to the Segunda División
 t1,la_liga,La Liga,Spain,2011-12,2011,20,1,real_madrid_cf,Real Madrid,Real Madrid,Real Madrid CF,38,32,4,2,121,32,89,100,2.632,False,False,False,False,False,True,UCL,True,Qualification for the Champions League group stage
@@ -573,7 +573,7 @@ t1,la_liga,La Liga,Spain,2012-13,2012,20,15,granada_cf,Granada,Granada,Granada C
 t1,la_liga,La Liga,Spain,2012-13,2012,20,16,ca_osasuna,Osasuna,Osasuna,CA Osasuna,38,10,9,19,33,50,-17,39,1.026,False,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2012-13,2012,20,17,rc_celta_de_vigo,Celta Vigo,Celta Vigo,RC Celta de Vigo,38,10,7,21,37,52,-15,37,0.974,False,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2012-13,2012,20,18,rcd_mallorca,Mallorca,Mallorca,RCD Mallorca,38,9,9,20,43,72,-29,36,0.947,False,True,True,False,False,False,NONE,False,Relegation to Segunda División
-t1,la_liga,La Liga,Spain,2012-13,2012,20,19,deportivo_de_a_coruna,Deportivo La Coruña,Deportivo La Coruña,Deportivo de A Coruña,38,8,11,19,47,70,-23,35,0.921,False,True,True,False,False,False,NONE,False,Relegation to Segunda División
+t1,la_liga,La Liga,Spain,2012-13,2012,20,19,deportivo_de_a_coruna,Deportivo A Coruña,Deportivo La Coruña,Deportivo de A Coruña,38,8,11,19,47,70,-23,35,0.921,False,True,True,False,False,False,NONE,False,Relegation to Segunda División
 t1,la_liga,La Liga,Spain,2012-13,2012,20,20,real_zaragoza,Zaragoza,Zaragoza,Real Zaragoza,38,9,7,22,37,62,-25,34,0.895,False,True,True,False,False,False,NONE,False,Relegation to Segunda División
 t1,la_liga,La Liga,Spain,2013-14,2013,20,1,atletico_madrid,Atlético Madrid,Atlético Madrid,Atlético Madrid,38,28,6,4,77,26,51,90,2.368,False,False,False,False,False,True,UCL,True,Qualification for the Champions League group stage
 t1,la_liga,La Liga,Spain,2013-14,2013,20,2,fc_barcelona,Barcelona,Barcelona,FC Barcelona,38,27,6,5,100,33,67,87,2.289,True,False,False,False,False,False,UCL,True,Qualification for the Champions League group stage
@@ -610,7 +610,7 @@ t1,la_liga,La Liga,Spain,2014-15,2014,20,12,real_sociedad,Real Sociedad,Real Soc
 t1,la_liga,La Liga,Spain,2014-15,2014,20,13,elche_cf,Elche,Elche,Elche CF,38,11,8,19,35,62,-27,41,1.079,False,True,True,False,False,False,NONE,False,Relegation to Segunda División
 t1,la_liga,La Liga,Spain,2014-15,2014,20,14,levante_ud,Levante,Levante,Levante UD,38,9,10,19,34,67,-33,37,0.974,True,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2014-15,2014,20,15,getafe_cf,Getafe,Getafe,Getafe CF,38,10,7,21,33,64,-31,37,0.974,True,False,False,False,False,False,NONE,False,
-t1,la_liga,La Liga,Spain,2014-15,2014,20,16,deportivo_de_a_coruna,Deportivo La Coruña,Deportivo La Coruña,Deportivo de A Coruña,38,7,14,17,35,60,-25,35,0.921,True,False,False,False,False,False,NONE,False,
+t1,la_liga,La Liga,Spain,2014-15,2014,20,16,deportivo_de_a_coruna,Deportivo A Coruña,Deportivo La Coruña,Deportivo de A Coruña,38,7,14,17,35,60,-25,35,0.921,True,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2014-15,2014,20,17,granada_cf,Granada,Granada,Granada CF,38,7,14,17,29,64,-35,35,0.921,True,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2014-15,2014,20,18,sd_eibar,Eibar,Eibar,SD Eibar,38,9,8,21,34,55,-21,35,0.921,True,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2014-15,2014,20,19,ud_almeria,Almería,Almería,UD Almería,38,8,8,22,35,64,-29,29,0.763,True,True,True,False,False,False,NONE,False,Relegation to Segunda División
@@ -629,7 +629,7 @@ t1,la_liga,La Liga,Spain,2015-16,2015,20,11,ud_las_palmas,Las Palmas,Las Palmas,
 t1,la_liga,La Liga,Spain,2015-16,2015,20,12,valencia_cf,Valencia,Valencia,Valencia CF,38,11,11,16,46,48,-2,44,1.158,True,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2015-16,2015,20,13,rcd_espanyol,Espanyol,Espanyol,RCD Espanyol,38,12,7,19,40,74,-34,43,1.132,True,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2015-16,2015,20,14,sd_eibar,Eibar,Eibar,SD Eibar,38,11,10,17,49,61,-12,43,1.132,True,False,False,False,False,False,NONE,False,
-t1,la_liga,La Liga,Spain,2015-16,2015,20,15,deportivo_de_a_coruna,Deportivo La Coruña,Deportivo La Coruña,Deportivo de A Coruña,38,8,18,12,45,61,-16,42,1.105,False,False,False,False,False,False,NONE,False,
+t1,la_liga,La Liga,Spain,2015-16,2015,20,15,deportivo_de_a_coruna,Deportivo A Coruña,Deportivo La Coruña,Deportivo de A Coruña,38,8,18,12,45,61,-16,42,1.105,False,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2015-16,2015,20,16,granada_cf,Granada,Granada,Granada CF,38,10,9,19,46,69,-23,39,1.026,True,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2015-16,2015,20,17,sporting_de_gijon,Sporting Gijón,Sporting Gijón,Sporting de Gijón,38,10,9,19,40,62,-22,39,1.026,True,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2015-16,2015,20,18,rayo_vallecano,Rayo Vallecano,Rayo Vallecano,Rayo Vallecano,38,9,11,18,52,73,-21,38,1.0,False,True,True,False,False,False,NONE,False,Relegation to Segunda División
@@ -650,7 +650,7 @@ t1,la_liga,La Liga,Spain,2016-17,2016,20,12,valencia_cf,Valencia,Valencia,Valenc
 t1,la_liga,La Liga,Spain,2016-17,2016,20,13,rc_celta_de_vigo,Celta Vigo,Celta Vigo,RC Celta de Vigo,38,13,6,19,53,69,-16,45,1.184,False,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2016-17,2016,20,14,ud_las_palmas,Las Palmas,Las Palmas,UD Las Palmas,38,10,9,19,53,74,-21,39,1.026,True,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2016-17,2016,20,15,real_betis,Real Betis,Real Betis,Real Betis,38,10,9,19,41,64,-23,39,1.026,True,False,False,False,False,False,NONE,False,
-t1,la_liga,La Liga,Spain,2016-17,2016,20,16,deportivo_de_a_coruna,Deportivo La Coruña,Deportivo La Coruña,Deportivo de A Coruña,38,8,12,18,43,61,-18,36,0.947,False,False,False,False,False,False,NONE,False,
+t1,la_liga,La Liga,Spain,2016-17,2016,20,16,deportivo_de_a_coruna,Deportivo A Coruña,Deportivo La Coruña,Deportivo de A Coruña,38,8,12,18,43,61,-18,36,0.947,False,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2016-17,2016,20,17,cd_leganes,Leganés,Leganés,CD Leganés,38,8,11,19,36,55,-19,35,0.921,False,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2016-17,2016,20,18,sporting_de_gijon,Sporting Gijón,Sporting Gijón,Sporting de Gijón,38,7,10,21,42,72,-30,31,0.816,False,True,True,False,False,False,NONE,False,Relegation to Segunda División
 t1,la_liga,La Liga,Spain,2016-17,2016,20,19,ca_osasuna,Osasuna,Osasuna,CA Osasuna,38,4,10,24,40,94,-54,22,0.579,False,True,True,False,False,False,NONE,False,Relegation to Segunda División
@@ -672,7 +672,7 @@ t1,la_liga,La Liga,Spain,2017-18,2017,20,14,deportivo_alaves,Alavés,Alavés,Dep
 t1,la_liga,La Liga,Spain,2017-18,2017,20,15,levante_ud,Levante,Levante,Levante UD,38,11,13,14,44,58,-14,46,1.211,False,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2017-18,2017,20,16,athletic_bilbao,Athletic Bilbao,Athletic Bilbao,Athletic Bilbao,38,10,13,15,41,49,-8,43,1.132,True,False,False,False,False,False,NONE,False,
 t1,la_liga,La Liga,Spain,2017-18,2017,20,17,cd_leganes,Leganés,Leganés,CD Leganés,38,12,7,19,34,51,-17,43,1.132,True,False,False,False,False,False,NONE,False,
-t1,la_liga,La Liga,Spain,2017-18,2017,20,18,deportivo_de_a_coruna,Deportivo La Coruña,Deportivo La Coruña,Deportivo de A Coruña,38,6,11,21,38,76,-38,29,0.763,False,True,True,False,False,False,NONE,False,Relegation to Segunda División
+t1,la_liga,La Liga,Spain,2017-18,2017,20,18,deportivo_de_a_coruna,Deportivo A Coruña,Deportivo La Coruña,Deportivo de A Coruña,38,6,11,21,38,76,-38,29,0.763,False,True,True,False,False,False,NONE,False,Relegation to Segunda División
 t1,la_liga,La Liga,Spain,2017-18,2017,20,19,ud_las_palmas,Las Palmas,Las Palmas,UD Las Palmas,38,5,7,26,24,74,-50,22,0.579,False,True,True,False,False,False,NONE,False,Relegation to Segunda División
 t1,la_liga,La Liga,Spain,2017-18,2017,20,20,malaga_cf,Málaga,Málaga,Málaga CF,38,5,5,28,24,61,-37,20,0.526,False,True,True,False,False,False,NONE,False,Relegation to Segunda División
 t1,la_liga,La Liga,Spain,2018-19,2018,20,1,fc_barcelona,Barcelona,Barcelona,FC Barcelona,38,26,9,3,90,36,54,87,2.289,False,False,False,False,False,True,UCL,True,Qualification for the Champions League group stage
